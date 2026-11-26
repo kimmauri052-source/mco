@@ -25,3 +25,13 @@ test.describe("Página de venda", () => {
     await expect(page.getByText(/Los casos se escriben en portugués/)).toBeVisible();
   });
 });
+
+test("L-H2 termos e privacidade no rodapé, acessíveis", async ({ page }) => {
+  await page.goto("/pt-BR");
+  await page.getByRole("link", { name: "Termos de uso" }).click();
+  await expect(page.getByRole("heading", { level: 1, name: "Termos de uso" })).toBeVisible();
+  await expect(page.getByText(/Reembolso/).first()).toBeVisible();
+  await a11y(page, "termos");
+  await page.getByRole("link", { name: "Privacidade" }).click();
+  await expect(page.getByText(/Vercel Analytics/)).toBeVisible();
+});

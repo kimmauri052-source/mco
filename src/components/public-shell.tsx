@@ -14,6 +14,8 @@ export function PublicShell({ locale, t, children, wide }: { locale: Locale; t: 
       <main id="conteudo" className={`mx-auto w-full flex-1 px-4 py-12 sm:px-6 ${wide ? "max-w-content" : "max-w-reading"}`}>{children}</main>
       <footer className="border-t border-border px-4 py-6 text-center text-xs text-subtle">
         <Link href={`/${locale}/privacidade`} className="hover:text-text">{t("legal.privacy")}</Link>
+        <span aria-hidden className="mx-2">·</span>
+        <Link href={`/${locale}/termos`} className="hover:text-text">{t("legal.terms")}</Link>
       </footer>
     </div>
   );

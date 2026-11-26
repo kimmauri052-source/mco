@@ -5,6 +5,7 @@ import "@fontsource-variable/source-serif-4";
 import "@fontsource-variable/source-serif-4/opsz-italic.css";
 import "@fontsource/ibm-plex-mono/500.css";
 import "../globals.css";
+import { Analytics } from "@vercel/analytics/next";
 import { LOCALES, isLocale, getT } from "@/lib/i18n";
 
 export function generateStaticParams() {
@@ -29,7 +30,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
   if (!isLocale(locale)) notFound();
   return (
     <html lang={locale}>
-      <body className="min-h-dvh bg-bg text-text antialiased">{children}</body>
+      <body className="min-h-dvh bg-bg text-text antialiased">{children}<Analytics /></body>
     </html>
   );
 }

@@ -77,3 +77,9 @@ test.describe("F09 Conta", () => {
     await expect(page.getByRole("button", { name: "Quebrar o lacre" })).toBeVisible();
   });
 });
+
+test("F09-H4 saúde do app para monitores: 200 com o banco no ar", async ({ baseURL }) => {
+  const r = await fetch(`${baseURL}/api/health`);
+  expect(r.status).toBe(200);
+  expect(await r.json()).toEqual({ ok: true, db: "up" });
+});
