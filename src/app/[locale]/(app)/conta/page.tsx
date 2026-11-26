@@ -8,6 +8,8 @@ import { asUser } from "@/lib/data/pg";
 import { signOut } from "@/lib/auth-actions";
 import { Badge, Button, ButtonLink, PageTitle, SectionTitle } from "@/components/ui";
 import { DeleteAccountForm } from "@/components/auth/delete-account";
+import { RefundButton } from "@/components/auth/refund-button";
+import { REFUND_DAYS } from "@/lib/refund-config";
 
 export const metadata: Metadata = { title: "Conta", robots: { index: false } };
 
@@ -17,7 +19,10 @@ export default async function AccountPage({ params }: { params: Promise<{ locale
   const user = await requireUser();
   const access = await hasAccess(user);
   const purchases = dataMode() === "postgres"
-    ? await asUser(user, (tx) => tx`select p.created_at, p.amount_cents, p.currency, p.status, pr.name from purchases p join products pr on pr.id = p.product_id order by p.created_at desc`)
+    ? await asUser(user, (tx) => tx`select p.id, p.created_at, p.amount_cents, p.currency, p.status, p.provider, p.payment_ref, pr.name,
+        p.status = 'paid' and p.provider = 'stripe' and p.payment_ref is not null and p.created_at > now() - make_interval(days => ${REFUND_DAYS}) as refundable,
+        p.created_at + make_interval(days => ${REFUND_DAYS}) as refund_until
+      from purchases p join products pr on pr.id = p.product_id order by p.created_at desc`)
     : [];
   const money = (c: number, cur: string) => new Intl.NumberFormat(locale, { style: "currency", currency: cur }).format(c / 100);
   const real = authMode() !== "anon";
@@ -37,7 +42,17 @@ export default async function AccountPage({ params }: { params: Promise<{ locale
               {purchases.map((p, i) => (
                 <li key={i} className="flex items-center justify-between gap-3 px-4 py-3 text-sm">
                   <span>{p.name as string}<span className="block text-xs text-subtle">{new Date(p.created_at as Date).toLocaleDateString(locale)}</span></span>
-                  <span className="text-right">{money(Number(p.amount_cents), p.currency as string)}<span className="block text-xs text-muted">{t(`purchase.${p.status}` as never)}</span></span>
+                  <span className="flex flex-col items-end gap-1 text-right">
+                    <span>{money(Number(p.amount_cents), p.currency as string)}<span className="block text-xs text-muted">{t(`purchase.${p.status}` as never)}</span></span>
+                    {p.status === "refunded" && <span role="status" className="max-w-56 text-xs text-success">{t("refund.done")}</span>}
+                    {p.refundable && (
+                      <RefundButton locale={locale} purchaseId={p.id as string} labels={{
+                        button: t("refund.button"), confirm: t("refund.confirm"), done: t("refund.done"), expired: t("refund.expired"),
+                        invalid: t("refund.invalid"), unavailable: t("buy.unavailable"), limited: t("login.limited"), failed: t("refund.failed"),
+                        until: t("refund.until", { date: new Date(p.refund_until as Date).toLocaleDateString(locale) }),
+                      }} />
+                    )}
+                  </span>
                 </li>
               ))}
             </ul>

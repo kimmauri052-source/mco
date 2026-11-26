@@ -11,6 +11,8 @@ export const TEST_ENV = {
   DEV_SESSION_SECRET: "e2e-secret-local-only-0123456789abcdef",
   STRIPE_WEBHOOK_SECRET: "whsec_e2e_local",
   CRON_SECRET: "e2e-cron",
+  STRIPE_SECRET_KEY: "sk_test_simulado",           // falsa: só fala com o Stripe simulado abaixo
+  STRIPE_API_BASE: "http://localhost:12111",       // e2e/stripe-mock.mjs (ignorado em produção)
   NEXT_PUBLIC_SITE_URL: `http://localhost:${PORT}`,
   NEXT_TELEMETRY_DISABLED: "1",
 };
@@ -28,11 +30,14 @@ export default defineConfig({
     { name: "desktop", use: { ...devices["Desktop Chrome"], viewport: { width: 1280, height: 900 } }, testIgnore: /mobile\.spec/ },
     { name: "mobile", use: { ...devices["Pixel 7"] }, testMatch: /mobile\.spec/ },
   ],
-  webServer: {
-    command: `npm run build && npx next start -p ${PORT}`,
-    url: `http://localhost:${PORT}/design`,
-    timeout: 300_000,
-    reuseExistingServer: false,
-    env: TEST_ENV,
-  },
+  webServer: [
+    { command: "node e2e/stripe-mock.mjs", url: "http://localhost:12111/__health", reuseExistingServer: false },
+    {
+      command: `npm run build && npx next start -p ${PORT}`,
+      url: `http://localhost:${PORT}/design`,
+      timeout: 300_000,
+      reuseExistingServer: false,
+      env: TEST_ENV,
+    },
+  ],
 });

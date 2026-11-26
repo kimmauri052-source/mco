@@ -1,4 +1,4 @@
-import { test, expect, login, uniqueEmail, stripeEvent, checkoutSession, sql, a11y, CASE } from "./fixtures";
+import { test, expect, login, uniqueEmail, stripeEvent, checkoutSession, sql, a11y, CASE, stripeCalls } from "./fixtures";
 
 test.describe("F08 Comprar acesso", () => {
   test("F08-H1 sem compra → página de compra; webhook pago libera; reembolso revoga", async ({ page, baseURL }) => {
@@ -54,10 +54,15 @@ test.describe("F08 Comprar acesso", () => {
     expect(r.status).toBe(400);
   });
 
-  test("F08-N2 sem chave do Stripe: botão mostra aviso, sem erro", async ({ page }) => {
-    await login(page, uniqueEmail("f8n2"));
+  test("F08-H3 Comprar abre o Stripe Checkout com o preço do banco", async ({ page }) => {
+    const email = uniqueEmail("f8h3");
+    await login(page, email);
     await page.getByRole("button", { name: "Comprar com segurança" }).click();
-    await expect(page.getByRole("alert").filter({ hasText: "Pagamento ainda não configurado." })).toBeVisible();
+    await expect(page).toHaveURL(/localhost:12111\/checkout-simulado/);
+    const [call] = await stripeCalls((c) => c.path === "/v1/checkout/sessions" && c.body.customer_email === email);
+    expect(call.body["line_items[0][price_data][unit_amount]"]).toBe("4790");
+    expect(call.body["line_items[0][price_data][currency]"]).toBe("brl");
+    expect(call.body["metadata[product_code]"]).toBe("acesso-vitalicio");
   });
 
   test("F08-N3 cancelar no Stripe volta para a compra com aviso", async ({ page }) => {
