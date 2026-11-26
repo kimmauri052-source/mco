@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { ZoomImage } from "@/components/case/zoom-image";
 import { notFound } from "next/navigation";
 import { ArrowRight } from "lucide-react";
 import { caseContext } from "@/lib/case-context";
@@ -21,12 +21,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
     <FreePage ctx={ctx} kicker="" title="" headerTitle={t("evidence.title", { code: e.code })} backHref={`${base}/evidencias`}>
       <MarkOpened slug={slug} code={e.code} already={opened.has(e.code)} />
       <article className="max-w-reading">
-        {e.image && (
-          <a href={e.image} target="_blank" rel="noopener" className="group relative mb-6 block aspect-[3/2] overflow-hidden rounded-lg border border-border">
-            <Image src={e.image} alt={e.title} fill sizes="(min-width:768px) 688px, 100vw" className="object-cover" priority />
-            <span className="absolute right-3 bottom-3 rounded-md bg-bg/80 px-2 py-1 text-xs">{t("scene.zoom")}</span>
-          </a>
-        )}
+        {e.image && <ZoomImage src={e.image} alt={e.title} zoomLabel={t("scene.zoom")} closeLabel={t("nav.close")} />}
         <p className="label text-highlight">{e.code} · {e.marker}</p>
         <h1 className="mt-1 font-display text-xl">{e.title}</h1>
         <p className="mt-1 text-sm text-subtle">{e.location}</p>

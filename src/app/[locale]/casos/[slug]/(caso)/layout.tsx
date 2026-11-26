@@ -28,7 +28,7 @@ export default async function CaseLayout({ children, params }: { children: React
     idle: t("notes.idle"), clear: t("notes.clear"), clearConfirm: t("notes.clearConfirm"), add: t("notes.add"), close: t("nav.close"), label: t("notes.label"),
   };
   return (
-    <NotesProvider slug={slug} initial={notes.body} initialAt={notes.updatedAt} labels={labels}>
+    <NotesProvider slug={slug} locale={locale} initial={notes.body} initialAt={notes.updatedAt} labels={labels}>
       <div className="lg:grid lg:grid-cols-[var(--sidebar-w)_1fr]">
         <aside className="sticky top-0 hidden h-dvh flex-col border-r border-border bg-bg-sidebar px-3 py-6 lg:flex">
           <Link href={`/${locale}/casos`} className="mb-6 block border-b border-border px-3 pb-5">

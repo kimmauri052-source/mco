@@ -1,9 +1,21 @@
 {
-  "slug": "perguntas-para-dois", "locale": "pt-BR", "bonus": false, "audience": ["casal"], "adult": false,
-  "title": "Perguntas para Dois",
-  "subtitle": "Para a conversa ir além do \"como foi seu dia\".",
-  "players": "2 pessoas", "itemLabel": "cartas", "mode": "cards",
-  "howTo": ["Embaralhem e tirem uma carta por vez.", "Os dois respondem, um de cada vez.", "Quem responder primeiro escolhe a próxima carta."],
+  "slug": "perguntas-para-dois",
+  "locale": "pt-BR",
+  "bonus": false,
+  "audience": [
+    "casal"
+  ],
+  "adult": false,
+  "title": "Conversa de Madrugada",
+  "subtitle": "Perguntas para quando a noite está boa demais para dormir.",
+  "players": "2 pessoas",
+  "itemLabel": "cartas",
+  "mode": "cards",
+  "howTo": [
+    "Embaralhem e tirem uma carta por vez.",
+    "Os dois respondem, um de cada vez.",
+    "Quem responder primeiro escolhe a próxima carta."
+  ],
   "items": [
     "Qual lembrança de infância você ainda consegue sentir o cheiro?",
     "O que você aprendeu tarde demais?",

@@ -1,9 +1,21 @@
 {
-  "slug": "plano-de-encontros", "locale": "pt-BR", "bonus": true, "audience": ["casal"], "adult": false,
+  "slug": "plano-de-encontros",
+  "locale": "pt-BR",
+  "bonus": true,
+  "audience": [
+    "casal"
+  ],
+  "adult": false,
   "title": "Plano de Encontros",
-  "subtitle": "Vinte ideias para sair da rotina. Marquem as que já fizeram.",
-  "players": "2 pessoas", "itemLabel": "ideias", "mode": "checklist",
-  "howTo": ["Escolham uma ideia por semana.", "Marquem quando fizerem: fica salvo na conta.", "No fim do mês, escolham a favorita e repitam."],
+  "subtitle": "Vinte saídas para tirar o casal do sofá.",
+  "players": "2 pessoas",
+  "itemLabel": "ideias",
+  "mode": "checklist",
+  "howTo": [
+    "Escolham uma ideia por semana.",
+    "Marquem quando fizerem: fica salvo na conta.",
+    "No fim do mês, escolham a favorita e repitam."
+  ],
   "items": [
     "Cozinhar uma receita de um país que nenhum dos dois conhece",
     "Piquenique em uma praça nova",

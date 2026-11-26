@@ -9,7 +9,7 @@ export type NotesLabels = Record<"title" | "placeholder" | "saved" | "saving" | 
 
 interface Ctx {
   body: string; setBody: (s: string) => void; status: Status; savedAt: string | null;
-  open: boolean; setOpen: (b: boolean) => void; append: (ref: string) => void; retry: () => void; labels: NotesLabels;
+  open: boolean; setOpen: (b: boolean) => void; append: (ref: string) => void; retry: () => void; labels: NotesLabels; locale: string;
 }
 const NotesCtx = createContext<Ctx | null>(null);
 export const useNotes = () => {
@@ -18,7 +18,7 @@ export const useNotes = () => {
   return c;
 };
 
-export function NotesProvider({ slug, initial, initialAt, labels, children }: { slug: string; initial: string; initialAt: string | null; labels: NotesLabels; children: ReactNode }) {
+export function NotesProvider({ slug, locale, initial, initialAt, labels, children }: { slug: string; locale: string; initial: string; initialAt: string | null; labels: NotesLabels; children: ReactNode }) {
   const [body, setBodyState] = useState(initial);
   const [status, setStatus] = useState<Status>("idle");
   const [savedAt, setSavedAt] = useState<string | null>(initialAt);
@@ -57,12 +57,12 @@ export function NotesProvider({ slug, initial, initialAt, labels, children }: { 
     setOpen(true);
   }, [setBody]);
 
-  return <NotesCtx.Provider value={{ body, setBody, status, savedAt, open, setOpen, append, retry: flush, labels }}>{children}</NotesCtx.Provider>;
+  return <NotesCtx.Provider value={{ body, setBody, status, savedAt, open, setOpen, append, retry: flush, labels, locale }}>{children}</NotesCtx.Provider>;
 }
 
 export function NotesStatus() {
-  const { status, savedAt, labels, retry } = useNotes();
-  const time = savedAt ? new Date(savedAt).toLocaleTimeString(document.documentElement.lang || undefined, { hour: "2-digit", minute: "2-digit" }) : null;
+  const { status, savedAt, labels, retry, locale } = useNotes();
+  const time = savedAt ? new Date(savedAt).toLocaleTimeString(locale, { hour: "2-digit", minute: "2-digit" }) : null;
   return (
     <p aria-live="polite" className={cx("text-xs", status === "error" ? "text-danger" : "text-muted")}>
       {status === "saving" ? labels.saving

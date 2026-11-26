@@ -49,7 +49,7 @@ export default function DesignPage() {
           <ProgressBar value={9} max={18} label="Material revisado" />
         </div>
         <div><SectionTitle>Callout · Panel</SectionTitle>
-          <Callout title="O que fazer aqui">Abra cada ficha e compare o que a pessoa disse com os registros.</Callout>
+          <Callout title="Sua tarefa">Texto de exemplo do callout, com uma instrução curta para a etapa.</Callout>
           <Panel className="p-4"><p className="text-sm text-muted">Painel com superfície, borda e sombra de card.</p></Panel>
         </div>
       </section>

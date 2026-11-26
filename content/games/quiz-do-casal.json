@@ -1,9 +1,22 @@
 {
-  "slug": "quiz-do-casal", "locale": "pt-BR", "bonus": false, "audience": ["casal"], "adult": false,
-  "title": "Quiz do Casal",
-  "subtitle": "Quem conhece mais quem?",
-  "players": "2 pessoas", "itemLabel": "perguntas", "mode": "quiz",
-  "howTo": ["Uma pessoa preenche as respostas sobre si mesma. Ficam salvas na sua conta.", "A outra tenta adivinhar cada resposta em voz alta.", "Revelem uma por uma: cada acerto vale um ponto.", "Depois, troquem de lugar."],
+  "slug": "quiz-do-casal",
+  "locale": "pt-BR",
+  "bonus": false,
+  "audience": [
+    "casal"
+  ],
+  "adult": false,
+  "title": "Adivinha Comigo",
+  "subtitle": "Um escreve, o outro chuta.",
+  "players": "2 pessoas",
+  "itemLabel": "perguntas",
+  "mode": "quiz",
+  "howTo": [
+    "Quem responde preenche a própria coluna sem mostrar. Fica salvo na sua conta.",
+    "Quem adivinha fala o palpite antes de ver.",
+    "Toque em \"Mostrar resposta\" para conferir. Acertou, marca um ponto.",
+    "Rodada seguinte: invertam os papéis."
+  ],
   "items": [
     "Comida que eu pediria no último jantar",
     "Filme que eu vejo de novo sem reclamar",
