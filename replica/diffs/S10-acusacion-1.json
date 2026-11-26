@@ -13,40 +13,32 @@
   "height": 338
  },
  "height_delta_pct": 0.0,
- "score": 39.8,
- "verdict": "different",
+ "score": 52.2,
+ "verdict": "partly",
  "regions": [
   {
-   "x": 426,
+   "x": 533,
    "y": 0,
-   "w": 853,
-   "h": 533,
-   "cells": 21,
+   "w": 746,
+   "h": 213,
+   "cells": 12,
    "where": "top right"
   },
   {
+   "x": 426,
+   "y": 213,
+   "w": 640,
+   "h": 320,
+   "cells": 9,
+   "where": "middle centre"
+  },
+  {
    "x": 0,
-   "y": 106,
+   "y": 0,
    "w": 320,
    "h": 533,
-   "cells": 10,
-   "where": "middle left"
-  },
-  {
-   "x": 0,
-   "y": 746,
-   "w": 320,
-   "h": 154,
-   "cells": 5,
-   "where": "bottom left"
-  },
-  {
-   "x": 960,
-   "y": 533,
-   "w": 106,
-   "h": 106,
-   "cells": 1,
-   "where": "middle right"
+   "cells": 7,
+   "where": "top left"
   }
  ],
  "files": {

@@ -46,3 +46,14 @@ Na revisão final, vários textos estavam perto demais do original: instruções
 - 1 caso original completo: "A Chave do Sótão" (3 suspeitos, 6 evidências, 11 documentos, 20 fatos na linha do tempo, gabarito no servidor). Ilustrações SVG próprias.
 - 4 jogos originais (3 jogos + 1 bônus).
 - O caso existe só em português. Em espanhol, a interface aparece traduzida, com um aviso de que o caso ainda não foi traduzido.
+
+## Lacunas do /replica-diff (26/11/2026, branch `replica/build-gaps`)
+
+| item | estado | testes | observação |
+| --- | --- | --- | --- |
+| Modo focado (etapas, acusação, resolução) | feito | F01-E9, F01-E10 | grupo de rotas `(guiado)` sem barra lateral; coluna central; rodapé fixo com `scroll-padding` para o foco nunca ficar atrás dele. Meu primeiro teste de foco passava até sem a correção; foi reescrito para percorrer todos os itens com Tab, e só então falhou sem a correção. |
+| Início com hierarquia | feito | F02-E3 | Casos em destaque, com "continue" dentro do card |
+| Reembolso em 1 clique (7 dias) | feito | F09-H3, F09-E1, F09-N1, F09-N2 | a mensagem de sucesso sumia porque a linha deixava de ser reembolsável depois da atualização; agora fica na linha da compra |
+| Checkout testado | feito | F08-H3 | contra o Stripe simulado (`e2e/stripe-mock.mjs`, só fora de produção) |
+
+O modo focado com a coluna à esquerda **piorou** o layout da acusação (39,8 → 28,2). Centralizar a coluna, como no original, levou a 52,2.

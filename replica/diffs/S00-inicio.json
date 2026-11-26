@@ -13,7 +13,7 @@
   "height": 338
  },
  "height_delta_pct": 0.0,
- "score": 11.4,
+ "score": 16.2,
  "verdict": "different",
  "regions": [
   {
@@ -21,7 +21,7 @@
    "y": 0,
    "w": 1173,
    "h": 746,
-   "cells": 63,
+   "cells": 61,
    "where": "middle centre"
   },
   {

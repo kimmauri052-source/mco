@@ -6,39 +6,39 @@
  },
  "clone": {
   "width": 1280,
-  "height": 1302
+  "height": 1295
  },
  "compared_at": {
   "width": 480,
   "height": 338
  },
- "height_delta_pct": 44.4,
- "score": 27.1,
+ "height_delta_pct": 43.8,
+ "score": 27.7,
  "verdict": "different",
  "regions": [
   {
    "x": 0,
    "y": 0,
-   "w": 1280,
+   "w": 1066,
    "h": 900,
-   "cells": 53,
+   "cells": 43,
    "where": "middle centre"
   },
   {
-   "x": 0,
-   "y": 746,
-   "w": 213,
-   "h": 154,
-   "cells": 3,
-   "where": "bottom left"
+   "x": 533,
+   "y": 0,
+   "w": 640,
+   "h": 213,
+   "cells": 9,
+   "where": "top right"
   },
   {
-   "x": 320,
-   "y": 0,
+   "x": 853,
+   "y": 320,
    "w": 106,
    "h": 106,
    "cells": 1,
-   "where": "top left"
+   "where": "middle right"
   }
  ],
  "files": {

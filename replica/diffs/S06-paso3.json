@@ -6,22 +6,22 @@
  },
  "clone": {
   "width": 1280,
-  "height": 1399
+  "height": 1234
  },
  "compared_at": {
   "width": 480,
-  "height": 525
+  "height": 463
  },
- "height_delta_pct": -13.1,
- "score": 18.9,
+ "height_delta_pct": -23.3,
+ "score": 22.3,
  "verdict": "different",
  "regions": [
   {
    "x": 0,
    "y": 0,
-   "w": 1280,
-   "h": 1493,
-   "cells": 110,
+   "w": 1173,
+   "h": 1280,
+   "cells": 92,
    "where": "middle centre"
   }
  ],

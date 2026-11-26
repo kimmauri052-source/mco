@@ -12,7 +12,7 @@ Build: `ef8898e`  Data: 26/11/2026  Ambiente: local, build de produção (`next 
 npm run test:e2e
 ```
 
-Resultado: **50 de 50 passando**, em três rodadas completas seguidas, sem testes instáveis. Relatório HTML em `e2e-report/`.
+Resultado: **57 de 57 passando** (atualizado depois do build das lacunas), em rodadas seguidas, sem testes instáveis. O pagamento é testado contra um Stripe simulado local (`e2e/stripe-mock.mjs`). Relatório HTML em `e2e-report/`.
 
 **Toda verificação automática também falha se:**
 - houver erro de console ou erro de página (exceto 404 proposital e falta de rede no teste offline);
@@ -36,6 +36,8 @@ Legenda: **auto** = Playwright · **manual** = depende das suas contas (Supabase
 | F01-E6 | limite | marcar 6 provas | 6/6; a 7ª fica desativada; desmarcar reabre | auto | ✅ |
 | F01-E7 | só teclado | acusação inteira com Tab, setas, Espaço e Enter | chega à resolução | auto | ✅ |
 | F01-E8 | 2º usuário | B abre o caso que A já avançou | B começa do zero; não alcança a etapa 4 | auto | ✅ |
+| F01-E9 | modo focado | etapa 3 e acusação | sem barra lateral; "Dossiê" no cabeçalho; botão visível sem rolar | auto | ✅ |
+| F01-E10 | foco × rodapé fixo | Tab por todos os itens da etapa 4 | nenhum item focado fica atrás do rodapé | auto | ✅ |
 | F01-N1 | resposta errada | tudo errado | 0 de 4; 4× "Errado" com explicação | auto | ✅ |
 | F01-N2 | inexistente | `/casos/nao-existe` | 404 | auto | ✅ |
 
@@ -47,6 +49,7 @@ Legenda: **auto** = Playwright · **manual** = depende das suas contas (Supabase
 | F02-H2 | progresso | abrir 1 documento e 1 evidência | dossiê de 0/18 → 2/18 · 11%; item marcado "lido" | auto | ✅ |
 | F02-E1 | marcadores | referência A; indício 3 | texto da referência aparece; o indício abre a evidência | auto | ✅ |
 | F02-E2 | zoom | ampliar a foto → Esc | abre e fecha | auto | ✅ |
+| F02-E3 | início | início → começar o caso → voltar ao início | Casos em destaque; "Continuar na etapa 2 de 7" leva à etapa 2; axe ok | auto | ✅ |
 | F02-N1 | inexistente | `evidencias/nada`, `suspeitos/nada`, `documentos/nada`, `etapa/9`, `etapa/abc` | **404** | auto | ✅ (era BUG-002) |
 
 ## F03 Anotar a partir de uma pista
@@ -109,7 +112,7 @@ Legenda: **auto** = Playwright · **manual** = depende das suas contas (Supabase
 | F08-E1 | Pix | pendente → confirmado | só libera depois de confirmar | auto | ✅ |
 | F08-E2 | evento repetido | mesmo `event.id` duas vezes | "duplicate"; 1 compra | auto | ✅ |
 | F08-N1 | assinatura falsa | POST sem assinatura válida | 400 | auto | ✅ |
-| F08-N2 | sem chave | Comprar sem Stripe configurado | "Pagamento ainda não configurado." | auto | ✅ |
+| F08-H3 | checkout | Comprar com segurança | vai ao Checkout (simulado), com preço 4790 BRL e produto vindos do banco | auto | ✅ |
 | F08-N3 | cancelado | voltar do Stripe sem pagar | "Pagamento cancelado. Nada foi cobrado." | auto | ✅ |
 | F08-M1 | Checkout real | Comprar → cartão `4242 4242 4242 4242` | volta em /obrigado; e-mail chega; acesso liberado | **manual** | ⏳ precisa do Stripe (teste) |
 | F08-M2 | cartão recusado | cartão `4000 0000 0000 0002` | o Stripe recusa; nenhuma compra gravada | **manual** | ⏳ |
@@ -122,6 +125,10 @@ Legenda: **auto** = Playwright · **manual** = depende das suas contas (Supabase
 | --- | --- | --- | --- | --- | --- |
 | F09-H1 | excluir | e-mail errado → e-mail certo em MAIÚSCULAS | erro; depois conta e notas apagadas | auto | ✅ |
 | F09-H2 | limpeza agendada | sem, com errado e com o segredo certo | 401, 401, 200 | auto | ✅ |
+| F09-H3 | reembolso | comprar → Conta → Pedir reembolso → confirmar | "Reembolso pedido"; 1 chamada à API com chave `refund-…`; acesso revogado; o webhook depois não duplica | auto | ✅ |
+| F09-E1 | clique duplo | duplo clique em Pedir reembolso | todas as chamadas com a mesma chave de idempotência | auto | ✅ |
+| F09-N1 | fora do prazo | compra de 8 dias atrás | sem botão de reembolso | auto | ✅ |
+| F09-N2 | Stripe recusa | reembolso recusado pela API | aviso de erro; o acesso continua | auto | ✅ |
 | F09-M1 | excluir (Supabase) | excluir a conta no Supabase real | o usuário some de Authentication → Users | **manual** | ⏳ |
 
 ## Celular (Pixel 7)

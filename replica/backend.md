@@ -60,7 +60,7 @@ O código usa as APIs oficiais. Teste esses três com as suas chaves de teste an
 ## Decisões em relação ao skill
 
 - **Pagamento único, não assinatura.** O produto é acesso vitalício. Por isso não há `customer.subscription.*`, `invoice.payment_failed` nem Customer Portal. Os eventos tratados são os da tabela acima, incluindo os do Pix, que confirma depois.
-- **Cancelamento:** como não há assinatura, não há o que cancelar. O reembolso de 7 dias (CDC, art. 49) é pedido respondendo ao e-mail da compra, e isso aparece na página de compra e na conta. Para ser de "um clique", um próximo passo seria um botão "Pedir reembolso" que chame a API de reembolso do Stripe dentro do prazo.
+- **Cancelamento:** como não há assinatura, não há o que cancelar. O reembolso de 7 dias (CDC, art. 49) é **um clique** na Conta (`src/lib/refund.ts`). O servidor confere dono, status e prazo e chama `refunds.create` com chave de idempotência por compra. O acesso é revogado na hora, e o webhook `charge.refunded` confirma depois sem duplicar.
 - **Login só por link mágico, sem senha.** Não há senha para recuperar, e o e-mail fica verificado pelo próprio link. Não há OAuth (Google ou Apple), porque o original não mostrou isso. Se você quiser, precisa criar os seus próprios apps de OAuth.
 - **Papéis e equipes:** não existem no recon, então não foram criados.
 - **O banco é acessado pelo servidor como o usuário logado.** `asUser()` define o papel `authenticated` e o `sub` do JWT, exatamente como o Supabase faz, então o RLS vale também dentro do servidor. Só três coisas rodam como dono do banco: o webhook, a gravação da acusação corrigida e as tarefas agendadas.
@@ -101,4 +101,7 @@ npm run db:seed        # migrações + produto inicial
 npm run db:local       # SÓ banco local: cria o "auth" de teste + migrações + seed
 npm run test:rls       # regras de acesso com dois usuários (banco local)
 npm run test:webhook   # eventos do Stripe assinados contra o servidor local
+npm run test:e2e       # suíte completa (usa o Stripe simulado e2e/stripe-mock.mjs)
 ```
+
+`STRIPE_API_BASE` aponta o SDK do Stripe para o simulador. Só funciona fora de produção e nunca deve estar definida no servidor real.

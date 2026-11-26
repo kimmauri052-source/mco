@@ -10,7 +10,8 @@ export default async function GuidedLayout({ children, params }: { children: Rea
   const ctx = await caseContext(locale, slug);
   return (
     <CaseNotesShell ctx={ctx} slug={slug}>
-      <main id="conteudo" className="mx-auto w-full max-w-content px-4 pb-8 sm:px-8 lg:px-10">{children}</main>
+      {/* coluna de leitura centralizada; cabeçalho e rodapé fixos (data-full) ocupam a largura toda */}
+      <main id="conteudo" className="w-full px-4 pb-8 sm:px-8 lg:px-10 [&>*:not([data-full])]:mx-auto [&>*:not([data-full])]:max-w-reading">{children}</main>
     </CaseNotesShell>
   );
 }

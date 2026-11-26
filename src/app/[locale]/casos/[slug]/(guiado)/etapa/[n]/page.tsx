@@ -45,7 +45,7 @@ export default async function StagePage({ params, searchParams }: P) {
         </>
       )}
 
-      <form action={next} data-sticky-cta className="sticky bottom-0 z-10 -mx-4 mt-10 border-t border-border bg-bg/95 px-4 py-3 backdrop-blur sm:-mx-8 sm:px-8 lg:-mx-10 lg:px-10">
+      <form action={next} data-sticky-cta data-full className="sticky bottom-0 z-10 -mx-4 mt-10 border-t border-border bg-bg/95 px-4 py-3 backdrop-blur sm:-mx-8 sm:px-8 lg:-mx-10 lg:px-10">
         <Button type="submit" variant={n === 5 ? "primary" : "highlight"} size="lg" full className="mx-auto max-w-reading">
           {n === 5 ? t("stage.toAccuse") : t("stage.next", { name: name(n + 1) })}<ArrowRight aria-hidden className="size-4" />
         </Button>
