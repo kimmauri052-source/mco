@@ -1,0 +1,29 @@
+{
+  "slug": "plano-de-encontros", "locale": "pt-BR", "bonus": true, "audience": ["casal"], "adult": false,
+  "title": "Plano de Encontros",
+  "subtitle": "Vinte ideias para sair da rotina. Marquem as que já fizeram.",
+  "players": "2 pessoas", "itemLabel": "ideias", "mode": "checklist",
+  "howTo": ["Escolham uma ideia por semana.", "Marquem quando fizerem: fica salvo na conta.", "No fim do mês, escolham a favorita e repitam."],
+  "items": [
+    "Cozinhar uma receita de um país que nenhum dos dois conhece",
+    "Piquenique em uma praça nova",
+    "Noite de jogo de tabuleiro sem celular",
+    "Assistir ao nascer do sol",
+    "Visitar um museu e escolher a pior obra",
+    "Montar uma playlist um para o outro",
+    "Resolver um caso de mistério juntos",
+    "Aula experimental de dança",
+    "Escrever uma carta à mão",
+    "Passeio de bicicleta sem destino",
+    "Maratona de filmes de um mesmo diretor",
+    "Feira de rua e comprar uma fruta que nunca provaram",
+    "Jantar à luz de velas em casa",
+    "Fazer uma trilha curta",
+    "Noite de karaokê",
+    "Visitar a primeira rua onde se encontraram",
+    "Fotografar a cidade como turistas",
+    "Montar um quebra-cabeça de mil peças",
+    "Café da manhã na cama, cada um faz o do outro",
+    "Planejar a próxima viagem no mapa"
+  ]
+}

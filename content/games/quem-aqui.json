@@ -1,0 +1,19 @@
+{
+  "slug": "quem-aqui", "locale": "pt-BR", "bonus": false, "audience": ["grupo"], "adult": false,
+  "title": "Quem Aqui…?",
+  "subtitle": "O grupo aponta. Ninguém escapa.",
+  "players": "3 a 10 pessoas", "itemLabel": "cartas", "mode": "cards",
+  "howTo": ["Leia a carta em voz alta.", "Contem até três e todos apontam para alguém.", "Quem receber mais dedos conta uma história que prove (ou desminta) a fama."],
+  "items": [
+    "Quem aqui se perderia com o GPS ligado?",
+    "Quem aqui sobreviveria a um filme de terror?",
+    "Quem aqui já esqueceu o próprio aniversário?",
+    "Quem aqui viraria detetive particular?",
+    "Quem aqui chega atrasado no próprio casamento?",
+    "Quem aqui ganharia um reality show?",
+    "Quem aqui guarda segredo melhor?",
+    "Quem aqui mandaria mensagem para a pessoa errada?",
+    "Quem aqui adotaria dez gatos?",
+    "Quem aqui resolveria um crime só pela linha do tempo?"
+  ]
+}

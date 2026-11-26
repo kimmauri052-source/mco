@@ -1,0 +1,21 @@
+{
+  "slug": "perguntas-para-dois", "locale": "pt-BR", "bonus": false, "audience": ["casal"], "adult": false,
+  "title": "Perguntas para Dois",
+  "subtitle": "Para a conversa ir além do \"como foi seu dia\".",
+  "players": "2 pessoas", "itemLabel": "cartas", "mode": "cards",
+  "howTo": ["Embaralhem e tirem uma carta por vez.", "Os dois respondem, um de cada vez.", "Quem responder primeiro escolhe a próxima carta."],
+  "items": [
+    "Qual lembrança de infância você ainda consegue sentir o cheiro?",
+    "O que você aprendeu tarde demais?",
+    "Que conselho você daria para a pessoa que você era há cinco anos?",
+    "Qual é o lugar onde você mais se sente em casa?",
+    "O que te deixa orgulhoso e que quase ninguém sabe?",
+    "Que hábito meu você roubaria para você?",
+    "Qual foi o dia mais simples e mais feliz que você lembra?",
+    "Do que você tem saudade sem saber bem por quê?",
+    "Que pergunta você gostaria que eu te fizesse mais vezes?",
+    "Se a gente tivesse um dia inteiro sem celular, o que você faria primeiro?",
+    "Qual música te leva de volta a um momento exato?",
+    "O que você quer viver comigo nos próximos doze meses?"
+  ]
+}

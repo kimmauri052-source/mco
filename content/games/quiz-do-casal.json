@@ -1,0 +1,19 @@
+{
+  "slug": "quiz-do-casal", "locale": "pt-BR", "bonus": false, "audience": ["casal"], "adult": false,
+  "title": "Quiz do Casal",
+  "subtitle": "Quem conhece mais quem?",
+  "players": "2 pessoas", "itemLabel": "perguntas", "mode": "quiz",
+  "howTo": ["Uma pessoa preenche as respostas sobre si mesma. Ficam salvas na sua conta.", "A outra tenta adivinhar cada resposta em voz alta.", "Revelem uma por uma: cada acerto vale um ponto.", "Depois, troquem de lugar."],
+  "items": [
+    "Comida que eu pediria no último jantar",
+    "Filme que eu vejo de novo sem reclamar",
+    "Meu maior medo bobo",
+    "Lugar onde eu queria acordar amanhã",
+    "Primeira coisa que eu faço ao chegar em casa",
+    "Apelido de infância",
+    "Talento escondido",
+    "O presente que mais me marcou",
+    "Matéria preferida na escola",
+    "Minha ideia de domingo perfeito"
+  ]
+}

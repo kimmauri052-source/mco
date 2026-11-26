@@ -1,0 +1,337 @@
+{
+  "slug": "a-chave-do-sotao",
+  "number": 1,
+  "kind": "caso",
+  "status": "publicado",
+  "difficulty": "media",
+  "duration": [20, 30],
+  "cover": "/cases/a-chave-do-sotao/capa.svg",
+  "title": "A Chave do Sótão",
+  "tagline": "Uma pianista ao pé da escada. Um sótão trancado. E uma chave que estava no bolso errado.",
+  "intro": {
+    "whatHappened": "Helena Bastos, pianista aposentada, foi encontrada morta ao pé da escada que leva ao sótão da casa dela, numa manhã de domingo. Parece uma queda. A porta do sótão estava trancada e a chave estava no bolso do roupão. Três pessoas tinham motivo e acesso à casa.",
+    "mission": "Descobrir se foi acidente ou crime. Se foi crime: quem foi, por quê e a que horas Helena morreu."
+  },
+  "briefing": {
+    "agency": "Delegacia de Polícia de Vila Serena (fictícia)",
+    "caseNumber": "IP 0417/2024",
+    "date": "Domingo, 15 de setembro de 2024",
+    "time": "07:10 — corpo encontrado",
+    "place": "Casa da família Bastos · Rua das Pedras, 88, Vila Serena",
+    "unit": "1º Distrito · Del. Marta Quintela",
+    "headline": "Morte na escada do sótão",
+    "summary": "Helena Bastos, 68 anos, foi encontrada sem vida ao pé da escada do sótão pela governanta, às 07:10. Tinha uma lesão na cabeça. A porta do sótão, no alto da escada, estava trancada."
+  },
+  "victim": {
+    "name": "Helena Bastos",
+    "age": 68,
+    "photo": "/cases/a-chave-do-sotao/helena.svg",
+    "facts": [
+      { "label": "Ocupação", "value": "Pianista aposentada. Dava aulas no sótão, onde fica o piano." },
+      { "label": "Família", "value": "Viúva. Um filho, Otávio, que mora em Belo Horizonte." },
+      { "label": "Costume", "value": "Dormia tarde. Passava a noite no sótão, tocando ou lendo." },
+      { "label": "Planos", "value": "Pretendia doar a casa a uma fundação cultural." }
+    ]
+  },
+  "people": [
+    {
+      "id": "lucia",
+      "code": "INT-01",
+      "name": "Lúcia",
+      "fullName": "Lúcia Menezes",
+      "age": 52,
+      "role": "Governanta há 20 anos",
+      "photo": "/cases/a-chave-do-sotao/lucia.svg",
+      "statement": "Folguei no sábado à tarde e dormi na casa da minha irmã. Voltei no primeiro ônibus e encontrei a Dona Helena na escada.",
+      "relation": "Governanta da casa há vinte anos. Tem as chaves e o código do alarme.",
+      "motive": "Helena tinha comentado que, com a doação da casa, não precisaria mais de governanta.",
+      "facts": [
+        "Saiu de casa no sábado às 15:30.",
+        "Foi ela quem encontrou o corpo e chamou a polícia.",
+        "Sabe onde fica cada chave da casa."
+      ],
+      "docIds": ["int-lucia", "comprovantes", "alarme"]
+    },
+    {
+      "id": "otavio",
+      "code": "INT-02",
+      "name": "Otávio",
+      "fullName": "Otávio Bastos",
+      "age": 45,
+      "role": "Filho · arquiteto em Belo Horizonte",
+      "photo": "/cases/a-chave-do-sotao/otavio.svg",
+      "statement": "Passei o sábado inteiro em Belo Horizonte. Liguei para a minha mãe às 23:20, conversamos um pouco e ela estava bem.",
+      "relation": "Filho único e herdeiro. Cresceu na casa e tem o código do alarme.",
+      "motive": "Negociava a venda da casa para um grupo hoteleiro. A mãe se recusava a vender.",
+      "facts": [
+        "Diz que não vai a Vila Serena há três semanas.",
+        "Trocou mensagens tensas com a mãe no sábado à noite.",
+        "Afirma ter falado com ela por telefone às 23:20."
+      ],
+      "docIds": ["int-otavio", "secretaria", "pedagio", "papeis"]
+    },
+    {
+      "id": "bruno",
+      "code": "INT-03",
+      "name": "Bruno",
+      "fullName": "Bruno Kato",
+      "age": 29,
+      "role": "Afinador de pianos · músico",
+      "photo": "/cases/a-chave-do-sotao/bruno.svg",
+      "statement": "Afinei o piano do sótão das sete às dez, mais ou menos. Ela estava ótima. Saí direto para tocar no Bar do Largo.",
+      "relation": "Ex-aluno de Helena. Afina o piano dela todo mês.",
+      "motive": "Helena tinha prometido deixar o piano para a escola de música dele, mas mudou de ideia com a doação.",
+      "facts": [
+        "Esteve na casa no sábado à noite.",
+        "Entra sempre pela porta da frente e sobe direto ao sótão.",
+        "Foi o último a ver Helena, segundo ele mesmo."
+      ],
+      "docIds": ["int-bruno", "alarme", "comprovantes"]
+    }
+  ],
+  "scene": {
+    "image": "/cases/a-chave-do-sotao/cena.svg",
+    "caption": "Escada e sótão · 08:05 · Foto da perícia depois que o sótão foi aberto.",
+    "alt": "Ilustração do sótão: escada à esquerda, piano de cauda ao fundo, mesa redonda com duas xícaras à direita."
+  },
+  "evidence": [
+    {
+      "id": "chave-azul",
+      "code": "EV-01",
+      "marker": "1",
+      "kind": "indicio",
+      "title": "Chave com etiqueta azul",
+      "location": "Bolso do roupão da vítima",
+      "image": "/cases/a-chave-do-sotao/ev-chave-azul.svg",
+      "body": "Chave do sótão presa a uma etiqueta azul escrita à mão: **\"cópia\"**. Foi com ela que a perícia abriu a porta. Segundo a governanta, essa cópia fica pendurada no quadro de chaves da cozinha.",
+      "x": 16, "y": 78
+    },
+    {
+      "id": "chave-vermelha",
+      "code": "EV-02",
+      "marker": "2",
+      "kind": "indicio",
+      "title": "Chave com fita vermelha",
+      "location": "Sobre o piano, dentro do sótão",
+      "image": "/cases/a-chave-do-sotao/ev-chave-vermelha.svg",
+      "body": "Outra chave do sótão, amarrada a uma fita de veludo vermelho. É a chave pessoal de Helena. Estava em cima do piano, do lado de dentro da porta trancada.",
+      "x": 52, "y": 40
+    },
+    {
+      "id": "xicaras",
+      "code": "EV-03",
+      "marker": "3",
+      "kind": "indicio",
+      "title": "Duas xícaras de chá",
+      "location": "Mesa redonda do sótão",
+      "image": "/cases/a-chave-do-sotao/ev-xicaras.svg",
+      "body": "Duas xícaras de chá de erva-cidreira, uma vazia e outra pela metade, ainda com o saquinho dentro. O bule estava frio. A perícia colheu as duas para exame.",
+      "x": 80, "y": 62
+    },
+    {
+      "id": "ref-escada",
+      "code": "EV-04",
+      "marker": "A",
+      "kind": "referencia",
+      "title": "Escada do sótão",
+      "location": "Doze degraus de madeira",
+      "body": "Corrimão firme, nenhum degrau quebrado ou solto. Tapete da base fora do lugar.",
+      "x": 22, "y": 52
+    },
+    {
+      "id": "ref-estojo",
+      "code": "EV-05",
+      "marker": "B",
+      "kind": "referencia",
+      "title": "Estojo de afinação",
+      "location": "Banco do piano",
+      "body": "Estojo de ferramentas de afinador, fechado e guardado. Bruno disse que esqueceu o estojo e voltaria para buscar na segunda.",
+      "x": 46, "y": 66
+    },
+    {
+      "id": "foto-bar",
+      "code": "C1",
+      "marker": "C1",
+      "kind": "midia",
+      "title": "Foto publicada pelo Bar do Largo",
+      "location": "Rede social do bar · 22:47",
+      "image": "/cases/a-chave-do-sotao/ev-bar.svg",
+      "body": "Foto do palco do Bar do Largo publicada às 22:47 com a legenda \"casa cheia hoje!\". Bruno aparece ao piano elétrico. O dono do bar confirma que ele tocou das 22:20 à meia-noite."
+    }
+  ],
+  "documents": [
+    {
+      "id": "relatorio",
+      "code": "DOC-01",
+      "group": "oficial",
+      "icon": "report",
+      "title": "Relatório de ocorrência",
+      "subtitle": "1º Distrito · 15/09/2024",
+      "body": "### Atendimento\nChamado recebido às **07:14**. A governanta Lúcia Menezes relatou ter encontrado a patroa caída ao pé da escada do sótão.\n\n### Local\nCorpo em decúbito lateral no hall, ao pé de uma escada de doze degraus. Porta do sótão, no topo, **trancada**. A chave com etiqueta azul foi encontrada no bolso do roupão da vítima e usada pela perícia para abrir a porta às 08:02.\n\n### Vizinhança\nO vizinho da casa 90, Sr. Aldo Freitas, declarou ter ouvido **um baque forte vindo da casa por volta das 22:40**, \"logo depois que acabou o jornal\". Achou que fosse um móvel e não foi verificar.\n\n### Observação\nPortas e janelas sem sinais de arrombamento."
+    },
+    {
+      "id": "laudo",
+      "code": "DOC-02",
+      "group": "oficial",
+      "icon": "lab",
+      "title": "Laudo preliminar",
+      "subtitle": "Instituto Médico Legal · 15/09/2024",
+      "body": "### Causa da morte\nTraumatismo craniano compatível com queda de escada.\n\n### Hora estimada\nEntre **22:00 e 00:30** de sábado, 14/09.\n\n### Outros achados\n- Duas marcas arroxeadas recentes na parte de cima do braço esquerdo, **compatíveis com preensão por mão de adulto**.\n- Nenhum sinal de defesa nas mãos.\n\n> A combinação das marcas no braço com a queda não permite descartar que a vítima tenha sido empurrada."
+    },
+    {
+      "id": "int-lucia",
+      "code": "INT-01",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Lúcia Menezes",
+      "subtitle": "Governanta · 15/09/2024 · 09:30",
+      "body": "> \"Saí no sábado às três e meia e peguei o ônibus das 15:45 para a casa da minha irmã, em Pedra Alta. Voltei no primeiro ônibus de domingo e cheguei às 06:50.\"\n\n> \"A cópia da chave do sótão fica no quadro de chaves da cozinha, com a etiqueta azul. A Dona Helena usava a dela, com a fita vermelha. **Ela nunca trancava o sótão quando estava em casa**, só quando viajava.\"\n\n> \"Ela só fazia chá para a família. Para aluno ou afinador, era água.\"\n\n> \"O Bruno entra sempre pela frente e sobe direto. Nunca pisou na minha cozinha.\""
+    },
+    {
+      "id": "int-otavio",
+      "code": "INT-02",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Otávio Bastos",
+      "subtitle": "Filho · 15/09/2024 · 13:10",
+      "body": "> \"Não venho a Vila Serena faz umas três semanas. Sábado eu fiquei em Belo Horizonte, em casa, trabalhando num projeto.\"\n\n> \"Liguei para a minha mãe às 23:20. Ela atendeu, falamos uns dois minutos. Estava cansada, mas bem.\"\n\n> \"A gente discordava sobre a casa, sim. Mas era uma conversa de família, nada demais.\"\n\nQuestionado sobre o código do alarme, declarou que \"tem, mas nunca usa\"."
+    },
+    {
+      "id": "int-bruno",
+      "code": "INT-03",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Bruno Kato",
+      "subtitle": "Afinador · 15/09/2024 · 11:00",
+      "body": "> \"Cheguei umas sete. Ela abriu a porta da frente e subimos. Afinei até quase dez, ela ficou lendo no sofá do sótão.\"\n\n> \"Ela me deu um copo d'água. Não tomamos chá.\"\n\n> \"Saí pela frente, deixei o estojo lá porque ia voltar segunda, e fui de bicicleta para o Bar do Largo. Toquei até meia-noite.\"\n\n> \"Quando saí, ela disse que ia ficar mais um pouco lá em cima. A porta do sótão ficou aberta.\""
+    },
+    {
+      "id": "alarme",
+      "code": "DOC-03",
+      "group": "registro",
+      "icon": "alarm",
+      "title": "Registro da central de alarme",
+      "subtitle": "Central instalada em agosto · eventos de 14 e 15/09",
+      "body": "A central registra quem desarma e rearma o alarme pelo código pessoal de cada usuário.\n\n| Data | Hora | Evento | Porta | Usuário |\n| --- | --- | --- | --- | --- |\n| 14/09 | 15:31 | Porta aberta | Frente | — |\n| 14/09 | 18:56 | Porta aberta | Frente | — |\n| 14/09 | 21:52 | Porta aberta | Frente | — |\n| 14/09 | 21:53 | Alarme armado (perímetro) | — | 1 · Helena |\n| 14/09 | 22:31 | Alarme desarmado | Fundos | 3 · Otávio |\n| 14/09 | 22:31 | Porta aberta | Fundos | — |\n| 14/09 | 22:52 | Porta aberta | Fundos | — |\n| 14/09 | 22:53 | Alarme armado (perímetro) | — | 3 · Otávio |\n| 15/09 | 06:51 | Alarme desarmado | Frente | 4 · Lúcia |\n\nUsuários cadastrados: 1 Helena · 2 técnico · 3 Otávio · 4 Lúcia."
+    },
+    {
+      "id": "secretaria",
+      "code": "DOC-04",
+      "group": "registro",
+      "icon": "phone",
+      "title": "Secretária eletrônica do telefone fixo",
+      "subtitle": "Aparelho da sala · mensagens gravadas",
+      "body": "O telefone fixo atende automaticamente depois de quatro toques.\n\n| Data | Hora | Número | Duração | Conteúdo |\n| --- | --- | --- | --- | --- |\n| 13/09 | 16:02 | Consultório Dr. Paiva | 0:21 | Confirmação de consulta |\n| 14/09 | 23:20 | Celular de Otávio | 1:58 | **Sem fala. Ruído de carro.** |\n\nNenhuma ligação do dia 14 foi atendida por uma pessoa: o aparelho registra \"atendida pela secretária\" nas duas."
+    },
+    {
+      "id": "pedagio",
+      "code": "DOC-05",
+      "group": "registro",
+      "icon": "toll",
+      "title": "Extrato da tag de pedágio",
+      "subtitle": "Carro de Otávio Bastos · 14/09/2024",
+      "body": "Extrato obtido com a concessionária da rodovia, a pedido da delegada.\n\n| Hora | Praça | Sentido |\n| --- | --- | --- |\n| 21:58 | Praça Serra Alta | Vila Serena |\n| 23:41 | Praça Serra Alta | Belo Horizonte |\n\nA praça fica a cerca de 25 minutos de carro da casa de Helena."
+    },
+    {
+      "id": "papeis",
+      "code": "DOC-06",
+      "group": "registro",
+      "icon": "papers",
+      "title": "Papéis da escrivaninha do sótão",
+      "subtitle": "Minuta de doação e e-mail impresso",
+      "body": "### Minuta de escritura de doação\nDoadora: Helena Bastos. Donatária: Fundação Casa das Artes de Vila Serena. Objeto: o imóvel da Rua das Pedras, 88. **Assinatura marcada para segunda-feira, 16/09, às 10h, no cartório.**\n\n### E-mail impresso, encaminhado por Otávio à mãe em 10/09\n> \"Otávio, a diretoria aprovou a compra do imóvel pelo valor combinado, desde que a escritura saia até o fim do ano. **Se houver doação ou tombamento, a proposta está cancelada.**\" — Grupo Hoteleiro (assinatura ilegível)\n\nNa margem, à mão, com a letra de Helena: \"Não.\""
+    },
+    {
+      "id": "mensagens",
+      "code": "DOC-07",
+      "group": "registro",
+      "icon": "message",
+      "title": "Mensagens do celular de Helena",
+      "subtitle": "Conversas de 14/09/2024",
+      "body": "| Hora | De | Para | Mensagem |\n| --- | --- | --- | --- |\n| 19:05 | Helena | Otávio | \"Segunda eu assino com a Fundação. Não adianta insistir.\" |\n| 19:11 | Otávio | Helena | \"Vamos conversar antes. Por favor.\" |\n| 19:12 | Helena | Otávio | \"Já conversamos demais.\" |\n| 22:36 | Helena | Lúcia | \"Lúcia, amanhã traz pão de queijo. Vou precisar de você cedo.\" |\n\nA mensagem das 22:36 é a última enviada pelo aparelho."
+    },
+    {
+      "id": "comprovantes",
+      "code": "DOC-08",
+      "group": "registro",
+      "icon": "receipt",
+      "title": "Comprovantes e confirmações",
+      "subtitle": "Ônibus de Lúcia · show de Bruno",
+      "body": "### Lúcia Menezes\nPassagens da Viação Serrana: **14/09, 15:45**, Vila Serena → Pedra Alta, e **15/09, 05:40**, Pedra Alta → Vila Serena (chegada prevista às 06:45). A irmã, Rosa Menezes, confirma que Lúcia jantou e dormiu na casa dela.\n\n### Bruno Kato\nO dono do Bar do Largo confirma que Bruno chegou às 22:10 e tocou **das 22:20 à 00:00**, sem intervalo. O bar fica a 15 minutos de bicicleta da casa de Helena."
+    }
+  ],
+  "timeline": [
+    { "at": "2024-09-14T15:31", "type": "registro", "text": "Lúcia sai pela porta da frente.", "sources": ["DOC-03", "DOC-08"], "people": ["lucia"] },
+    { "at": "2024-09-14T15:45", "type": "documento", "text": "Lúcia embarca no ônibus para Pedra Alta.", "sources": ["DOC-08"], "people": ["lucia"] },
+    { "at": "2024-09-14T18:56", "type": "registro", "text": "A porta da frente é aberta: Bruno chega.", "sources": ["DOC-03", "INT-03"], "people": ["bruno", "vitima"] },
+    { "at": "2024-09-14T19:05", "type": "registro", "text": "Helena avisa Otávio que assina a doação na segunda.", "sources": ["DOC-07"], "people": ["vitima", "otavio"] },
+    { "at": "2024-09-14T19:11", "type": "registro", "text": "Otávio pede para conversar antes.", "sources": ["DOC-07"], "people": ["otavio"] },
+    { "at": "2024-09-14T21:52", "type": "registro", "text": "A porta da frente é aberta: Bruno sai.", "sources": ["DOC-03", "INT-03"], "people": ["bruno"] },
+    { "at": "2024-09-14T21:53", "type": "registro", "text": "Helena arma o alarme com o próprio código.", "sources": ["DOC-03"], "people": ["vitima"] },
+    { "at": "2024-09-14T21:58", "type": "registro", "text": "O carro de Otávio passa pelo pedágio rumo a Vila Serena.", "sources": ["DOC-05"], "people": ["otavio"] },
+    { "at": "2024-09-14T22:20", "type": "depoimento", "text": "Bruno começa a tocar no Bar do Largo.", "sources": ["DOC-08", "C1"], "people": ["bruno"] },
+    { "at": "2024-09-14T22:31", "type": "registro", "text": "O alarme é desarmado com o código de Otávio; a porta dos fundos é aberta.", "sources": ["DOC-03"], "people": ["otavio"] },
+    { "at": "2024-09-14T22:36", "type": "registro", "text": "Helena manda mensagem para Lúcia.", "sources": ["DOC-07"], "people": ["vitima", "lucia"] },
+    { "at": "2024-09-14T22:40", "type": "depoimento", "text": "O vizinho ouve um baque forte vindo da casa.", "sources": ["DOC-01"], "people": [] },
+    { "at": "2024-09-14T22:47", "type": "documento", "text": "O bar publica foto de Bruno no palco.", "sources": ["C1"], "people": ["bruno"] },
+    { "at": "2024-09-14T22:52", "type": "registro", "text": "A porta dos fundos é aberta de novo.", "sources": ["DOC-03"], "people": [] },
+    { "at": "2024-09-14T22:53", "type": "registro", "text": "O alarme é armado com o código de Otávio.", "sources": ["DOC-03"], "people": ["otavio"] },
+    { "at": "2024-09-14T23:20", "type": "registro", "text": "Ligação do celular de Otávio cai na secretária eletrônica: 1:58 sem fala.", "sources": ["DOC-04"], "people": ["otavio"] },
+    { "at": "2024-09-14T23:41", "type": "registro", "text": "O carro de Otávio passa pelo pedágio rumo a Belo Horizonte.", "sources": ["DOC-05"], "people": ["otavio"] },
+    { "at": "2024-09-15T06:51", "type": "registro", "text": "Lúcia chega e desarma o alarme pela frente.", "sources": ["DOC-03", "DOC-08"], "people": ["lucia"] },
+    { "at": "2024-09-15T07:10", "type": "depoimento", "text": "Lúcia encontra Helena ao pé da escada.", "sources": ["INT-01", "DOC-01"], "people": ["lucia", "vitima"] },
+    { "at": "2024-09-15T08:02", "type": "documento", "text": "A perícia abre o sótão com a chave de etiqueta azul.", "sources": ["DOC-01", "EV-01"], "people": [] }
+  ],
+  "timelineFilters": [
+    { "id": "noite", "label": "Noite de sábado", "from": "2024-09-14T18:00", "to": "2024-09-15T00:00" },
+    { "id": "janela", "label": "22:00 – 23:00", "from": "2024-09-14T22:00", "to": "2024-09-14T23:00" }
+  ],
+  "reflection": [
+    "Se Helena nunca trancava o sótão quando estava em casa, quem trancou a porta, e com qual chave?",
+    "Para quem Helena teria servido chá depois que Bruno foi embora?",
+    "A ligação das 23:20 prova que ela estava viva?",
+    "Onde estava cada pessoa entre 22:30 e 22:55?"
+  ],
+  "accusation": {
+    "whoPrompt": "Quem é responsável pela morte de Helena?",
+    "who": [
+      { "key": "lucia", "label": "Lúcia Menezes", "personId": "lucia" },
+      { "key": "otavio", "label": "Otávio Bastos", "personId": "otavio" },
+      { "key": "bruno", "label": "Bruno Kato", "personId": "bruno" },
+      { "key": "acidente", "label": "Ninguém: foi uma queda acidental" }
+    ],
+    "motivePrompt": "Qual foi o motivo?",
+    "motive": [
+      { "key": "m-heranca", "label": "Receber a herança mais cedo" },
+      { "key": "m-doacao", "label": "Impedir a doação que cancelaria a venda da casa" },
+      { "key": "m-demissao", "label": "Vingança por uma demissão anunciada" },
+      { "key": "m-piano", "label": "Ficar com o piano que tinha sido prometido" }
+    ],
+    "timePrompt": "A que horas Helena morreu?",
+    "time": [
+      { "key": "t-2152", "label": "Por volta das 21:52" },
+      { "key": "t-2240", "label": "Por volta das 22:40" },
+      { "key": "t-2320", "label": "Depois das 23:20" },
+      { "key": "t-0650", "label": "Perto das 06:50 de domingo" }
+    ],
+    "evidencePrompt": "Que provas sustentam a sua acusação?",
+    "evidence": {
+      "min": 2,
+      "max": 6,
+      "options": [
+        { "key": "e-alarme", "label": "Alarme desarmado com o código de Otávio às 22:31 e rearmado às 22:53" },
+        { "key": "e-pedagio", "label": "Carro de Otávio no pedágio às 21:58 e às 23:41" },
+        { "key": "e-secretaria", "label": "A ligação das 23:20 caiu na secretária eletrônica, sem fala" },
+        { "key": "e-chave-azul", "label": "No bolso estava a cópia da cozinha, não a chave pessoal de Helena" },
+        { "key": "e-xicaras", "label": "Duas xícaras de chá: Helena só fazia chá para a família" },
+        { "key": "e-mensagem", "label": "Última mensagem de Helena às 22:36" },
+        { "key": "e-vizinho", "label": "O vizinho ouviu um baque às 22:40" },
+        { "key": "e-minuta", "label": "Doação marcada para segunda e proposta do hotel condicionada a ela" },
+        { "key": "e-laudo", "label": "Marcas de mão no braço da vítima" },
+        { "key": "e-bar", "label": "Foto de Bruno no palco às 22:47" },
+        { "key": "e-onibus", "label": "Passagens de ônibus de Lúcia" },
+        { "key": "e-escada", "label": "A escada não tem degrau quebrado" }
+      ]
+    }
+  }
+}

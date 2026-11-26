@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Capa: escada escura subindo para uma porta iluminada">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2e241d"/><stop offset="1" stop-color="#0d0b0a"/></linearGradient>
+<radialGradient id="d" cx=".72" cy=".22" r=".35"><stop offset="0" stop-color="#ffd59a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd59a" stop-opacity="0"/></radialGradient></defs>
+<rect width="800" height="500" fill="url(#b)"/><rect width="800" height="500" fill="url(#d)"/>
+<rect x="540" y="40" width="90" height="140" fill="#1a120c" stroke="#5a4330" stroke-width="6"/><rect x="556" y="56" width="58" height="110" fill="#f3c98a" opacity=".25"/>
+<circle cx="604" cy="112" r="5" fill="#d8b46a"/>
+<g fill="#3b2b1f" stroke="#1a120c" stroke-width="3"><rect x="120" y="460" width="560" height="16"/><rect x="160" y="432" width="520" height="16"/><rect x="200" y="404" width="480" height="16"/><rect x="240" y="376" width="440" height="16"/><rect x="280" y="348" width="400" height="16"/><rect x="320" y="320" width="360" height="16"/><rect x="360" y="292" width="320" height="16"/><rect x="400" y="264" width="280" height="16"/><rect x="440" y="236" width="240" height="16"/><rect x="480" y="208" width="200" height="16"/></g>
+<g transform="translate(250 380) rotate(-18)"><rect width="60" height="14" rx="4" fill="#cfc8ba"/><circle cx="-8" cy="7" r="14" fill="none" stroke="#cfc8ba" stroke-width="6"/><rect x="60" y="2" width="28" height="10" fill="#3a6db3"/></g>
+</svg>

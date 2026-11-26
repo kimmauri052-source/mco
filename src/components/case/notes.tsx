@@ -1,0 +1,137 @@
+"use client";
+import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from "react";
+import { NotebookPen, X, Trash2 } from "lucide-react";
+import { saveNotes } from "@/lib/actions";
+import { Button, cx } from "@/components/ui";
+
+type Status = "idle" | "saving" | "saved" | "error";
+export type NotesLabels = Record<"title" | "placeholder" | "saved" | "saving" | "error" | "idle" | "clear" | "clearConfirm" | "add" | "close" | "label", string>;
+
+interface Ctx {
+  body: string; setBody: (s: string) => void; status: Status; savedAt: string | null;
+  open: boolean; setOpen: (b: boolean) => void; append: (ref: string) => void; retry: () => void; labels: NotesLabels;
+}
+const NotesCtx = createContext<Ctx | null>(null);
+export const useNotes = () => {
+  const c = useContext(NotesCtx);
+  if (!c) throw new Error("NotesProvider ausente");
+  return c;
+};
+
+export function NotesProvider({ slug, initial, initialAt, labels, children }: { slug: string; initial: string; initialAt: string | null; labels: NotesLabels; children: ReactNode }) {
+  const [body, setBodyState] = useState(initial);
+  const [status, setStatus] = useState<Status>("idle");
+  const [savedAt, setSavedAt] = useState<string | null>(initialAt);
+  const [open, setOpen] = useState(false);
+  const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const latest = useRef(body);
+  const dirty = useRef(false);
+
+  const flush = useCallback(async () => {
+    if (!dirty.current) return;
+    dirty.current = false;
+    setStatus("saving");
+    try {
+      const r = await saveNotes(slug, latest.current);
+      setSavedAt(r.updatedAt); setStatus("saved");
+    } catch {
+      dirty.current = true; setStatus("error");
+    }
+  }, [slug]);
+
+  const setBody = useCallback((s: string) => {
+    latest.current = s; dirty.current = true; setBodyState(s);
+    if (timer.current) clearTimeout(timer.current);
+    timer.current = setTimeout(flush, 800);
+  }, [flush]);
+
+  useEffect(() => {
+    const onHide = () => { if (document.visibilityState === "hidden") flush(); };
+    document.addEventListener("visibilitychange", onHide);
+    return () => { document.removeEventListener("visibilitychange", onHide); flush(); };
+  }, [flush]);
+
+  const append = useCallback((ref: string) => {
+    const cur = latest.current;
+    setBody(`${cur}${cur && !cur.endsWith("\n") ? "\n" : ""}[${ref}] `);
+    setOpen(true);
+  }, [setBody]);
+
+  return <NotesCtx.Provider value={{ body, setBody, status, savedAt, open, setOpen, append, retry: flush, labels }}>{children}</NotesCtx.Provider>;
+}
+
+export function NotesStatus() {
+  const { status, savedAt, labels, retry } = useNotes();
+  const time = savedAt ? new Date(savedAt).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }) : null;
+  return (
+    <p aria-live="polite" className={cx("text-xs", status === "error" ? "text-danger" : "text-muted")}>
+      {status === "saving" ? labels.saving
+        : status === "error" ? <button type="button" onClick={retry} className="underline">{labels.error}</button>
+        : time ? labels.saved.replace("{time}", time) : labels.idle}
+    </p>
+  );
+}
+
+export function NotesEditor({ autoFocus, tall }: { autoFocus?: boolean; tall?: boolean }) {
+  const { body, setBody, labels } = useNotes();
+  const ref = useRef<HTMLTextAreaElement>(null);
+  useEffect(() => {
+    if (autoFocus && ref.current) { const el = ref.current; el.focus(); el.setSelectionRange(el.value.length, el.value.length); }
+  }, [autoFocus]);
+  return (
+    <textarea ref={ref} aria-label={labels.label} value={body} onChange={(e) => setBody(e.target.value)} placeholder={labels.placeholder} maxLength={50000}
+      className={cx("w-full resize-y rounded-md border border-border-input bg-surface p-3 text-base leading-relaxed placeholder:text-subtle", tall ? "min-h-[50vh]" : "min-h-[40vh]")} />
+  );
+}
+
+export function ClearNotes() {
+  const { setBody, labels, body } = useNotes();
+  return (
+    <Button variant="danger-outline" size="sm" disabled={!body} onClick={() => { if (confirm(labels.clearConfirm)) setBody(""); }}>
+      <Trash2 aria-hidden className="size-3.5" />{labels.clear}
+    </Button>
+  );
+}
+
+export function NotesToggle() {
+  const { setOpen, labels } = useNotes();
+  return (
+    <button type="button" onClick={() => setOpen(true)} aria-label={labels.title}
+      className="grid size-10 place-items-center rounded-md text-muted hover:bg-surface-raised hover:text-text">
+      <NotebookPen aria-hidden className="size-5" />
+    </button>
+  );
+}
+
+export function AddNote({ refCode, variant = "secondary" }: { refCode: string; variant?: "secondary" | "ghost" }) {
+  const { append, labels } = useNotes();
+  return (
+    <Button variant={variant} size={variant === "ghost" ? "sm" : "lg"} onClick={() => append(refCode)}>
+      <NotebookPen aria-hidden className="size-4" />{variant === "ghost" ? "+ nota" : labels.add}
+    </Button>
+  );
+}
+
+export function NotesDrawer() {
+  const { open, setOpen, labels } = useNotes();
+  const dialog = useRef<HTMLDialogElement>(null);
+  useEffect(() => {
+    const d = dialog.current; if (!d) return;
+    if (open && !d.open) d.showModal();
+    if (!open && d.open) d.close();
+  }, [open]);
+  return (
+    <dialog ref={dialog} onClose={() => setOpen(false)} aria-labelledby="notes-title"
+      onClick={(e) => { if (e.target === dialog.current) setOpen(false); }}
+      className="m-0 ml-auto h-dvh max-h-none w-full max-w-[420px] border-l border-border bg-surface-raised p-0 text-text shadow-pop backdrop:bg-overlay/70 open:flex open:flex-col">
+      <div className="flex h-header items-center justify-between border-b border-border px-4">
+        <h2 id="notes-title" className="font-semibold">{labels.title}</h2>
+        <button type="button" onClick={() => setOpen(false)} aria-label={labels.close} className="grid size-10 place-items-center rounded-md text-muted hover:bg-surface hover:text-text"><X aria-hidden className="size-5" /></button>
+      </div>
+      <div className="flex flex-1 flex-col gap-3 p-4">
+        {open && <NotesEditor autoFocus />}
+        <div className="flex items-center justify-between"><NotesStatus /><ClearNotes /></div>
+      </div>
+    </dialog>
+  );
+}

@@ -1,0 +1,22 @@
+{
+  "who": "otavio",
+  "motive": "m-doacao",
+  "time": "t-2240",
+  "evidence": {
+    "key": ["e-alarme", "e-pedagio", "e-secretaria", "e-chave-azul", "e-xicaras", "e-mensagem", "e-vizinho", "e-minuta", "e-laudo"],
+    "minKey": 3,
+    "wrong": ["e-escada"]
+  },
+  "resolution": {
+    "pt-BR": {
+      "title": "Otávio subiu a escada às 22:31",
+      "body": "Otávio não passou a noite em Belo Horizonte. A tag do carro mostra que ele chegou a Vila Serena pouco depois das 22:20 e entrou pela porta dos fundos com o próprio código, às 22:31, sem saber que a central nova registrava cada usuário.\n\nHelena recebeu o filho no sótão e fez chá, como fazia só para a família. Os dois discutiram a doação marcada para segunda: sem ela, o grupo hoteleiro compraria a casa. Às 22:36 Helena mandou a mensagem para Lúcia, já planejando o domingo. Minutos depois, no alto da escada, Otávio a segurou pelo braço. As marcas são do aperto dele. O baque que o vizinho ouviu às 22:40 foi a queda.\n\nPara parecer um acidente de quem descia sozinha, Otávio pegou a cópia da chave no quadro da cozinha, trancou o sótão (escondendo as duas xícaras) e pôs a chave no bolso do roupão da mãe. Mas a chave pessoal de Helena, com a fita vermelha, ficou em cima do piano. E Helena nunca trancava o sótão quando estava em casa.\n\nÀs 22:53 ele rearmou o alarme e saiu. Às 23:20, já na estrada, ligou para o fixo para criar um álibi: a secretária gravou quase dois minutos de ruído de carro. Às 23:41 o pedágio o registrou voltando para Belo Horizonte.\n\nLúcia estava em Pedra Alta, com passagens e a irmã como testemunha. Bruno estava no palco do Bar do Largo desde as 22:20.",
+      "perQuestion": {
+        "who": "Otávio: o único que esteve na casa entre 22:31 e 22:53, comprovado pelo alarme e pelo pedágio.",
+        "motive": "A doação marcada para segunda cancelaria a proposta do grupo hoteleiro. A herança não mudaria nada, porque a casa não seria dele de qualquer forma depois da doação.",
+        "time": "Helena estava viva às 22:36 (mensagem) e o vizinho ouviu a queda às 22:40. A ligação das 23:20 não prova nada: caiu na secretária.",
+        "evidence": "As provas que fecham o caso são o alarme, o pedágio, a secretária eletrônica e a chave no bolso errado. Xícaras, mensagem, vizinho, minuta e laudo reforçam."
+      }
+    }
+  }
+}
