@@ -1,15 +1,14 @@
 import Link from "next/link";
 import { FolderOpen, Camera, Users, Bookmark, FileText, Clock, NotebookPen, Gavel } from "lucide-react";
 import { NavLink } from "@/components/shell/nav-link";
-import { NotesDrawer, NotesProvider } from "@/components/case/notes";
+import { CaseNotesShell } from "@/components/case/notes-shell";
 import { caseContext } from "@/lib/case-context";
-import { db } from "@/lib/server";
 import { cx } from "@/components/ui";
 
 export default async function CaseLayout({ children, params }: { children: React.ReactNode; params: Promise<{ locale: string; slug: string }> }) {
   const { locale, slug } = await params;
-  const { t, c, base, counts, user } = await caseContext(locale, slug);
-  const notes = await db.getNotes(user.id, slug);
+  const ctx = await caseContext(locale, slug);
+  const { t, c, base, counts } = ctx;
   const num = String(c.number).padStart(3, "0");
   const badge = (d: number, total: number) => (
     <span className={cx("text-[11px] tabular-nums", d === total ? "text-success" : "text-subtle")}>{d}/{total}</span>
@@ -23,12 +22,8 @@ export default async function CaseLayout({ children, params }: { children: React
     { href: `${base}/linha-do-tempo`, icon: <Clock />, label: t("case.timeline") },
     { href: `${base}/notas`, icon: <NotebookPen />, label: t("case.notes") },
   ];
-  const labels = {
-    title: t("notes.title"), placeholder: t("notes.placeholder"), saved: t("notes.saved"), saving: t("notes.saving"), error: t("notes.error"),
-    idle: t("notes.idle"), clear: t("notes.clear"), clearConfirm: t("notes.clearConfirm"), add: t("notes.add"), close: t("nav.close"), label: t("notes.label"),
-  };
   return (
-    <NotesProvider slug={slug} locale={locale} draftKey={`${user.id}:${slug}`} initial={notes.body} initialAt={notes.updatedAt} labels={labels}>
+    <CaseNotesShell ctx={ctx} slug={slug}>
       <div className="lg:grid lg:grid-cols-[var(--sidebar-w)_1fr]">
         <aside className="sticky top-0 hidden h-dvh flex-col border-r border-border bg-bg-sidebar px-3 py-6 lg:flex">
           <Link href={`/${locale}/casos`} className="mb-6 block border-b border-border px-3 pb-5">
@@ -54,7 +49,6 @@ export default async function CaseLayout({ children, params }: { children: React
           <main id="conteudo" className="mx-auto w-full max-w-content px-4 pb-16 sm:px-8 lg:px-10">{children}</main>
         </div>
       </div>
-      <NotesDrawer />
-    </NotesProvider>
+    </CaseNotesShell>
   );
 }

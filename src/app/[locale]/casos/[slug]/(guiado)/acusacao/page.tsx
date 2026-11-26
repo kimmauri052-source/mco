@@ -14,7 +14,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
   const L = (k: Parameters<typeof t>[0], v?: Record<string, string | number>) => t(k, v);
   return (
     <>
-      <CaseHeader backHref={`${base}/dossie`} backLabel={t("case.back")} kicker={t("case.number", { n: String(c.number).padStart(3, "0") })} title={t("acc.kicker")} />
+      <CaseHeader focus backHref={`${base}/dossie`} backLabel={t("case.back")} kicker={t("case.number", { n: String(c.number).padStart(3, "0") })} title={t("acc.kicker")} dossierHref={`${base}/dossie`} dossierLabel={t("case.dossier")} />
       <div className="mb-8"><StageStepper current={6} max={progress?.maxStage ?? 1} label={t("stage.progress")} title={t("stage.label", { n: 6, name: t("stage.6") })} /></div>
       <AccusationWizard
         locale={locale} slug={slug}

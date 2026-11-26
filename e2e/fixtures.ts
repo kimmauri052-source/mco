@@ -70,8 +70,10 @@ export const RIGHT = {
 };
 
 /** Varredura de acessibilidade (WCAG 2.2 A/AA). */
-export async function a11y(page: Page, name: string) {
-  const r = await new AxeBuilder({ page: page as never }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"]).analyze();
+export async function a11y(page: Page, name: string, opts: { disable?: string[] } = {}) {
+  let b = new AxeBuilder({ page: page as never }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"]);
+  if (opts.disable?.length) b = b.disableRules(opts.disable);
+  const r = await b.analyze();
   const v = r.violations.map((x) => `${x.id} (${x.impact}): ${x.nodes.length}× ${x.nodes[0]?.target.join(" ")} — ${x.help}`);
   expect(v, `acessibilidade em ${name}`).toEqual([]);
 }
@@ -91,3 +93,9 @@ export const test = base.extend<{ guard: void }>({
   }, { auto: true }],
 });
 export { expect };
+
+/** Chamadas que o app fez ao Stripe simulado (e2e/stripe-mock.mjs). */
+export async function stripeCalls(filter: (c: { method: string; path: string; body: Record<string, string>; idempotencyKey: string | null }) => boolean) {
+  const all = (await (await fetch("http://localhost:12111/__calls")).json()) as { method: string; path: string; body: Record<string, string>; idempotencyKey: string | null }[];
+  return all.filter(filter);
+}

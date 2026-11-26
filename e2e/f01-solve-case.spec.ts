@@ -11,7 +11,9 @@ test.describe("F01 Membro resolve um caso", () => {
     await page.getByRole("button", { name: "Começar investigação" }).click();
     for (let n = 1; n <= 5; n++) {
       await expect(page.getByText(new RegExp(`Etapa ${n} de 7`))).toBeVisible();
-      await a11y(page, `S06.${n} etapa ${n}`);
+      // target-size: o rodapé fixo cobre parte da lista até a pessoa rolar (esperado num rodapé fixo).
+      // O risco real, foco escondido atrás dele, é coberto pelo teste F01-E10.
+      await a11y(page, `S06.${n} etapa ${n}`, { disable: ["target-size"] });
       if (n < 5) await page.getByRole("button", { name: /Próxima etapa/ }).click();
     }
     await page.getByRole("button", { name: "Ir para a acusação" }).click();
@@ -138,5 +140,40 @@ test.describe("F01 Membro resolve um caso", () => {
     const r = await page.goto("/pt-BR/casos/nao-existe");
     expect(r?.status()).toBe(404);
     await expect(page.getByText("Não encontramos esta página.")).toBeVisible();
+  });
+
+  test("F01-E9 modo focado: etapas e acusação sem barra lateral, com Dossiê no cabeçalho e botão fixo", async ({ page }) => {
+    await buyer(page, "e9");
+    await reachStage(page, 3);
+    await expect(page.getByRole("navigation", { name: "Seções do caso" })).toHaveCount(0);
+    await expect(page.getByRole("link", { name: "Dossiê" })).toBeVisible();
+    await expect(page.getByRole("button", { name: /Próxima etapa/ })).toBeInViewport(); // fixo no rodapé, sem rolar
+    await page.goto(`${CASE}/acusacao`);
+    await expect(page.getByRole("navigation", { name: "Seções do caso" })).toHaveCount(0);
+    await page.goto(`${CASE}/dossie`);
+    await expect(page.getByRole("navigation", { name: "Seções do caso" }).first()).toBeAttached();
+  });
+
+  test("F01-E10 com o teclado, nenhum item focado fica atrás do rodapé fixo", async ({ page }) => {
+    await buyer(page, "e10");
+    await reachStage(page, 4);
+    await page.evaluate(() => window.scrollTo(0, 0));
+    const cta = page.locator("[data-sticky-cta]");
+    let checked = 0;
+    for (let i = 0; i < 40; i++) {
+      await page.keyboard.press("Tab");
+      const info = await page.evaluate(() => {
+        const el = document.activeElement as HTMLElement | null;
+        if (!el || el.closest("[data-sticky-cta]") || el === document.body) return null;
+        const r = el.getBoundingClientRect();
+        return { top: r.top, bottom: r.bottom, text: (el.textContent ?? "").trim().slice(0, 40) };
+      });
+      if (!info) continue;
+      const bar = (await cta.boundingBox())!;
+      // o item focado precisa estar inteiro acima do rodapé
+      expect(info.bottom, `"${info.text}" focado atrás do rodapé`).toBeLessThanOrEqual(bar.y + 1);
+      checked++;
+    }
+    expect(checked).toBeGreaterThan(10);
   });
 });

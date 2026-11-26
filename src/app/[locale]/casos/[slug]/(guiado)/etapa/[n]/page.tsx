@@ -27,7 +27,7 @@ export default async function StagePage({ params, searchParams }: P) {
   const sp = await searchParams;
   return (
     <>
-      <CaseHeader backHref={base} backLabel={t("case.back")} kicker={t("case.number", { n: String(c.number).padStart(3, "0") })} title={c.title} />
+      <CaseHeader focus backHref={base} backLabel={t("case.back")} kicker={t("case.number", { n: String(c.number).padStart(3, "0") })} title={c.title} dossierHref={`${base}/dossie`} dossierLabel={t("case.dossier")} />
       <div className="mb-6"><StageStepper current={n} max={max} label={t("stage.progress")} title={t("stage.label", { n, name: name(n) })} /></div>
       <Callout title={t("stage.todo")}>{t(`stage.${n}.todo` as MessageKey)}</Callout>
 
@@ -45,8 +45,8 @@ export default async function StagePage({ params, searchParams }: P) {
         </>
       )}
 
-      <form action={next} className="mt-10 max-w-reading">
-        <Button type="submit" variant={n === 5 ? "primary" : "highlight"} size="lg" full>
+      <form action={next} data-sticky-cta className="sticky bottom-0 z-10 -mx-4 mt-10 border-t border-border bg-bg/95 px-4 py-3 backdrop-blur sm:-mx-8 sm:px-8 lg:-mx-10 lg:px-10">
+        <Button type="submit" variant={n === 5 ? "primary" : "highlight"} size="lg" full className="mx-auto max-w-reading">
           {n === 5 ? t("stage.toAccuse") : t("stage.next", { name: name(n + 1) })}<ArrowRight aria-hidden className="size-4" />
         </Button>
       </form>

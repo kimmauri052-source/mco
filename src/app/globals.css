@@ -65,6 +65,8 @@
 @layer base {
   html { background: var(--color-bg); color: var(--color-text); font-family: var(--font-sans); }
   :focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+  /* rodapé fixo das etapas: ao focar/rolar até um item, ele para acima do rodapé (WCAG 2.4.11) */
+  html:has([data-sticky-cta]) { scroll-padding-bottom: 6rem; }
   @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 0ms !important; animation-duration: 0ms !important; } }
 }
 /* Utilitários do sistema que não cabem em uma classe do Tailwind */

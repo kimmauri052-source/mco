@@ -26,7 +26,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
   const reset = resetCase.bind(null, locale, slug);
   return (
     <>
-      <CaseHeader backHref={`/${locale}/casos`} backLabel={t("res.back")} kicker={t("case.number", { n: String(c.number).padStart(3, "0") })} title={t("res.kicker")} />
+      <CaseHeader focus backHref={`/${locale}/casos`} backLabel={t("res.back")} kicker={t("case.number", { n: String(c.number).padStart(3, "0") })} title={t("res.kicker")} dossierHref={`${base}/dossie`} dossierLabel={t("case.dossier")} />
       <div className="mb-8"><StageStepper current={7} max={7} label={t("stage.progress")} title={t("stage.label", { n: 7, name: t("stage.7") })} /></div>
       <div className="max-w-reading">
         <p className="label text-accent">{t("res.kicker")}</p>
