@@ -64,7 +64,7 @@ export default function DesignPage() {
           </div>
         </div>
         <div><SectionTitle>Vazio · Carregando</SectionTitle>
-          <EmptyState title="Nenhum fato com esses filtros." action={<span className="text-sm text-highlight underline">Limpar filtros</span>} />
+          <EmptyState title="Nada nessa combinação. Tente outra pessoa ou outro horário." action={<span className="text-sm text-highlight underline">Limpar filtros</span>} />
           <div className="mt-4 space-y-2"><Skeleton className="h-4 w-1/2" /><Skeleton className="h-16" /></div>
         </div>
       </section>

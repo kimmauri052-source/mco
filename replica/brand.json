@@ -1,0 +1,13 @@
+{
+  "_about": "Usado por sweep.py, listing.py e replica-deploy. 'avoid' = nomes e termos do original (e o nome provisório) que não podem aparecer no app. 'colors' = cores de marca medidas no original.",
+  "name": "Lacre",
+  "avoid": [
+    "Club de Detectives", "Clube de Detetives", "Club Detectives", "rblprojetos",
+    "Arquivo Noturno",
+    "Aurelio Paz", "Pilar Arenas", "Matías Paz", "Matias Paz", "Camilo Reyes",
+    "El Reloj Parado", "La Cena del Viernes", "Flores Para Nadie", "Crownswood",
+    "Valle Bruma", "Villa Aurora", "Expediente libre"
+  ],
+  "domains": ["rblprojetos.online"],
+  "colors": ["#d9483e", "#c9a45c", "#0d0e10", "#0e0f13", "#181a1e", "#57492e"]
+}

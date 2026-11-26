@@ -57,7 +57,7 @@ test.describe("F02 Investigação livre", () => {
   test("F02-E3 início destaca Casos e leva a continuar de onde parou", async ({ page }) => {
     await buyer(page, "f2e3");
     await page.goto("/pt-BR/inicio");
-    await expect(page.getByRole("heading", { level: 2, name: /caso\(s\) para resolver/ })).toBeVisible();
+    await expect(page.getByRole("heading", { level: 2, name: /casos? para resolver/ })).toBeVisible();
     await reachStage(page, 2);
     await page.goto("/pt-BR/inicio");
     await page.getByRole("link", { name: "Continuar na etapa 2 de 7" }).click();

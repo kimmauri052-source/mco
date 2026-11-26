@@ -74,6 +74,6 @@ test.describe("F09 Conta", () => {
     await page.getByRole("button", { name: "Pedir reembolso" }).click();
     await expect(page.getByRole("alert").filter({ hasText: "Não foi possível pedir o reembolso" })).toBeVisible();
     await page.goto(CASE);
-    await expect(page.getByRole("button", { name: "Começar investigação" })).toBeVisible();
+    await expect(page.getByRole("button", { name: "Quebrar o lacre" })).toBeVisible();
   });
 });

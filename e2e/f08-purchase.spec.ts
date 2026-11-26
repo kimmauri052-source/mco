@@ -10,7 +10,7 @@ test.describe("F08 Comprar acesso", () => {
     const id = `cs_f8h1_${Date.now()}`;
     expect((await stripeEvent(baseURL!, "checkout.session.completed", checkoutSession(email, id, true))).status).toBe(200);
     await page.goto(CASE);
-    await expect(page.getByRole("button", { name: "Começar investigação" })).toBeVisible();
+    await expect(page.getByRole("button", { name: "Quebrar o lacre" })).toBeVisible();
     expect((await stripeEvent(baseURL!, "charge.refunded", { id: `ch_${id}`, object: "charge", refunded: true, payment_intent: `pi_${id}` })).status).toBe(200);
     await page.goto(CASE);
     await expect(page).toHaveURL(/\/comprar$/);
@@ -57,7 +57,7 @@ test.describe("F08 Comprar acesso", () => {
   test("F08-H3 Comprar abre o Stripe Checkout com o preço do banco", async ({ page }) => {
     const email = uniqueEmail("f8h3");
     await login(page, email);
-    await page.getByRole("button", { name: "Comprar com segurança" }).click();
+    await page.getByRole("button", { name: "Liberar todos os casos" }).click();
     await expect(page).toHaveURL(/localhost:12111\/checkout-simulado/);
     const [call] = await stripeCalls((c) => c.path === "/v1/checkout/sessions" && c.body.customer_email === email);
     expect(call.body["line_items[0][price_data][unit_amount]"]).toBe("4790");

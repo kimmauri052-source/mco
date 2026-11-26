@@ -8,7 +8,7 @@ test.describe("F01 Membro resolve um caso", () => {
     await page.getByRole("link", { name: "A Chave do Sótão" }).click();
     await expect(page.getByRole("heading", { level: 1, name: "A Chave do Sótão" })).toBeVisible();
     await a11y(page, "S05 intro");
-    await page.getByRole("button", { name: "Começar investigação" }).click();
+    await page.getByRole("button", { name: "Quebrar o lacre" }).click();
     for (let n = 1; n <= 5; n++) {
       await expect(page.getByText(new RegExp(`Etapa ${n} de 7`))).toBeVisible();
       // target-size: o rodapé fixo cobre parte da lista até a pessoa rolar (esperado num rodapé fixo).
@@ -120,7 +120,7 @@ test.describe("F01 Membro resolve um caso", () => {
     const other = await browser.newPage();
     const b = uniqueEmail("e8b"); await grantAccess(b); await login(other, b);
     await other.goto(CASE);
-    await expect(other.getByRole("button", { name: "Começar investigação" })).toBeVisible();
+    await expect(other.getByRole("button", { name: "Quebrar o lacre" })).toBeVisible();
     await other.goto(`${CASE}/etapa/4`);
     await expect(other).toHaveURL(new RegExp(`${CASE}$`));
     await other.close();

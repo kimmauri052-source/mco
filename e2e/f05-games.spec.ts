@@ -9,7 +9,7 @@ test.describe("F05 Jogar um jogo", () => {
     await expect(page.getByRole("heading", { name: "Quem Aqui…?" })).toBeVisible();
     await expect(page.getByRole("heading", { name: "Conversa de Madrugada" })).toHaveCount(0);
     await page.getByRole("link", { name: "+18" }).click();
-    await expect(page.getByText("Nenhum jogo nessa categoria por enquanto.")).toBeVisible();
+    await expect(page.getByText("Ainda não há jogos nessa categoria.")).toBeVisible();
     await page.goto("/pt-BR/jogos/quem-aqui");
     await a11y(page, "S12 jogo");
     await expect(page.getByText("Carta 1 de 10")).toBeVisible();

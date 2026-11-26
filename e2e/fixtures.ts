@@ -46,7 +46,7 @@ export const checkoutSession = (email: string, id: string, paid: boolean, pi = `
 /** Começa o caso e avança até a etapa n pelo botão principal. */
 export async function reachStage(page: Page, n: number) {
   await page.goto(CASE);
-  await page.getByRole("button", { name: /Começar investigação|Retomar na etapa/ }).click();
+  await page.getByRole("button", { name: /Quebrar o lacre|Retomar na etapa/ }).click();
   await page.waitForURL(/etapa\/\d/);
   for (let i = 1; i < n; i++) {
     await page.getByRole("button", { name: /Próxima etapa/ }).click();

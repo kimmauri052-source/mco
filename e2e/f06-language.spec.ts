@@ -6,7 +6,7 @@ test.describe("F06 Trocar idioma", () => {
     await page.goto("/pt-BR/casos/a-chave-do-sotao");
     await page.getByRole("link", { name: "ES" }).click();
     await expect(page).toHaveURL(/\/es\/casos\/a-chave-do-sotao/);
-    await expect(page.getByRole("button", { name: "Empezar la investigación" })).toBeVisible();
+    await expect(page.getByRole("button", { name: "Romper el lacre" })).toBeVisible();
     await expect(page.getByText("Este caso aún no está traducido. Se muestra en portugués.")).toBeVisible();
     await expect(page.locator("html")).toHaveAttribute("lang", "es");
     await a11y(page, "S05 intro (es)");

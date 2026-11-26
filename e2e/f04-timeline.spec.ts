@@ -16,7 +16,7 @@ test.describe("F04 Cruzar horários", () => {
   test("F04-E1 filtro sem resultados mostra estado vazio e Limpar", async ({ page }) => {
     await buyer(page, "f4e1");
     await page.goto(`${CASE}/linha-do-tempo?pessoa=ninguem`); // nenhuma combinação dos filtros reais fica vazia neste caso
-    await expect(page.getByText("Nenhum fato com esses filtros.")).toBeVisible();
+    await expect(page.getByText("Nada nessa combinação. Tente outra pessoa ou outro horário.")).toBeVisible();
     await page.getByRole("link", { name: "Limpar filtros" }).click();
     await expect(page.locator("time").first()).toHaveText("15:31");
   });

@@ -34,7 +34,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         <div className="relative flex min-h-64 flex-col justify-end gap-3 p-5 sm:min-h-72 sm:p-7">
           <p className="label text-accent">{t("nav.cases")}</p>
           <h2 id="home-cases" className="font-display text-xl sm:text-display">
-            <Link href={`/${locale}/casos`} className="after:absolute after:inset-0 focus-visible:outline-none">{t("home.cases", { n: cases.length })}</Link>
+            <Link href={`/${locale}/casos`} className="after:absolute after:inset-0 focus-visible:outline-none">{cases.length === 1 ? t("home.cases1") : t("home.cases", { n: cases.length })}</Link>
           </h2>
           {resume && progress ? (
             <div className="relative z-10 flex max-w-reading flex-col gap-2 rounded-md bg-bg/70 p-3 backdrop-blur">

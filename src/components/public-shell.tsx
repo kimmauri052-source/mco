@@ -8,7 +8,7 @@ export function PublicShell({ locale, t, children, wide }: { locale: Locale; t: 
   return (
     <div className="flex min-h-dvh flex-col">
       <header className="flex h-header items-center justify-between border-b border-border px-4 sm:px-8">
-        <Link href={`/${locale}/inicio`} className="label text-accent">{t("brand.name")}</Link>
+        <Link href={`/${locale}/inicio`} className="flex items-center gap-2 font-display text-lg"><img src="/brand/lacre-mark.svg" alt="" width={24} height={24} className="size-6" />{t("brand.name")}</Link>
         <LangToggle locale={locale} label={t("lang.label")} />
       </header>
       <main id="conteudo" className={`mx-auto w-full flex-1 px-4 py-12 sm:px-6 ${wide ? "max-w-content" : "max-w-reading"}`}>{children}</main>

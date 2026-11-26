@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return { title: { default: t("brand.name"), template: `%s · ${t("brand.name")}` } };
 }
 
-export const viewport: Viewport = { themeColor: "#0d0e10", colorScheme: "dark" };
+export const viewport: Viewport = { themeColor: "#0a0e1a", colorScheme: "dark" };
 
 export default async function LocaleLayout({ children, params }: { children: React.ReactNode; params: Promise<{ locale: string }> }) {
   const { locale } = await params;

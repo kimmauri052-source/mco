@@ -18,8 +18,10 @@ export default async function AppLayout({ children, params }: { children: React.
     <div className="lg:grid lg:grid-cols-[var(--sidebar-w)_1fr]">
       <aside className="sticky top-0 hidden h-dvh flex-col border-r border-border bg-bg-sidebar px-3 py-6 lg:flex">
         <Link href={`/${locale}/inicio`} className="mb-6 block border-b border-border px-3 pb-5">
-          <span className="label text-accent">{t("brand.name")}</span>
-          <span className="mt-1 block text-xs text-subtle">({t("brand.note")})</span>
+          <span className="flex items-center gap-2.5">
+            <img src="/brand/lacre-mark.svg" alt="" width={28} height={28} className="size-7" />
+            <span className="font-display text-xl">{t("brand.name")}</span>
+          </span>
         </Link>
         <nav aria-label={t("nav.main")} className="flex flex-col gap-1">
           {items.map((i) => <NavLink key={i.href} href={i.href} icon={i.icon}>{i.label}</NavLink>)}
@@ -31,7 +33,7 @@ export default async function AppLayout({ children, params }: { children: React.
       </aside>
 
       <header className="sticky top-0 z-20 flex h-header items-center justify-between border-b border-border bg-bg/95 px-4 backdrop-blur lg:hidden">
-        <Link href={`/${locale}/inicio`} className="label text-accent">{t("brand.name")}</Link>
+        <Link href={`/${locale}/inicio`} className="flex items-center gap-2 font-display text-lg"><img src="/brand/lacre-mark.svg" alt="" width={24} height={24} className="size-6" />{t("brand.name")}</Link>
         <div className="flex items-center gap-2">
           <LangToggle locale={locale} label={t("lang.label")} />
           <Link href={`/${locale}/conta`} aria-label={t("nav.account")} className="grid size-10 place-items-center rounded-md text-muted hover:text-text"><UserRound aria-hidden className="size-5" /></Link>

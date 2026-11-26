@@ -27,13 +27,13 @@ export function accessEmail(locale: string, brand: string) {
     ? ["Recibimos tu pago. Gracias.", "Para entrar, abre el enlace de abajo y escribe este mismo correo: te enviaremos un enlace de acceso, sin contraseña.", "Si no hiciste esta compra, responde a este correo."]
     : ["Recebemos seu pagamento. Obrigado!", "Para entrar, abra o link abaixo e digite este mesmo e-mail: mandamos um link de acesso, sem senha.", "Se você não fez esta compra, responda a este e-mail."];
   const cta = es ? "Entrar" : "Entrar";
-  const html = `<!doctype html><html lang="${es ? "es" : "pt-BR"}"><body style="margin:0;background:#0d0e10;color:#ece8e1;font-family:Arial,sans-serif">
+  const html = `<!doctype html><html lang="${es ? "es" : "pt-BR"}"><body style="margin:0;background:#0a0e1a;color:#eef1f8;font-family:Arial,sans-serif">
 <div style="max-width:520px;margin:0 auto;padding:32px 24px">
-<p style="font-family:monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#a3a7af">${esc(brand)}</p>
+<p style="font-family:monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#a7b0c7">${esc(brand)}</p>
 <h1 style="font-family:Georgia,serif;font-weight:600;font-size:26px;margin:8px 0 16px">${esc(subject)}</h1>
-${lines.map((l) => `<p style="font-size:16px;line-height:24px;color:#ece8e1">${esc(l)}</p>`).join("")}
-<p style="margin:28px 0"><a href="${url}" style="display:inline-block;background:#e4e1dc;color:#0d0e10;text-decoration:none;font-weight:bold;padding:14px 24px;border-radius:10px">${cta}</a></p>
-<p style="font-size:12px;color:#8a8f98">${esc(url)}</p></div></body></html>`;
+${lines.map((l) => `<p style="font-size:16px;line-height:24px;color:#eef1f8">${esc(l)}</p>`).join("")}
+<p style="margin:28px 0"><a href="${url}" style="display:inline-block;background:#3cc8dc;color:#04222a;text-decoration:none;font-weight:bold;padding:14px 24px;border-radius:10px">${cta}</a></p>
+<p style="font-size:12px;color:#8d97b2">${esc(url)}</p></div></body></html>`;
   const text = `${subject}\n\n${lines.join("\n\n")}\n\n${url}\n`;
   return { subject, html, text };
 }
