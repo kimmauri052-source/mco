@@ -82,7 +82,7 @@ export const test = base.extend<{ guard: void }>({
     // cada teste simula um visitante com IP próprio (os limites por IP valem por pessoa, não pela máquina de teste)
     await page.setExtraHTTPHeaders({ "x-forwarded-for": `10.${seq % 250}.${Math.floor(Math.random() * 250)}.${Math.floor(Math.random() * 250)}` });
     const problems: string[] = [];
-    page.on("console", (m) => { if (m.type() === "error" && !/status of 404/.test(m.text())) problems.push(`console: ${m.text()}`); });
+    page.on("console", (m) => { if (m.type() === "error" && !/status of 404|ERR_INTERNET_DISCONNECTED/.test(m.text())) problems.push(`console: ${m.text()}`); });
     page.on("pageerror", (e) => problems.push(`pageerror: ${e.message}`));
     page.on("response", (r) => { if (r.status() >= 500) problems.push(`${r.status()} em ${r.url()}`); });
     page.on("dialog", (d) => d.accept());

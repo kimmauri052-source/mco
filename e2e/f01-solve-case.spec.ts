@@ -51,6 +51,8 @@ test.describe("F01 Membro resolve um caso", () => {
 
   test("F01-E3 etapa ainda bloqueada devolve para a etapa liberada", async ({ page }) => {
     await buyer(page, "e3");
+    const r = await page.request.get(`${CASE}/etapa/4`, { maxRedirects: 0 });
+    expect(r.status(), "etapa bloqueada responde com redirecionamento HTTP (BUG-002)").toBe(307);
     await page.goto(`${CASE}/etapa/4`);
     await expect(page).toHaveURL(new RegExp(`${CASE}$`));
     await reachStage(page, 2);

@@ -16,11 +16,14 @@ test.describe("F03 Anotar a partir de uma pista", () => {
     const email = await buyer(page, "f3e1");
     await page.goto(`${CASE}/notas`);
     const box = page.getByRole("main").getByRole("textbox", { name: "Notas do caso" });
-    const text = "🕵️‍♀️ Àção — “aspas” ñ 日本 ".repeat(1600).slice(0, 50000);
+    let text = "Àção — “aspas” ñ 日本 🔍 ".repeat(2600).slice(0, 50000);
+    if (/[\uD800-\uDBFF]$/.test(text)) text = text.slice(0, -1); // não partir emoji ao meio
+    text = text.padEnd(50000, ".");
+    expect(text.length).toBe(50000);
     await box.fill(text);
     await expect(page.getByRole("main").getByText(/Salvo às/)).toBeVisible();
-    const [r] = await sql`select length(body) as n from case_notes n join auth.users u on u.id = n.user_id where u.email = ${email}`;
-    expect(Number(r.n)).toBe(text.length);
+    const [r] = await sql`select body from case_notes n join auth.users u on u.id = n.user_id where u.email = ${email}`;
+    expect(r.body).toBe(text); // JS e Postgres contam emoji diferente; comparamos o texto
     await box.press("End"); await page.keyboard.type("x");
     await expect(box).toHaveValue(text); // maxLength impede passar de 50 mil
   });
@@ -35,6 +38,28 @@ test.describe("F03 Anotar a partir de uma pista", () => {
     await expect(box).toHaveValue("");
     await page.reload();
     await expect(page.getByRole("main").getByRole("textbox", { name: "Notas do caso" })).toHaveValue("");
+  });
+
+  test("F03-E5 digitar e recarregar na hora não perde o texto (BUG-005)", async ({ page }) => {
+    await buyer(page, "f3e5");
+    await page.goto(`${CASE}/notas`);
+    await page.getByRole("main").getByRole("textbox").fill("última pista antes de fechar");
+    await page.reload(); // antes do salvamento automático (800 ms)
+    await expect(page.getByRole("main").getByRole("textbox")).toHaveValue("última pista antes de fechar");
+  });
+
+  test("F03-E6 sem internet: avisa, e 'tentar de novo' salva quando a conexão volta", async ({ page, context }) => {
+    await buyer(page, "f3e6");
+    await page.goto(`${CASE}/notas`);
+    await context.setOffline(true);
+    await page.getByRole("main").getByRole("textbox").fill("escrito no túnel");
+    const retry = page.getByRole("main").getByRole("button", { name: "Não foi possível salvar. Tentar de novo" });
+    await expect(retry).toBeVisible();
+    await context.setOffline(false);
+    await retry.click();
+    await expect(page.getByRole("main").getByText(/Salvo às/)).toBeVisible();
+    await page.reload();
+    await expect(page.getByRole("main").getByRole("textbox")).toHaveValue("escrito no túnel");
   });
 
   test("F03-E3 duas abas: a última gravação vale", async ({ page, context }) => {

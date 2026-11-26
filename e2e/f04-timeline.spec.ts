@@ -5,6 +5,7 @@ test.describe("F04 Cruzar horários", () => {
     await buyer(page, "f4h1");
     await page.goto(`${CASE}/linha-do-tempo`);
     await page.getByRole("link", { name: "Otávio", exact: true }).click();
+    await expect(page).toHaveURL(/pessoa=otavio/);
     await page.getByRole("link", { name: "22:00 – 23:00" }).click();
     await expect(page).toHaveURL(/pessoa=otavio&faixa=janela/);
     await expect(page.locator("time")).toHaveText(["22:31", "22:53"]);
