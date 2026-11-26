@@ -8,7 +8,7 @@ type Status = "idle" | "saving" | "saved" | "error";
 export type NotesLabels = Record<"title" | "placeholder" | "saved" | "saving" | "error" | "idle" | "clear" | "clearConfirm" | "add" | "close" | "label", string>;
 
 interface Ctx {
-  body: string; setBody: (s: string) => void; status: Status; savedAt: string | null;
+  body: string; setBody: (s: string) => void; saveNow: () => void; status: Status; savedAt: string | null;
   open: boolean; setOpen: (b: boolean) => void; append: (ref: string) => void; retry: () => void; labels: NotesLabels; locale: string;
 }
 const NotesCtx = createContext<Ctx | null>(null);
@@ -18,7 +18,7 @@ export const useNotes = () => {
   return c;
 };
 
-export function NotesProvider({ slug, locale, initial, initialAt, labels, children }: { slug: string; locale: string; initial: string; initialAt: string | null; labels: NotesLabels; children: ReactNode }) {
+export function NotesProvider({ slug, locale, draftKey, initial, initialAt, labels, children }: { slug: string; locale: string; draftKey: string; initial: string; initialAt: string | null; labels: NotesLabels; children: ReactNode }) {
   const [body, setBodyState] = useState(initial);
   const [status, setStatus] = useState<Status>("idle");
   const [savedAt, setSavedAt] = useState<string | null>(initialAt);
@@ -26,14 +26,24 @@ export function NotesProvider({ slug, locale, initial, initialAt, labels, childr
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const latest = useRef(body);
   const dirty = useRef(false);
+  // Rascunho no navegador: cobre recarregar/fechar antes do salvamento chegar e quedas de conexão.
+  // A chave inclui o id do usuário, para não misturar contas no mesmo aparelho.
+  const draft = useRef({
+    key: `notes-draft:${draftKey}`,
+    write(body: string) { try { localStorage.setItem(this.key, JSON.stringify({ body, at: Date.now() })); } catch {} },
+    read(): { body: string; at: number } | null { try { return JSON.parse(localStorage.getItem(this.key) ?? "null"); } catch { return null; } },
+    clear() { try { localStorage.removeItem(this.key); } catch {} },
+  }).current;
 
   const flush = useCallback(async () => {
     if (!dirty.current) return;
     dirty.current = false;
     setStatus("saving");
     try {
-      const r = await saveNotes(slug, latest.current);
+      const sent = latest.current;
+      const r = await saveNotes(slug, sent);
       setSavedAt(r.updatedAt); setStatus("saved");
+      if (latest.current === sent) draft.clear();
     } catch {
       dirty.current = true; setStatus("error");
     }
@@ -41,15 +51,39 @@ export function NotesProvider({ slug, locale, initial, initialAt, labels, childr
 
   const setBody = useCallback((s: string) => {
     latest.current = s; dirty.current = true; setBodyState(s);
+    draft.write(s);
     if (timer.current) clearTimeout(timer.current);
     timer.current = setTimeout(flush, 800);
   }, [flush]);
 
+  // Página fechando, recarregando ou indo para segundo plano: o navegador cancela fetch comum,
+  // então mandamos o que falta por sendBeacon (entrega garantida mesmo com a página saindo).
   useEffect(() => {
-    const onHide = () => { if (document.visibilityState === "hidden") flush(); };
-    document.addEventListener("visibilitychange", onHide);
-    return () => { document.removeEventListener("visibilitychange", onHide); flush(); };
-  }, [flush]);
+    const beacon = () => {
+      if (!dirty.current) return;
+      if (timer.current) clearTimeout(timer.current);
+      const sent = navigator.sendBeacon?.("/api/notes", new Blob([JSON.stringify({ slug, body: latest.current })], { type: "application/json" }));
+      if (sent) dirty.current = false;
+    };
+    const onVisibility = () => { if (document.visibilityState === "hidden") beacon(); };
+    window.addEventListener("pagehide", beacon);
+    document.addEventListener("visibilitychange", onVisibility);
+    return () => {
+      window.removeEventListener("pagehide", beacon);
+      document.removeEventListener("visibilitychange", onVisibility);
+      flush(); // saindo do caso pela navegação interna: a página continua viva, a server action dá conta
+    };
+  }, [flush, slug]);
+
+  // Ao abrir: rascunho local mais novo que o servidor vence e é salvo.
+  useEffect(() => {
+    const d = draft.read();
+    if (!d) return;
+    const serverAt = initialAt ? Date.parse(initialAt) : 0;
+    if (d.at > serverAt && d.body !== initial) setBody(d.body);
+    else draft.clear();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   const append = useCallback((ref: string) => {
     const cur = latest.current;
@@ -57,12 +91,17 @@ export function NotesProvider({ slug, locale, initial, initialAt, labels, childr
     setOpen(true);
   }, [setBody]);
 
-  return <NotesCtx.Provider value={{ body, setBody, status, savedAt, open, setOpen, append, retry: flush, labels, locale }}>{children}</NotesCtx.Provider>;
+  const saveNow = useCallback(() => { if (timer.current) clearTimeout(timer.current); flush(); }, [flush]);
+
+  return <NotesCtx.Provider value={{ body, setBody, saveNow, status, savedAt, open, setOpen, append, retry: flush, labels, locale }}>{children}</NotesCtx.Provider>;
 }
 
 export function NotesStatus() {
   const { status, savedAt, labels, retry, locale } = useNotes();
-  const time = savedAt ? new Date(savedAt).toLocaleTimeString(locale, { hour: "2-digit", minute: "2-digit" }) : null;
+  // A hora depende do fuso do aparelho: só formatamos no navegador, para o HTML do servidor não divergir (erro de hidratação).
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
+  const time = savedAt && mounted ? new Date(savedAt).toLocaleTimeString(locale, { hour: "2-digit", minute: "2-digit" }) : null;
   return (
     <p aria-live="polite" className={cx("text-xs", status === "error" ? "text-danger" : "text-muted")}>
       {status === "saving" ? labels.saving
@@ -85,9 +124,9 @@ export function NotesEditor({ autoFocus, tall }: { autoFocus?: boolean; tall?: b
 }
 
 export function ClearNotes() {
-  const { setBody, labels, body } = useNotes();
+  const { setBody, saveNow, labels, body } = useNotes();
   return (
-    <Button variant="danger-outline" size="sm" disabled={!body} onClick={() => { if (confirm(labels.clearConfirm)) setBody(""); }}>
+    <Button variant="danger-outline" size="sm" disabled={!body} onClick={() => { if (confirm(labels.clearConfirm)) { setBody(""); saveNow(); } }}>
       <Trash2 aria-hidden className="size-3.5" />{labels.clear}
     </Button>
   );
