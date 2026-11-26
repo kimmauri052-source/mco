@@ -1,0 +1,41 @@
+{
+ "mode": "layout",
+ "original": {
+  "width": 1280,
+  "height": 6685
+ },
+ "clone": {
+  "width": 1280,
+  "height": 900
+ },
+ "compared_at": {
+  "width": 480,
+  "height": 338
+ },
+ "height_delta_pct": -86.5,
+ "score": 19.3,
+ "verdict": "different",
+ "regions": [
+  {
+   "x": 106,
+   "y": 0,
+   "w": 1173,
+   "h": 960,
+   "cells": 75,
+   "where": "middle centre"
+  },
+  {
+   "x": 0,
+   "y": 746,
+   "w": 106,
+   "h": 213,
+   "cells": 2,
+   "where": "bottom left"
+  }
+ ],
+ "files": {
+  "original": "replica/screens/S01-casos.png",
+  "clone": "replica/clone-screens/S01-casos.png"
+ },
+ "diff_image": "(fora do repositório: feita a partir dos prints do original)"
+}

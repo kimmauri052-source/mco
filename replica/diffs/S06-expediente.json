@@ -1,0 +1,41 @@
+{
+ "mode": "layout",
+ "original": {
+  "width": 1280,
+  "height": 1204
+ },
+ "clone": {
+  "width": 1280,
+  "height": 1036
+ },
+ "compared_at": {
+  "width": 480,
+  "height": 388
+ },
+ "height_delta_pct": -14.2,
+ "score": 31.9,
+ "verdict": "different",
+ "regions": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 1280,
+   "h": 1066,
+   "cells": 65,
+   "where": "middle centre"
+  },
+  {
+   "x": 746,
+   "y": 320,
+   "w": 106,
+   "h": 106,
+   "cells": 1,
+   "where": "top centre"
+  }
+ ],
+ "files": {
+  "original": "replica/screens/S06-expediente.png",
+  "clone": "replica/clone-screens/S06-expediente.png"
+ },
+ "diff_image": "(fora do repositório: feita a partir dos prints do original)"
+}

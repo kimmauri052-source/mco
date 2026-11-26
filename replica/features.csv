@@ -28,10 +28,10 @@ Quiz de casal editável salvo no aparelho,jogos,could,yes,yes,S12 | salvo no ser
 Bônus,jogos,could,yes,yes,S03 | 1 bônus próprio
 Acesso pago (liberar após compra),conta,must,unknown,partial,"Stripe Checkout + webhook + link mágico prontos e testados localmente (eventos assinados, 2º usuário); falta testar com as chaves reais"
 Layout mobile,geral,must,unknown,yes,não verificado (anti-bot) | 390px sem rolagem horizontal
-Casos/histórias/fotos do original,conteudo,skip,yes,no,conteúdo do original: escrever casos próprios
-Casos inspirados em filmes,conteudo,skip,yes,no,risco de PI com franquias reais
-Resumos de livros,conteudo,skip,yes,no,obras protegidas e pessoas reais
-Marca Club de Detectives,marca,skip,yes,no,refazer em /replica-brand
+Casos/histórias/fotos do original,conteudo,could,yes,skip,conteúdo do original: escrever casos próprios
+Casos inspirados em filmes,conteudo,could,yes,skip,risco de PI com franquias reais
+Resumos de livros,conteudo,could,yes,skip,obras protegidas e pessoas reais
+Marca Club de Detectives,marca,could,yes,skip,refazer em /replica-brand
 Excluir conta,conta,must,unknown,yes,apaga dados em cascata; compra anonimizada
 Sair / sair de todos os aparelhos,conta,should,unknown,yes,
 Reembolso em 7 dias,conta,must,unknown,partial,webhook revoga acesso; pedido ainda por e-mail

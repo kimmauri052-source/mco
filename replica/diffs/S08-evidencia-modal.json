@@ -1,0 +1,41 @@
+{
+ "mode": "layout",
+ "original": {
+  "width": 1280,
+  "height": 900
+ },
+ "clone": {
+  "width": 1280,
+  "height": 900
+ },
+ "compared_at": {
+  "width": 480,
+  "height": 338
+ },
+ "height_delta_pct": 0.0,
+ "score": 19.9,
+ "verdict": "different",
+ "regions": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 1280,
+   "h": 900,
+   "cells": 69,
+   "where": "middle centre"
+  },
+  {
+   "x": 106,
+   "y": 106,
+   "w": 106,
+   "h": 320,
+   "cells": 3,
+   "where": "top left"
+  }
+ ],
+ "files": {
+  "original": "replica/screens/S08-evidencia-modal.png",
+  "clone": "replica/clone-screens/S08-evidencia-modal.png"
+ },
+ "diff_image": "(fora do repositório: feita a partir dos prints do original)"
+}

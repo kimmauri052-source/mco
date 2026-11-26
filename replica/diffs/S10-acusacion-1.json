@@ -1,0 +1,57 @@
+{
+ "mode": "layout",
+ "original": {
+  "width": 1280,
+  "height": 900
+ },
+ "clone": {
+  "width": 1280,
+  "height": 900
+ },
+ "compared_at": {
+  "width": 480,
+  "height": 338
+ },
+ "height_delta_pct": 0.0,
+ "score": 39.8,
+ "verdict": "different",
+ "regions": [
+  {
+   "x": 426,
+   "y": 0,
+   "w": 853,
+   "h": 533,
+   "cells": 21,
+   "where": "top right"
+  },
+  {
+   "x": 0,
+   "y": 106,
+   "w": 320,
+   "h": 533,
+   "cells": 10,
+   "where": "middle left"
+  },
+  {
+   "x": 0,
+   "y": 746,
+   "w": 320,
+   "h": 154,
+   "cells": 5,
+   "where": "bottom left"
+  },
+  {
+   "x": 960,
+   "y": 533,
+   "w": 106,
+   "h": 106,
+   "cells": 1,
+   "where": "middle right"
+  }
+ ],
+ "files": {
+  "original": "replica/screens/S10-acusacion-1.png",
+  "clone": "replica/clone-screens/S10-acusacion-1.png"
+ },
+ "diff_image": "(fora do repositório: feita a partir dos prints do original)"
+}

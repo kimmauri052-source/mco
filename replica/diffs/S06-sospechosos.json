@@ -1,0 +1,57 @@
+{
+ "mode": "layout",
+ "original": {
+  "width": 1280,
+  "height": 900
+ },
+ "clone": {
+  "width": 1280,
+  "height": 900
+ },
+ "compared_at": {
+  "width": 480,
+  "height": 338
+ },
+ "height_delta_pct": 0.0,
+ "score": 29.3,
+ "verdict": "different",
+ "regions": [
+  {
+   "x": 106,
+   "y": 106,
+   "w": 1173,
+   "h": 640,
+   "cells": 45,
+   "where": "middle centre"
+  },
+  {
+   "x": 0,
+   "y": 746,
+   "w": 213,
+   "h": 106,
+   "cells": 2,
+   "where": "bottom left"
+  },
+  {
+   "x": 1066,
+   "y": 0,
+   "w": 106,
+   "h": 106,
+   "cells": 1,
+   "where": "top right"
+  },
+  {
+   "x": 213,
+   "y": 853,
+   "w": 106,
+   "h": 47,
+   "cells": 1,
+   "where": "bottom left"
+  }
+ ],
+ "files": {
+  "original": "replica/screens/S06-sospechosos.png",
+  "clone": "replica/clone-screens/S06-sospechosos.png"
+ },
+ "diff_image": "(fora do repositório: feita a partir dos prints do original)"
+}

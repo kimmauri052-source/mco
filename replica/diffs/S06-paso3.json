@@ -1,0 +1,33 @@
+{
+ "mode": "layout",
+ "original": {
+  "width": 1280,
+  "height": 1610
+ },
+ "clone": {
+  "width": 1280,
+  "height": 1399
+ },
+ "compared_at": {
+  "width": 480,
+  "height": 525
+ },
+ "height_delta_pct": -13.1,
+ "score": 18.9,
+ "verdict": "different",
+ "regions": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 1280,
+   "h": 1493,
+   "cells": 110,
+   "where": "middle centre"
+  }
+ ],
+ "files": {
+  "original": "replica/screens/S06-paso3.png",
+  "clone": "replica/clone-screens/S06-paso3.png"
+ },
+ "diff_image": "(fora do repositório: feita a partir dos prints do original)"
+}

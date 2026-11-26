@@ -1,0 +1,33 @@
+{
+ "mode": "layout",
+ "original": {
+  "width": 1280,
+  "height": 900
+ },
+ "clone": {
+  "width": 1280,
+  "height": 954
+ },
+ "compared_at": {
+  "width": 480,
+  "height": 338
+ },
+ "height_delta_pct": 5.9,
+ "score": 38.6,
+ "verdict": "different",
+ "regions": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 1173,
+   "h": 900,
+   "cells": 57,
+   "where": "middle centre"
+  }
+ ],
+ "files": {
+  "original": "replica/screens/S09-documento-modal.png",
+  "clone": "replica/clone-screens/S09-documento-modal.png"
+ },
+ "diff_image": "(fora do repositório: feita a partir dos prints do original)"
+}

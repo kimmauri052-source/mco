@@ -1,0 +1,49 @@
+{
+ "mode": "layout",
+ "original": {
+  "width": 1280,
+  "height": 900
+ },
+ "clone": {
+  "width": 1280,
+  "height": 1302
+ },
+ "compared_at": {
+  "width": 480,
+  "height": 338
+ },
+ "height_delta_pct": 44.4,
+ "score": 27.1,
+ "verdict": "different",
+ "regions": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 1280,
+   "h": 900,
+   "cells": 53,
+   "where": "middle centre"
+  },
+  {
+   "x": 0,
+   "y": 746,
+   "w": 213,
+   "h": 154,
+   "cells": 3,
+   "where": "bottom left"
+  },
+  {
+   "x": 320,
+   "y": 0,
+   "w": 106,
+   "h": 106,
+   "cells": 1,
+   "where": "top left"
+  }
+ ],
+ "files": {
+  "original": "replica/screens/S06-paso4.png",
+  "clone": "replica/clone-screens/S06-paso4.png"
+ },
+ "diff_image": "(fora do repositório: feita a partir dos prints do original)"
+}
