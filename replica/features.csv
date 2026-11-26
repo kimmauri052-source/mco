@@ -1,0 +1,37 @@
+feature,area,priority,original,clone,notes
+Catálogo de casos com capa/dificuldade/duração,catalogo,must,yes,yes,S01 | S01; status em andamento/resolvido no card
+"Seção ""próximos casos"" (placeholders)",catalogo,could,yes,yes,S01 | content/upcoming.json
+Hub inicial com contagens por seção,navegacao,should,yes,yes,S00 | S00 + 'continue de onde parou'
+Sidebar principal,navegacao,must,yes,yes,todas | desktop: sidebar; mobile: barra inferior
+Intro do caso (o que aconteceu / missão / como funciona),caso,must,yes,yes,S05 | S05
+Investigação guiada em 7 etapas com gating,caso,must,yes,yes,S06.1-7 | etapas bloqueadas redirecionam (meta refresh + JS por causa do streaming)
+Briefing com cabeçalho de documento oficial e ficha da vítima,caso,must,yes,yes,S06.1 | S06.1
+Fichas de suspeitos com depoimento/motivo/fatos/docs relacionados,caso,must,yes,yes,"S07 | S07, rota própria em vez de modal"
+Cena com foto e marcadores clicáveis,caso,must,yes,yes,S06.3 | marcadores acessíveis por teclado; referência abre texto
+Detalhe da evidência com zoom,caso,must,yes,yes,"S08 | visualizador em tela cheia com zoom, arrastar e Esc"
+Documentos agrupados (oficial/depoimento/registro),caso,must,yes,yes,"S06.4 S09 | S06.4, S09"
+Marcador lido/não lido e contadores de progresso,caso,must,yes,yes,S06.x
+Linha do tempo com fontes e filtros por pessoa/faixa,caso,must,yes,yes,S06.T | filtros na URL; fontes são links
+Perguntas para pensar (revisão),caso,should,yes,yes,S06.5 | S06.5
+Dossiê livre com % de material revisado,caso,should,yes,yes,S06.X | S06.X
+Notas do detetive com autosave,caso,must,yes,yes,S06.N | debounce 800ms + salvar ao sair da aba
+"""Anotar"" a partir de pista / ""+ nota"" na timeline",caso,should,yes,yes,S07 S08 | gaveta de notas
+Acusação em 4 perguntas (quem/motivo/hora/evidências 2–6),caso,must,yes,yes,S10 | correção no servidor; gabarito fora do bundle
+Envio definitivo e tela de resolução,caso,must,yes,yes,não visto | resolução própria (não vista no original)
+Reiniciar caso,caso,should,yes,yes,S06.X | nova tentativa; notas mantidas
+Continuar de onde parou,caso,must,yes,yes,"hoje localStorage | no hub, no card e na intro"
+Progresso salvo na conta (multi-dispositivo),conta,should,no,yes,Postgres do Supabase com RLS; testado com 2 usuários
+Seletor de idioma PT-BR/ES,i18n,must,yes,yes,clone nasce em PT-BR | interface PT e ES; caso só em PT com aviso
+Catálogo de jogos com filtros (casal/grupo/+18),jogos,should,yes,yes,S02 | 4 jogos próprios; +18 sem conteúdo ainda (estado vazio)
+Página de jogo (como jogar / começar / ver itens),jogos,should,yes,yes,"S12 | modos cartas, quiz e checklist"
+Quiz de casal editável salvo no aparelho,jogos,could,yes,yes,S12 | salvo no servidor | salvo na conta (Postgres)
+Bônus,jogos,could,yes,yes,S03 | 1 bônus próprio
+Acesso pago (liberar após compra),conta,must,unknown,partial,"Stripe Checkout + webhook + link mágico prontos e testados localmente (eventos assinados, 2º usuário); falta testar com as chaves reais"
+Layout mobile,geral,must,unknown,yes,não verificado (anti-bot) | 390px sem rolagem horizontal
+Casos/histórias/fotos do original,conteudo,skip,yes,no,conteúdo do original: escrever casos próprios
+Casos inspirados em filmes,conteudo,skip,yes,no,risco de PI com franquias reais
+Resumos de livros,conteudo,skip,yes,no,obras protegidas e pessoas reais
+Marca Club de Detectives,marca,skip,yes,no,refazer em /replica-brand
+Excluir conta,conta,must,unknown,yes,apaga dados em cascata; compra anonimizada
+Sair / sair de todos os aparelhos,conta,should,unknown,yes,
+Reembolso em 7 dias,conta,must,unknown,partial,webhook revoga acesso; pedido ainda por e-mail

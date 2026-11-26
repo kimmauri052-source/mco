@@ -1,0 +1,69 @@
+/* Gerado por build_tokens.py. Use como app/globals.css (Tailwind v4). */
+@import "tailwindcss";
+@import "./tokens.css";
+
+@theme static {
+  --color-*: initial;
+  --color-bg: #0d0e10;
+  --color-bg-sidebar: #0f1013;
+  --color-surface: #17191d;
+  --color-surface-raised: #1f2227;
+  --color-border: #2a2e35;
+  --color-border-input: #6b717b;
+  --color-text: #ece8e1;
+  --color-muted: #a3a7af;
+  --color-subtle: #8a8f98;
+  --color-accent: #e4e1dc;
+  --color-on-accent: #0d0e10;
+  --color-highlight: #b8b4ad;
+  --color-on-highlight: #0d0e10;
+  --color-danger: #f0675c;
+  --color-success: #4fbf85;
+  --color-warning: #e6b450;
+  --color-focus: #9cc2ff;
+  --color-marker-clue: #e6b450;
+  --color-marker-ref: #ece8e1;
+  --color-unread-dot: #f0675c;
+  --color-overlay: #000000;
+  --font-display: 'Source Serif 4 Variable', 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter Variable', Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --text-label: 0.6875rem;
+  --text-label--line-height: 1rem;
+  --text-label--font-weight: 500;
+  --text-label--letter-spacing: 0.14em;
+  --text-xs: 0.75rem;
+  --text-xs--line-height: 1rem;
+  --text-xs--font-weight: 500;
+  --text-sm: 0.875rem;
+  --text-sm--line-height: 1.25rem;
+  --text-sm--font-weight: 400;
+  --text-base: 1rem;
+  --text-base--line-height: 1.5rem;
+  --text-base--font-weight: 400;
+  --text-lg: 1.25rem;
+  --text-lg--line-height: 1.75rem;
+  --text-lg--font-weight: 600;
+  --text-quote: 1.25rem;
+  --text-quote--line-height: 1.875rem;
+  --text-quote--font-weight: 400;
+  --text-xl: 1.75rem;
+  --text-xl--line-height: 2.125rem;
+  --text-xl--font-weight: 600;
+  --text-display: 2.5rem;
+  --text-display--line-height: 2.75rem;
+  --text-display--font-weight: 600;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+  --shadow-card: 0 1px 0 rgba(255,255,255,.03) inset, 0 1px 2px rgba(0,0,0,.4);
+  --shadow-pop: 0 16px 48px rgba(0,0,0,.6);
+  --ease-out: cubic-bezier(.2,.8,.2,1);
+}
+
+@layer base {
+  html { background: var(--color-bg); color: var(--color-text); font-family: var(--font-sans); }
+  :focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 0ms !important; animation-duration: 0ms !important; } }
+}
