@@ -1,0 +1,40 @@
+{
+  "avoid": [
+    "Club de Detectives",
+    "Clube de Detetives",
+    "Club Detectives",
+    "rblprojetos",
+    "Arquivo Noturno",
+    "Aurelio Paz",
+    "Pilar Arenas",
+    "Matías Paz",
+    "Matias Paz",
+    "Camilo Reyes",
+    "El Reloj Parado",
+    "La Cena del Viernes",
+    "Flores Para Nadie",
+    "Crownswood",
+    "Valle Bruma",
+    "Villa Aurora",
+    "Expediente libre",
+    "ColdTrace",
+    "Duskwood",
+    "Hunt A Killer",
+    "Golden Idol",
+    "Detective Night",
+    "Criminal Case"
+  ],
+  "app_store": {
+    "name": "Lacre: Casos de Investigação",
+    "subtitle": "Leia o dossiê e acuse",
+    "promotional_text": "Um pagamento libera todos os casos. Sem assinatura, sem anúncios e com reembolso em 7 dias, com um clique.",
+    "description": "Lacre é um jogo de investigação: você recebe o dossiê de um caso e descobre quem foi, por quê e quando, só com as provas.\n\nComo funciona:\n- Leia o relatório da polícia e conheça a vítima.\n- Abra a ficha de cada suspeito e compare o que disseram com os registros.\n- Examine a cena, os documentos e a linha do tempo. Anote tudo no caderno.\n- Faça a acusação: quem, por quê, a que horas e com quais provas.\n- Veja a resolução, com a explicação de cada resposta.\n\nO que muda aqui:\n- Um pagamento libera tudo. Sem assinatura e sem renovação automática.\n- Sem anúncios, sem energia, sem moedas para comprar pista.\n- Dedução de verdade: nada de caça-objetos ou minijogo para destravar prova.\n- Seu progresso e suas notas ficam na sua conta, em qualquer aparelho.\n- Reembolso em até 7 dias com um clique, dentro do app.\n\nTambém traz jogos para dois e para o grupo, para depois do caso.",
+    "keywords": "mistério,detetive,crime,dedução,suspeito,enigma,assassinato,pistas,lógica,charada,true crime",
+    "whats_new": "Primeira versão. Um caso completo e jogos para dois."
+  },
+  "google_play": {
+    "title": "Lacre: Casos de Investigação",
+    "short_description": "Leia o dossiê, cruze as provas e acuse o culpado. Sem anúncios e sem assinatura.",
+    "full_description": "Lacre é um jogo de investigação: você recebe o dossiê de um caso e descobre quem foi, por quê e quando, só com as provas.\n\nComo funciona:\n- Leia o relatório da polícia e conheça a vítima.\n- Abra a ficha de cada suspeito e compare o que disseram com os registros.\n- Examine a cena, os documentos e a linha do tempo. Anote tudo no caderno.\n- Faça a acusação: quem, por quê, a que horas e com quais provas.\n- Veja a resolução, com a explicação de cada resposta.\n\nO que muda aqui:\n- Um pagamento libera tudo. Sem assinatura e sem renovação automática.\n- Sem anúncios, sem energia, sem moedas para comprar pista.\n- Dedução de verdade: nada de caça-objetos ou minijogo para destravar prova.\n- Seu progresso e suas notas ficam na sua conta, em qualquer aparelho.\n- Reembolso em até 7 dias com um clique, dentro do app.\n\nTambém traz jogos para dois e para o grupo, para depois do caso."
+  }
+}

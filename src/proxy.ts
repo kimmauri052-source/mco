@@ -21,7 +21,7 @@ export async function proxy(req: NextRequest) {
     const preferred = req.cookies.get("locale")?.value ?? "";
     const locale = (LOCALES as readonly string[]).includes(preferred) ? preferred : DEFAULT_LOCALE;
     const url = req.nextUrl.clone();
-    url.pathname = pathname === "/" ? `/${locale}/inicio` : `/${locale}${pathname}`;
+    url.pathname = pathname === "/" ? `/${locale}` : `/${locale}${pathname}`;
     return NextResponse.redirect(url);
   }
 

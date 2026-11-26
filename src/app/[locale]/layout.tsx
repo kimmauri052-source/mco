@@ -14,7 +14,12 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const t = getT(isLocale(locale) ? locale : "pt-BR");
-  return { title: { default: t("brand.name"), template: `%s · ${t("brand.name")}` } };
+  return {
+    metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
+    title: { default: t("brand.name"), template: `%s · ${t("brand.name")}` },
+    description: t("landing.heroLead"),
+    openGraph: { siteName: t("brand.name"), locale: locale === "es" ? "es_ES" : "pt_BR", type: "website" },
+  };
 }
 
 export const viewport: Viewport = { themeColor: "#0a0e1a", colorScheme: "dark" };

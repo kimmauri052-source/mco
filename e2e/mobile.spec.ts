@@ -18,3 +18,9 @@ test.describe("Celular (Pixel 7)", () => {
     await expect(page).toHaveURL(/\/jogos$/);
   });
 });
+
+test("M-H3 página de venda no celular sem rolagem horizontal", async ({ page }) => {
+  await page.goto("/pt-BR");
+  const w = await page.evaluate(() => document.documentElement.scrollWidth);
+  expect(w).toBeLessThanOrEqual(page.viewportSize()!.width);
+});
