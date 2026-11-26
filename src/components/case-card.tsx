@@ -37,8 +37,8 @@ export function CaseCard({ c, href, t, progress, accusation }: { c: CaseContent;
             <p className="text-xs text-highlight">{t("case.continueAt", { n: progress.currentStage })}</p>
           </div>
         )}
-        <span aria-hidden className={cx(buttonClass(inProgress ? "secondary" : "primary", "lg", true), "mt-auto")}>
-          {inProgress ? t("case.continue") : t("case.start")}
+        <span aria-hidden className={cx(buttonClass(inProgress || accusation ? "secondary" : "primary", "lg", true), "mt-auto")}>
+          {accusation ? t("case.review") : inProgress ? t("case.continue") : t("case.start")}
         </span>
       </div>
     </article>

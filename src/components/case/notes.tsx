@@ -62,7 +62,7 @@ export function NotesProvider({ slug, initial, initialAt, labels, children }: { 
 
 export function NotesStatus() {
   const { status, savedAt, labels, retry } = useNotes();
-  const time = savedAt ? new Date(savedAt).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }) : null;
+  const time = savedAt ? new Date(savedAt).toLocaleTimeString(document.documentElement.lang || undefined, { hour: "2-digit", minute: "2-digit" }) : null;
   return (
     <p aria-live="polite" className={cx("text-xs", status === "error" ? "text-danger" : "text-muted")}>
       {status === "saving" ? labels.saving
