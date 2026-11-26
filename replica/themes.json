@@ -1,0 +1,254 @@
+{
+ "_about": "Themes reviews.py sorts feedback into. Patterns are Python regular expressions, matched case-insensitively against the review text. kind is complaint (something users hate) or request (something users want that is missing). Edit freely: add the app category's own words (for a booking app: double booking, time zone, no-show).",
+ "request_patterns": [
+  "\\bi wish\\b",
+  "\\bplease add\\b",
+  "\\bwould be (nice|great|good|helpful)\\b",
+  "\\bwould love\\b",
+  "\\bneeds? (a|an|the|to|more)\\b",
+  "\\bno way to\\b",
+  "\\bthere'?s no (way|option)\\b",
+  "\\b(can'?t|cannot|unable to) (even )?(add|change|edit|set|choose|export|import|customi[sz]e|connect|undo|delete|turn off)\\b",
+  "\\b(missing|lacks|lacking)\\b",
+  "\\bdoesn'?t (have|support|let|allow)\\b",
+  "\\bif only\\b",
+  "\\bfeature request\\b",
+  "\\bwhy (can'?t|isn'?t|doesn'?t)\\b",
+  "\\bgostaria (que|de)\\b",
+  "\\bpoderia(m)? (ter|adicionar|colocar)\\b",
+  "\\bfalta\\b",
+  "\\bqueria que\\b",
+  "\\bseria (bom|legal|ótimo|otimo)\\b",
+  "\\badicione(m)?\\b",
+  "\\bnão (tem|dá|da) (como|pra|para)\\b"
+ ],
+ "themes": [
+  {
+   "id": "pricing",
+   "label": "Preço, paywall e anúncios",
+   "kind": "complaint",
+   "patterns": [
+    "\\bexpensive\\b",
+    "\\boverpriced\\b",
+    "\\bpric(e|es|ey|ing)\\b",
+    "\\bpaywall",
+    "\\bsubscription\\b",
+    "\\bpremium\\b",
+    "\\bnot worth\\b",
+    "\\bpay(ing)? to\\b",
+    "\\bmoney grab\\b",
+    "\\bgems?\\b",
+    "\\bcoins?\\b",
+    "\\bads?\\b",
+    "\\badvert",
+    "\\bcaro\\b",
+    "\\bpagar\\b",
+    "\\bassinatura\\b",
+    "\\bpropaganda",
+    "\\ban[uú]ncio",
+    "\\bmoedas?\\b",
+    "\\bdiamantes?\\b"
+   ]
+  },
+  {
+   "id": "energy",
+   "label": "Espera, energia e bloqueio de progresso",
+   "kind": "complaint",
+   "patterns": [
+    "\\benergy\\b",
+    "\\bwait(ing)? (for|hours|\\d)",
+    "\\bstamina\\b",
+    "\\btimer\\b",
+    "\\bhours? to\\b",
+    "\\bcan'?t (play|continue|progress)\\b",
+    "\\benergia\\b",
+    "\\besperar\\b",
+    "\\bespera\\b",
+    "\\bbloque"
+   ]
+  },
+  {
+   "id": "billing",
+   "label": "Cobrança, cancelamento e reembolso",
+   "kind": "complaint",
+   "patterns": [
+    "\\bcharged\\b",
+    "\\brefund",
+    "\\bcancel",
+    "\\bauto.?renew",
+    "\\bscam\\b",
+    "\\breembols",
+    "\\bestorno\\b",
+    "\\bcobra(do|nça|ram)\\b",
+    "\\bgolpe\\b"
+   ]
+  },
+  {
+   "id": "bugs",
+   "label": "Bugs, travamentos e progresso perdido",
+   "kind": "complaint",
+   "patterns": [
+    "\\bcrash",
+    "\\bbug",
+    "\\bglitch",
+    "\\bfreez",
+    "\\bstuck\\b",
+    "\\bwon'?t (load|open)\\b",
+    "\\blost (my )?progress\\b",
+    "\\bprogress (was )?(lost|gone|reset)\\b",
+    "\\btrav",
+    "\\bfecha sozinho\\b",
+    "\\bperdi\\b",
+    "\\berro\\b",
+    "\\bn[aã]o abre\\b"
+   ]
+  },
+  {
+   "id": "too_easy",
+   "label": "Fácil demais, óbvio, sem desafio",
+   "kind": "complaint",
+   "patterns": [
+    "\\btoo easy\\b",
+    "\\bobvious\\b",
+    "\\bno challenge\\b",
+    "\\bpredictable\\b",
+    "\\bhand.?hold",
+    "\\bspoon.?fe",
+    "\\bf[aá]cil demais\\b",
+    "\\bmuito f[aá]cil\\b",
+    "\\bprevis[ií]vel\\b",
+    "\\b[oó]bvi"
+   ]
+  },
+  {
+   "id": "too_hard",
+   "label": "Difícil, travado sem pista, sem dica",
+   "kind": "complaint",
+   "patterns": [
+    "\\btoo hard\\b",
+    "\\bfrustrat",
+    "\\bno hints?\\b",
+    "\\bhints?\\b",
+    "\\bconfus",
+    "\\bdon'?t understand\\b",
+    "\\bunfair\\b",
+    "\\bmoon logic\\b",
+    "\\bguess(ing|work)\\b",
+    "\\bdif[ií]cil\\b",
+    "\\bdica",
+    "\\bconfus",
+    "\\bn[aã]o entendi\\b",
+    "\\bimposs[ií]vel\\b"
+   ]
+  },
+  {
+   "id": "too_short",
+   "label": "Curto demais, acaba rápido, poucos casos",
+   "kind": "complaint",
+   "patterns": [
+    "\\btoo short\\b",
+    "\\bshort\\b",
+    "\\bover (too )?(quickly|fast)\\b",
+    "\\bfinished (it )?in\\b",
+    "\\bmore (cases|levels|content|chapters|episodes)\\b",
+    "\\bwaiting for (the )?(next|more|new)\\b",
+    "\\bcurto\\b",
+    "\\bacabou\\b",
+    "\\bmais (casos|fases|cap[ií]tulos|epis[oó]dios)\\b",
+    "\\bpr[oó]ximo (cap[ií]tulo|epis[oó]dio)\\b",
+    "\\bquero mais\\b"
+   ]
+  },
+  {
+   "id": "story",
+   "label": "História, escrita e plot twist",
+   "kind": "complaint",
+   "patterns": [
+    "\\bplot hole",
+    "\\bdoesn'?t make sense\\b",
+    "\\bwriting\\b",
+    "\\bstory\\b",
+    "\\bending\\b",
+    "\\bplot\\b",
+    "\\bnarrative\\b",
+    "\\bhist[oó]ria\\b",
+    "\\bfinal\\b",
+    "\\benredo\\b",
+    "\\bn[aã]o faz sentido\\b"
+   ]
+  },
+  {
+   "id": "hidden_object",
+   "label": "Caça-objetos e minijogos no lugar de dedução",
+   "kind": "complaint",
+   "patterns": [
+    "\\bhidden object",
+    "\\bmatch.?3\\b",
+    "\\bmini.?games?\\b",
+    "\\btap(ping)? (everywhere|around)\\b",
+    "\\bpixel hunt",
+    "\\bobjetos (ocultos|escondidos)\\b",
+    "\\bminigame"
+   ]
+  },
+  {
+   "id": "deduction",
+   "label": "Dedução de verdade, pensar, cruzar pistas (elogio/desejo)",
+   "kind": "request",
+   "patterns": [
+    "\\bdeduc",
+    "\\blogic(al)?\\b",
+    "\\bthink(ing)?\\b",
+    "\\breason(ing)?\\b",
+    "\\bclues?\\b",
+    "\\bevidence\\b",
+    "\\bl[oó]gica\\b",
+    "\\bpistas?\\b",
+    "\\bpensar\\b",
+    "\\bdeduz",
+    "\\bprovas?\\b"
+   ]
+  },
+  {
+   "id": "play_together",
+   "label": "Jogar junto (casal, amigos, grupo)",
+   "kind": "request",
+   "patterns": [
+    "\\bwith (my )?(partner|wife|husband|friends?|family|girlfriend|boyfriend)\\b",
+    "\\bco-?op\\b",
+    "\\bmultiplayer\\b",
+    "\\btogether\\b",
+    "\\bdate night\\b",
+    "\\bcom (meu|minha) (namorad|marid|esposa|amig)",
+    "\\bjuntos\\b",
+    "\\bem casal\\b",
+    "\\bem grupo\\b"
+   ]
+  },
+  {
+   "id": "language",
+   "label": "Idioma e tradução",
+   "kind": "request",
+   "patterns": [
+    "\\btranslat",
+    "\\bportuguese\\b",
+    "\\bspanish\\b",
+    "\\blanguage\\b",
+    "\\btradu",
+    "\\bportugu[eê]s\\b",
+    "\\bem ingl[eê]s\\b",
+    "\\bidioma\\b"
+   ]
+  },
+  {
+   "id": "offline",
+   "label": "Offline / sem internet",
+   "kind": "request",
+   "patterns": [
+    "\\boffline\\b",
+    "\\bwithout (wifi|internet)\\b",
+    "\\bsem internet\\b"
+   ]
+  }
+ ]
+}

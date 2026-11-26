@@ -35,3 +35,7 @@ Marca Club de Detectives,marca,could,yes,skip,refazer em /replica-brand
 Excluir conta,conta,must,unknown,yes,apaga dados em cascata; compra anonimizada
 Sair / sair de todos os aparelhos,conta,should,unknown,yes,
 Reembolso em 7 dias,conta,must,unknown,yes,"botão na Conta, 1 clique, até 7 dias; API de reembolso do Stripe com idempotência; acesso revogado na hora (F09-H3/E1/N1/N2)"
+Primeiro caso inteiro grátis (sem cartão; pagamento só depois da resolução),conta,should,no,no,fixes.md #1 · paywall-surpresa 18 itens (17 BR)
+Dicas em camadas por etapa e por pergunta da acusação,caso,should,no,no,fixes.md #3 · travar 62 itens / 12 fontes
+Resolução com links para as provas que sustentam cada resposta,caso,could,no,no,fixes.md #4 · fraco (3) mas barato
+Calendário de próximos casos com data + aviso opcional por e-mail,catalogo,should,no,no,fixes.md #5 · 22 itens / 8 fontes
