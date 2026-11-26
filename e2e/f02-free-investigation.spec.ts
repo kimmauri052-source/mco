@@ -1,4 +1,4 @@
-import { test, expect, buyer, CASE, a11y } from "./fixtures";
+import { test, expect, buyer, CASE, a11y, reachStage } from "./fixtures";
 
 test.describe("F02 Investigação livre", () => {
   test("F02-H1 todas as seções livres abrem, com acessibilidade ok", async ({ page }) => {
@@ -52,5 +52,16 @@ test.describe("F02 Investigação livre", () => {
       const r = await page.goto(`${CASE}/${p}`);
       expect(r?.status(), p).toBe(404);
     }
+  });
+
+  test("F02-E3 início destaca Casos e leva a continuar de onde parou", async ({ page }) => {
+    await buyer(page, "f2e3");
+    await page.goto("/pt-BR/inicio");
+    await expect(page.getByRole("heading", { level: 2, name: /caso\(s\) para resolver/ })).toBeVisible();
+    await reachStage(page, 2);
+    await page.goto("/pt-BR/inicio");
+    await page.getByRole("link", { name: "Continuar na etapa 2 de 7" }).click();
+    await expect(page).toHaveURL(/etapa\/2$/);
+    await a11y(page, "S00 início");
   });
 });
