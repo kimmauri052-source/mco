@@ -27,8 +27,11 @@ export async function requestLogin(_: LoginState, form: FormData): Promise<Login
   const next = safeNext(form.get("next"), `/${locale}/inicio`);
   if (!parsed.success) return { status: "invalid" };
   const email = parsed.data;
-  // Limites: 3 por e-mail a cada 10 min, 10 por IP a cada 10 min (o Supabase também limita do lado dele)
-  if (await limited([[`login:email:${emailKey(email)}`, 600, 3], [`login:ip:${await ipKey()}`, 600, 10]])) return { status: "limited" };
+  // Limites: 3 por e-mail a cada 10 min; por IP, 30 a cada 10 min (ajustável em LOGIN_IP_LIMIT).
+  // O limite por IP é folgado porque muita gente divide IP (operadora de celular, escritório, Wi-Fi público).
+  // O Supabase também limita os envios do lado dele.
+  const ipMax = Number(process.env.LOGIN_IP_LIMIT) || 30;
+  if (await limited([[`login:email:${emailKey(email)}`, 600, 3], [`login:ip:${await ipKey()}`, 600, ipMax]])) return { status: "limited" };
 
   const mode = authMode();
   if (mode === "dev") {
