@@ -1,7 +1,8 @@
 import "server-only";
-import { cookies } from "next/headers";
-import { notFound, redirect } from "next/navigation";
+import { notFound } from "next/navigation";
 import { fakeData } from "./data/fake";
+import { postgresData } from "./data/postgres";
+import { dataMode } from "./env";
 import type { DataLayer } from "./data/types";
 import { readCase, readSolutionUnsafe, caseSlugs, readJson } from "./content-fs";
 import { GameContent } from "./game-schema";
@@ -10,23 +11,12 @@ import path from "node:path";
 import { isLocale, type Locale } from "./i18n";
 import type { CaseContent } from "./content-schema";
 
-/** Troque aqui pela implementação do Supabase no /replica-backend. */
-export const db: DataLayer = fakeData;
+/** Postgres do Supabase quando DATABASE_URL existe; senão, o arquivo local de desenvolvimento. */
+export const db: DataLayer = new Proxy({} as DataLayer, {
+  get: (_, k: keyof DataLayer) => (dataMode() === "postgres" ? postgresData : fakeData)[k],
+});
 
-export const USER_COOKIE = "uid";
-
-/** Usuário atual. PROVISÓRIO: um id anônimo em cookie, criado pelo proxy. Sem login ainda. */
-export async function currentUser(): Promise<{ id: string }> {
-  const id = (await cookies()).get(USER_COOKIE)?.value;
-  if (!id) redirect("/");
-  return { id };
-}
-
-/** Acesso pago. PROVISÓRIO: todo mundo tem acesso até o /replica-backend ligar o checkout. */
-export async function requireAccess() {
-  const user = await currentUser();
-  return user;
-}
+export { requireAccess, requireUser, getSessionUser } from "./auth";
 
 export async function localeFrom(params: Promise<{ locale: string }>): Promise<Locale> {
   const { locale } = await params;

@@ -117,7 +117,11 @@ export function NotesDrawer() {
   const dialog = useRef<HTMLDialogElement>(null);
   useEffect(() => {
     const d = dialog.current; if (!d) return;
-    if (open && !d.open) d.showModal();
+    if (open && !d.open) {
+      d.showModal(); // o navegador foca o primeiro botão; levamos o foco para o fim do texto
+      const ta = d.querySelector("textarea");
+      if (ta) { ta.focus(); ta.setSelectionRange(ta.value.length, ta.value.length); }
+    }
     if (!open && d.open) d.close();
   }, [open]);
   return (
@@ -129,7 +133,7 @@ export function NotesDrawer() {
         <button type="button" onClick={() => setOpen(false)} aria-label={labels.close} className="grid size-10 place-items-center rounded-md text-muted hover:bg-surface hover:text-text"><X aria-hidden className="size-5" /></button>
       </div>
       <div className="flex flex-1 flex-col gap-3 p-4">
-        {open && <NotesEditor autoFocus />}
+        <NotesEditor />
         <div className="flex items-center justify-between"><NotesStatus /><ClearNotes /></div>
       </div>
     </dialog>

@@ -1,4 +1,4 @@
-import { Home, FolderSearch, Dices, Gift } from "lucide-react";
+import { Home, FolderSearch, Dices, Gift, UserRound } from "lucide-react";
 import Link from "next/link";
 import { NavLink, TabLink } from "@/components/shell/nav-link";
 import { LangToggle } from "@/components/shell/lang-toggle";
@@ -24,12 +24,18 @@ export default async function AppLayout({ children, params }: { children: React.
         <nav aria-label={t("nav.main")} className="flex flex-col gap-1">
           {items.map((i) => <NavLink key={i.href} href={i.href} icon={i.icon}>{i.label}</NavLink>)}
         </nav>
-        <div className="mt-auto px-3"><LangToggle locale={locale} label={t("lang.label")} /></div>
+        <div className="mt-auto flex flex-col gap-3">
+          <NavLink href={`/${locale}/conta`} icon={<UserRound />}>{t("nav.account")}</NavLink>
+          <div className="px-3"><LangToggle locale={locale} label={t("lang.label")} /></div>
+        </div>
       </aside>
 
       <header className="sticky top-0 z-20 flex h-header items-center justify-between border-b border-border bg-bg/95 px-4 backdrop-blur lg:hidden">
         <Link href={`/${locale}/inicio`} className="label text-accent">{t("brand.name")}</Link>
-        <LangToggle locale={locale} label={t("lang.label")} />
+        <div className="flex items-center gap-2">
+          <LangToggle locale={locale} label={t("lang.label")} />
+          <Link href={`/${locale}/conta`} aria-label={t("nav.account")} className="grid size-10 place-items-center rounded-md text-muted hover:text-text"><UserRound aria-hidden className="size-5" /></Link>
+        </div>
       </header>
 
       <main id="conteudo" className="mx-auto w-full max-w-content px-4 pt-6 pb-28 sm:px-8 lg:px-10 lg:pt-10 lg:pb-16">{children}</main>
