@@ -1,0 +1,22 @@
+{
+  "who": "ivo",
+  "motive": "m-apreensao",
+  "time": "t-0145",
+  "evidence": {
+    "key": ["e-gps", "e-celular", "e-areia", "e-bone", "e-mare", "e-ligacao", "e-ordem", "e-corda", "e-garrafa"],
+    "minKey": 3,
+    "wrong": ["e-poste", "e-escada"]
+  },
+  "resolution": {
+    "pt-BR": {
+      "title": "O barco que nunca saiu da vaga",
+      "body": "Na segunda de manhã, a Justiça ia levar o Andorinha, o barco de Ivo, por oito meses de aluguel atrasado. Na madrugada de domingo, à 01:14, Joaquim ligou para Ivo. Os dois saíram juntos no Andorinha às 01:18, como mostra a câmera do posto, talvez para \"conversar\" longe da marina.\n\nO rastreador registra o barco parado no Banco da Ponta entre 01:40 e 01:50, na hora da maré mais baixa da noite. Ali Ivo atingiu Joaquim na nuca e o afogou. O celular de Joaquim se conectou pela última vez à antena da Ponta, às 01:47. Na luta, o boné dele foi parar na hélice, e a areia com conchas do banco ficou nos bolsos.\n\nÀs 02:10, Ivo passou junto ao píer B e largou o corpo entre as estacas. Deixou no píer uma garrafa de uísque limpa, sem digitais, para parecer um bêbado que caiu. De volta à vaga, refez a amarra que tinha cortado na pressa da saída.\n\nA história de que viu Joaquim no píer às três não se sustenta: àquela hora a água sob o píer passava de 1,5 m, e o celular de Joaquim já estava no fundo do mar desde 01:47.\n\nTéo assinou o livro da balsa a cada meia hora, do outro lado da baía. Nádia não saiu do condomínio entre 22:10 e 07:20.",
+      "perQuestion": {
+        "who": "Ivo: o rastreador mostra que o barco dele saiu às 01:20, quando ele diz que dormia na vaga, e o boné de Joaquim estava na hélice.",
+        "motive": "A apreensão do Andorinha, o sustento dele, estava marcada para segunda às 9h, com Joaquim presente.",
+        "time": "Joaquim estava vivo à 01:14. O celular dele morreu na antena da Ponta às 01:47, quando o barco estava parado lá. Às 03:00 ele não podia estar andando no píer.",
+        "evidence": "O que fecha o caso: o rastreador, o celular na antena da Ponta, a areia do banco nos bolsos e o boné na hélice. A maré, a ligação e a ordem de apreensão completam."
+      }
+    }
+  }
+}

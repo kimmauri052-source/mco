@@ -1,0 +1,609 @@
+{
+  "slug": "mare-baixa",
+  "number": 3,
+  "kind": "caso",
+  "status": "publicado",
+  "difficulty": "media",
+  "duration": [
+    25,
+    35
+  ],
+  "cover": "/cases/mare-baixa/capa.svg",
+  "title": "Maré Baixa",
+  "tagline": "Disseram que ele caiu do píer bêbado às três da manhã. A areia nos bolsos conta outra hora.",
+  "intro": {
+    "whatHappened": "Joaquim Prates, dono da Marina Prates, foi encontrado afogado sob o píer B às 06:30 de domingo. Uma garrafa de uísque estava no píer, logo acima. Um pescador diz que o viu andando cambaleante por ali às três da manhã.",
+    "mission": "Descobrir se foi acidente. Se não foi: quem foi, por quê e quando Joaquim morreu."
+  },
+  "briefing": {
+    "agency": "Delegacia de Ilha Serena (fictícia)",
+    "caseNumber": "IP 2041/2024",
+    "date": "Domingo, 17 de março de 2024",
+    "time": "06:30 — corpo encontrado",
+    "place": "Marina Prates · Píer B · Rua do Porto, 12, Ilha Serena",
+    "unit": "1º Distrito · Del. Celina Rocha",
+    "headline": "Afogamento na marina",
+    "summary": "O marinheiro do turno da manhã encontrou Joaquim Prates, 62 anos, preso entre as estacas do píer B, às 06:30. No píer, acima do corpo, havia uma garrafa de uísque pela metade. A perícia recolheu a garrafa, um boné e uma corda cortada."
+  },
+  "victim": {
+    "name": "Joaquim Prates",
+    "age": 62,
+    "photo": "/cases/mare-baixa/vitima.svg",
+    "facts": [
+      {
+        "label": "Ocupação",
+        "value": "Dono da Marina Prates, onde aluga vagas para barcos de pesca e de passeio."
+      },
+      {
+        "label": "Costume",
+        "value": "Dormia na casa ao lado da marina. Não bebia havia dez anos, segundo a filha."
+      },
+      {
+        "label": "Negócios",
+        "value": "Cobrava na Justiça aluguéis atrasados de alguns pescadores."
+      },
+      {
+        "label": "Celular",
+        "value": "Andava sempre com ele. Foi achado no bolso, molhado e sem funcionar."
+      }
+    ]
+  },
+  "people": [
+    {
+      "id": "nadia",
+      "code": "INT-01",
+      "name": "Nádia",
+      "fullName": "Nádia Prates",
+      "age": 35,
+      "role": "Filha · quer vender a marina",
+      "photo": "/cases/mare-baixa/nadia.svg",
+      "statement": "Jantei com meu pai, discutimos sobre a venda e fui para o meu apartamento às dez. Não saí mais de lá.",
+      "relation": "Filha única. Mora no centro da ilha.",
+      "motive": "Quer vender a marina para um resort; o pai se recusava.",
+      "facts": [
+        "Discutiu com o pai no jantar de sábado.",
+        "Herdeira da marina.",
+        "Diz que passou a noite em casa."
+      ],
+      "docIds": [
+        "int-nadia",
+        "comprovantes"
+      ]
+    },
+    {
+      "id": "ivo",
+      "code": "INT-02",
+      "name": "Ivo",
+      "fullName": "Ivo Sarmento",
+      "age": 48,
+      "role": "Pescador · aluga a vaga 14",
+      "photo": "/cases/mare-baixa/ivo.svg",
+      "statement": "Dormi no meu barco, o Andorinha, a noite toda. Às três acordei e vi o seu Joaquim andando torto no píer B, com uma garrafa.",
+      "relation": "Aluga uma vaga na marina há doze anos.",
+      "motive": "Devia oito meses de aluguel. Joaquim tinha uma ordem para apreender o Andorinha na segunda.",
+      "facts": [
+        "Diz que viu Joaquim vivo às 03:00.",
+        "Diz que o barco não saiu da vaga.",
+        "O barco é o seu único sustento."
+      ],
+      "docIds": [
+        "int-ivo",
+        "gps",
+        "ordem",
+        "celular"
+      ]
+    },
+    {
+      "id": "teo",
+      "code": "INT-03",
+      "name": "Téo",
+      "fullName": "Teodoro Lago",
+      "age": 27,
+      "role": "Ex-marinheiro da marina",
+      "photo": "/cases/mare-baixa/teo.svg",
+      "statement": "Fui demitido na sexta, fiquei com raiva, falei o que não devia. Mas no sábado à noite eu estava trabalhando na balsa.",
+      "relation": "Trabalhou dois anos na marina até ser demitido por Joaquim.",
+      "motive": "Foi demitido dois dias antes e ameaçou o patrão na frente de testemunhas.",
+      "facts": [
+        "Ameaçou Joaquim na sexta.",
+        "Conhece a marina e as estacas do píer.",
+        "Tem um novo emprego na balsa da ilha."
+      ],
+      "docIds": [
+        "int-teo",
+        "comprovantes"
+      ]
+    }
+  ],
+  "scene": {
+    "image": "/cases/mare-baixa/cena.svg",
+    "caption": "Píer B · 07:15 · Foto da perícia com a maré subindo.",
+    "alt": "Ilustração da marina ao amanhecer: píer de madeira sobre a água, uma garrafa no píer, um barco amarrado à direita com uma corda cortada e um poste de luz."
+  },
+  "evidence": [
+    {
+      "id": "garrafa",
+      "code": "EV-01",
+      "marker": "1",
+      "kind": "indicio",
+      "title": "Garrafa de uísque",
+      "location": "Píer B, acima do corpo",
+      "image": "/cases/mare-baixa/ev-garrafa.svg",
+      "body": "Garrafa pela metade, **sem nenhuma impressão digital**, nem as do Joaquim. A tampa estava rosqueada.",
+      "x": 40,
+      "y": 60
+    },
+    {
+      "id": "corda",
+      "code": "EV-02",
+      "marker": "2",
+      "kind": "indicio",
+      "title": "Corda cortada",
+      "location": "Vaga 14, onde o Andorinha fica amarrado",
+      "image": "/cases/mare-baixa/ev-corda.svg",
+      "body": "A amarra de proa do Andorinha foi **cortada e trocada por um nó novo**, ainda molhado. A ponta antiga ficou presa no cunho.",
+      "x": 64,
+      "y": 66
+    },
+    {
+      "id": "bone",
+      "code": "EV-03",
+      "marker": "3",
+      "kind": "indicio",
+      "title": "Boné na hélice",
+      "location": "Hélice do Andorinha",
+      "image": "/cases/mare-baixa/ev-bone.svg",
+      "body": "Um boné azul com o logo da Marina Prates estava **enroscado na hélice do Andorinha**. Nádia reconheceu: era do pai.",
+      "x": 92,
+      "y": 80
+    },
+    {
+      "id": "ref-poste",
+      "code": "EV-04",
+      "marker": "A",
+      "kind": "referencia",
+      "title": "Poste do píer",
+      "location": "Entrada do píer B",
+      "body": "Lâmpada queimada havia uma semana, segundo a manutenção. O píer fica escuro à noite.",
+      "x": 8,
+      "y": 50
+    },
+    {
+      "id": "ref-escada",
+      "code": "EV-05",
+      "marker": "B",
+      "kind": "referencia",
+      "title": "Escada do píer",
+      "location": "Lado esquerdo do píer B",
+      "body": "Escada de acesso à água, firme e sem marcas.",
+      "x": 22,
+      "y": 74
+    },
+    {
+      "id": "camera",
+      "code": "C1",
+      "marker": "C1",
+      "kind": "midia",
+      "title": "Câmera do posto de combustível",
+      "location": "Posto flutuante da marina · 01:18",
+      "image": "/cases/mare-baixa/ev-camera.svg",
+      "body": "Imagem escura das 01:18: um barco com a silhueta do Andorinha passa diante do posto, **saindo** da marina, com duas pessoas a bordo."
+    }
+  ],
+  "documents": [
+    {
+      "id": "relatorio",
+      "code": "DOC-01",
+      "group": "oficial",
+      "icon": "report",
+      "title": "Relatório de ocorrência",
+      "subtitle": "1º Distrito · 17/03/2024",
+      "body": "### Atendimento\nChamado às **06:34** pelo marinheiro do turno da manhã.\n\n### Local\nCorpo preso entre as estacas do píer B. Garrafa de uísque no píer, logo acima. Celular da vítima no bolso, sem funcionar.\n\n### Observação\nO poste do píer B está apagado. A marina tem câmera só no posto de combustível flutuante, voltada para o canal de saída."
+    },
+    {
+      "id": "laudo",
+      "code": "DOC-02",
+      "group": "oficial",
+      "icon": "lab",
+      "title": "Laudo preliminar",
+      "subtitle": "Instituto Médico Legal · 17/03/2024",
+      "body": "### Causa da morte\nAfogamento, depois de uma pancada na nuca.\n\n### Hora estimada\nEntre **00:30 e 04:00** de domingo.\n\n### Outros achados\n- **Álcool no sangue: praticamente zero.** Não bebeu a garrafa.\n- Nos bolsos, **areia grossa com conchas de berbigão**, típica do Banco da Ponta, que só fica fora d'água na maré baixa.\n- No fundo do píer B, junto às estacas, o chão é de lama fina, sem conchas."
+    },
+    {
+      "id": "int-nadia",
+      "code": "INT-01",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Nádia Prates",
+      "subtitle": "Filha · 17/03/2024 · 10:00",
+      "body": "> \"Jantamos às oito, discutimos sobre a venda e saí às dez. Fui para o meu apartamento.\"\n\n> \"Meu pai não bebia. Aquela garrafa não é dele.\"\n\n> \"O boné azul era dele, sim. Usava todo dia.\""
+    },
+    {
+      "id": "int-ivo",
+      "code": "INT-02",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Ivo Sarmento",
+      "subtitle": "Pescador · 17/03/2024 · 11:30",
+      "body": "> \"Dormi no Andorinha, amarrado na vaga 14, a noite inteira. O barco não saiu.\"\n\n> \"Lá pelas três acordei para urinar e vi o seu Joaquim no píer B, andando torto, com uma garrafa.\"\n\n> \"A corda? Estava gasta, troquei de manhã cedo.\""
+    },
+    {
+      "id": "int-teo",
+      "code": "INT-03",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Teodoro Lago",
+      "subtitle": "Ex-marinheiro · 17/03/2024 · 14:00",
+      "body": "> \"Ele me demitiu e eu falei besteira. Mas comecei na balsa no sábado: turno da meia-noite às quatro.\"\n\n> \"Na balsa a gente assina o livro a cada travessia. Pode olhar.\""
+    },
+    {
+      "id": "gps",
+      "code": "DOC-03",
+      "group": "registro",
+      "icon": "toll",
+      "title": "Rastreador do Andorinha",
+      "subtitle": "Equipamento obrigatório de pesca · 16 e 17/03",
+      "body": "O rastreador registra a posição do barco a cada 10 minutos.\n\n| Hora | Posição | Velocidade |\n| --- | --- | --- |\n| 00:50 | Vaga 14, Marina Prates | 0 nós |\n| 01:10 | Vaga 14 | 0 nós |\n| **01:20** | Canal de saída | 4 nós |\n| **01:40** | **Banco da Ponta** | 0 nós |\n| **01:50** | **Banco da Ponta** | 0 nós |\n| 02:00 | Canal de entrada | 5 nós |\n| 02:10 | Píer B | 1 nó |\n| 02:20 | Vaga 14 | 0 nós |\n| 03:00 | Vaga 14 | 0 nós |"
+    },
+    {
+      "id": "celular",
+      "code": "DOC-04",
+      "group": "registro",
+      "icon": "phone",
+      "title": "Celular de Joaquim",
+      "subtitle": "Dados da operadora e do Wi-Fi da marina",
+      "body": "| Hora | Evento |\n| --- | --- |\n| 01:12 | Celular desbloqueado, conectado ao Wi-Fi da marina |\n| 01:14 | Ligação de Joaquim para Ivo Sarmento (40 s) |\n| **01:31** | **Perde o Wi-Fi da marina** (o sinal alcança até o fim do canal) |\n| 01:32 | Conecta na antena da operadora · setor Ponta |\n| **01:47** | **Última conexão**, antena setor Ponta |\n\nDepois de 01:47 o aparelho não se conecta mais. A perícia diz que ficou submerso."
+    },
+    {
+      "id": "mares",
+      "code": "DOC-05",
+      "group": "registro",
+      "icon": "papers",
+      "title": "Tábua de marés",
+      "subtitle": "Porto de Ilha Serena · 17/03/2024",
+      "body": "| Hora | Maré | Altura |\n| --- | --- | --- |\n| 01:52 | **Baixa** | 0,2 m |\n| 08:05 | Alta | 1,9 m |\n\nO Banco da Ponta só fica fora d'água com a maré abaixo de 0,5 m: na madrugada do dia 17, **de cerca de 00:50 às 03:00**. Às 03:00 a água sob o píer B está com mais de 1,5 m."
+    },
+    {
+      "id": "ordem",
+      "code": "DOC-06",
+      "group": "registro",
+      "icon": "papers",
+      "title": "Ordem de apreensão",
+      "subtitle": "Vara Cível de Ilha Serena · 14/03/2024",
+      "body": "Determina a **apreensão da embarcação Andorinha**, de Ivo Sarmento, por oito meses de aluguel atrasado à Marina Prates. Cumprimento marcado para **segunda-feira, 18/03, às 9h**, com a presença do credor, Joaquim Prates."
+    },
+    {
+      "id": "comprovantes",
+      "code": "DOC-07",
+      "group": "registro",
+      "icon": "receipt",
+      "title": "Álibis conferidos",
+      "subtitle": "Balsa · condomínio de Nádia",
+      "body": "### Teodoro Lago\nLivro de bordo da balsa: assinou **todas as travessias de 00:00 às 04:00**, a cada 30 minutos, na margem oposta da baía. O mestre da balsa confirma.\n\n### Nádia Prates\nA câmera do condomínio mostra Nádia entrando às **22:10** e saindo só às **07:20**, depois da ligação da polícia. O prédio não tem outra saída."
+    }
+  ],
+  "timeline": [
+    {
+      "at": "2024-03-16T22:10",
+      "type": "registro",
+      "text": "Nádia entra no condomínio.",
+      "sources": [
+        "DOC-07"
+      ],
+      "people": [
+        "nadia"
+      ]
+    },
+    {
+      "at": "2024-03-17T00:00",
+      "type": "registro",
+      "text": "Téo começa o turno na balsa, do outro lado da baía.",
+      "sources": [
+        "DOC-07"
+      ],
+      "people": [
+        "teo"
+      ]
+    },
+    {
+      "at": "2024-03-17T00:50",
+      "type": "registro",
+      "text": "O Andorinha está parado na vaga 14.",
+      "sources": [
+        "DOC-03"
+      ],
+      "people": [
+        "ivo"
+      ]
+    },
+    {
+      "at": "2024-03-17T01:12",
+      "type": "registro",
+      "text": "Joaquim usa o celular, conectado ao Wi-Fi da marina.",
+      "sources": [
+        "DOC-04"
+      ],
+      "people": [
+        "vitima"
+      ]
+    },
+    {
+      "at": "2024-03-17T01:14",
+      "type": "registro",
+      "text": "Joaquim liga para Ivo (40 s).",
+      "sources": [
+        "DOC-04"
+      ],
+      "people": [
+        "vitima",
+        "ivo"
+      ]
+    },
+    {
+      "at": "2024-03-17T01:18",
+      "type": "documento",
+      "text": "Câmera do posto: um barco como o Andorinha sai da marina com duas pessoas.",
+      "sources": [
+        "C1"
+      ],
+      "people": []
+    },
+    {
+      "at": "2024-03-17T01:20",
+      "type": "registro",
+      "text": "O rastreador mostra o Andorinha no canal de saída.",
+      "sources": [
+        "DOC-03"
+      ],
+      "people": [
+        "ivo"
+      ]
+    },
+    {
+      "at": "2024-03-17T01:31",
+      "type": "registro",
+      "text": "O celular de Joaquim perde o Wi-Fi da marina.",
+      "sources": [
+        "DOC-04"
+      ],
+      "people": [
+        "vitima"
+      ]
+    },
+    {
+      "at": "2024-03-17T01:40",
+      "type": "registro",
+      "text": "O Andorinha para no Banco da Ponta.",
+      "sources": [
+        "DOC-03"
+      ],
+      "people": [
+        "ivo"
+      ]
+    },
+    {
+      "at": "2024-03-17T01:47",
+      "type": "registro",
+      "text": "Última conexão do celular de Joaquim, antena da Ponta.",
+      "sources": [
+        "DOC-04"
+      ],
+      "people": [
+        "vitima"
+      ]
+    },
+    {
+      "at": "2024-03-17T01:52",
+      "type": "documento",
+      "text": "Maré mais baixa da noite: o Banco da Ponta está descoberto.",
+      "sources": [
+        "DOC-05"
+      ],
+      "people": []
+    },
+    {
+      "at": "2024-03-17T02:10",
+      "type": "registro",
+      "text": "O Andorinha passa junto ao píer B.",
+      "sources": [
+        "DOC-03"
+      ],
+      "people": [
+        "ivo"
+      ]
+    },
+    {
+      "at": "2024-03-17T02:20",
+      "type": "registro",
+      "text": "O Andorinha volta para a vaga 14.",
+      "sources": [
+        "DOC-03"
+      ],
+      "people": [
+        "ivo"
+      ]
+    },
+    {
+      "at": "2024-03-17T03:00",
+      "type": "depoimento",
+      "text": "Ivo diz que viu Joaquim andando no píer B.",
+      "sources": [
+        "INT-02"
+      ],
+      "people": [
+        "ivo",
+        "vitima"
+      ]
+    },
+    {
+      "at": "2024-03-17T04:00",
+      "type": "registro",
+      "text": "Téo encerra o turno na balsa.",
+      "sources": [
+        "DOC-07"
+      ],
+      "people": [
+        "teo"
+      ]
+    },
+    {
+      "at": "2024-03-17T06:30",
+      "type": "depoimento",
+      "text": "O corpo é encontrado sob o píer B.",
+      "sources": [
+        "DOC-01"
+      ],
+      "people": [
+        "vitima"
+      ]
+    },
+    {
+      "at": "2024-03-17T07:20",
+      "type": "registro",
+      "text": "Nádia sai do condomínio.",
+      "sources": [
+        "DOC-07"
+      ],
+      "people": [
+        "nadia"
+      ]
+    }
+  ],
+  "timelineFilters": [
+    {
+      "id": "madrugada",
+      "label": "00:00 – 04:00",
+      "from": "2024-03-17T00:00",
+      "to": "2024-03-17T04:00"
+    },
+    {
+      "id": "janela",
+      "label": "01:00 – 02:30",
+      "from": "2024-03-17T01:00",
+      "to": "2024-03-17T02:30"
+    }
+  ],
+  "reflection": [
+    "Se Joaquim não bebia e a garrafa não tem digitais, quem a deixou no píer?",
+    "Como a areia do Banco da Ponta foi parar nos bolsos de um homem achado sob o píer B?",
+    "O Andorinha ficou mesmo parado a noite toda?",
+    "Às três da manhã, alguém poderia estar andando no píer, ou a essa hora Joaquim já estava na água?"
+  ],
+  "accusation": {
+    "whoPrompt": "Quem é responsável pela morte de Joaquim?",
+    "who": [
+      {
+        "key": "nadia",
+        "label": "Nádia Prates",
+        "personId": "nadia"
+      },
+      {
+        "key": "ivo",
+        "label": "Ivo Sarmento",
+        "personId": "ivo"
+      },
+      {
+        "key": "teo",
+        "label": "Teodoro Lago",
+        "personId": "teo"
+      },
+      {
+        "key": "acidente",
+        "label": "Ninguém: ele caiu do píer bêbado"
+      }
+    ],
+    "motivePrompt": "Qual foi o motivo?",
+    "motive": [
+      {
+        "key": "m-venda",
+        "label": "Vender a marina para o resort"
+      },
+      {
+        "key": "m-apreensao",
+        "label": "Impedir a apreensão do barco na segunda-feira"
+      },
+      {
+        "key": "m-demissao",
+        "label": "Vingança pela demissão"
+      },
+      {
+        "key": "m-roubo",
+        "label": "Roubar o cofre da marina"
+      }
+    ],
+    "timePrompt": "Quando Joaquim morreu?",
+    "time": [
+      {
+        "key": "t-2200",
+        "label": "Por volta das 22:00, depois do jantar"
+      },
+      {
+        "key": "t-0145",
+        "label": "Por volta das 01:45, no Banco da Ponta"
+      },
+      {
+        "key": "t-0300",
+        "label": "Por volta das 03:00, no píer B"
+      },
+      {
+        "key": "t-0600",
+        "label": "Pouco antes das 06:30"
+      }
+    ],
+    "evidencePrompt": "Que provas sustentam a sua acusação?",
+    "evidence": {
+      "min": 2,
+      "max": 6,
+      "options": [
+        {
+          "key": "e-gps",
+          "label": "Rastreador: o Andorinha saiu às 01:20 e parou no Banco da Ponta"
+        },
+        {
+          "key": "e-celular",
+          "label": "Celular de Joaquim: perdeu o Wi-Fi às 01:31 e morreu na antena da Ponta"
+        },
+        {
+          "key": "e-areia",
+          "label": "Areia com conchas do Banco da Ponta nos bolsos"
+        },
+        {
+          "key": "e-bone",
+          "label": "Boné de Joaquim enroscado na hélice do Andorinha"
+        },
+        {
+          "key": "e-mare",
+          "label": "Às 03:00 a água sob o píer passava de 1,5 m"
+        },
+        {
+          "key": "e-ligacao",
+          "label": "Joaquim ligou para Ivo às 01:14"
+        },
+        {
+          "key": "e-ordem",
+          "label": "Ordem de apreensão do Andorinha para segunda"
+        },
+        {
+          "key": "e-corda",
+          "label": "Amarra do Andorinha cortada e refeita na madrugada"
+        },
+        {
+          "key": "e-garrafa",
+          "label": "Garrafa sem digitais e álcool zero no sangue"
+        },
+        {
+          "key": "e-balsa",
+          "label": "Livro de bordo da balsa assinado por Téo"
+        },
+        {
+          "key": "e-poste",
+          "label": "O poste do píer estava apagado"
+        },
+        {
+          "key": "e-escada",
+          "label": "A escada do píer está firme"
+        }
+      ]
+    }
+  }
+}
