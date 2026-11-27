@@ -57,3 +57,10 @@ Na revisão final, vários textos estavam perto demais do original: instruções
 | Checkout testado | feito | F08-H3 | contra o Stripe simulado (`e2e/stripe-mock.mjs`, só fora de produção) |
 
 O modo focado com a coluna à esquerda **piorou** o layout da acusação (39,8 → 28,2). Centralizar a coluna, como no original, levou a 52,2.
+
+## Catálogo: casos #003 a #015
+
+- 13 casos novos, um commit por caso, com o mesmo nível dos dois primeiros: 3 suspeitos com álibi conferível, uma armadilha de horário, provas certas e erradas e uma resolução que explica cada pergunta.
+- Ilustrações geradas por `scripts/case_art.py` (novo objeto: `oxygen`). Marcadores conferidos na prévia de cada cena.
+- O catálogo tem 15 casos, igual ao original sem os 7 "filmes", que ficaram de fora por risco de direitos autorais. "Em breve" agora mostra do #016 ao #019.
+- Verificação: content-check ok, varredura da marca limpa, `e2e/all-cases.spec.ts` resolve os 15 casos com 4 de 4, e a suíte completa passou 80/80.
