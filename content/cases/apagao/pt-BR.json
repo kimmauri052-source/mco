@@ -1,0 +1,569 @@
+{
+  "slug": "apagao",
+  "number": 12,
+  "kind": "caso",
+  "status": "publicado",
+  "difficulty": "dificil",
+  "duration": [
+    30,
+    40
+  ],
+  "cover": "/cases/apagao/capa.svg",
+  "title": "Apagão",
+  "tagline": "Vinte minutos sem luz num prédio inteiro. Bastavam para um só apartamento.",
+  "intro": {
+    "whatHappened": "Num sábado à noite, o Edifício Solar ficou vinte minutos sem luz. A rua estava iluminada: só o prédio apagou. No 9º andar, um morador de 81 anos dependia de um aparelho de oxigênio. O aparelho parou e a bateria reserva não estava no lugar.",
+    "mission": "Descobrir quem causou a morte do morador, por quê e quando o plano começou."
+  },
+  "briefing": {
+    "agency": "Delegacia de Vila Real do Norte (fictícia)",
+    "caseNumber": "IP 1499/2024",
+    "date": "Sábado, 23 de novembro de 2024",
+    "time": "21:35 — morador encontrado",
+    "place": "Edifício Solar · apartamento 902 · Av. Central, 400, Vila Real do Norte",
+    "unit": "Delegacia de Homicídios · Del. Rosana Pires",
+    "headline": "Morador morre durante apagão no prédio",
+    "summary": "Ernesto Vilela, 81 anos, foi encontrado sem vida pelo vizinho do 901. O concentrador de oxigênio estava desligado e sem a bateria reserva. A companhia de energia informa que não houve falta de luz na rua."
+  },
+  "victim": {
+    "name": "Ernesto Vilela",
+    "age": 81,
+    "photo": "/cases/apagao/vitima.svg",
+    "facts": [
+      {
+        "label": "Saúde",
+        "value": "Doença pulmonar grave. Usava oxigênio contínuo à noite."
+      },
+      {
+        "label": "Aparelho",
+        "value": "Concentrador de oxigênio com bateria reserva de 4 horas."
+      },
+      {
+        "label": "O apartamento",
+        "value": "Vendido à síndica em 2022, com direito de morar nele até morrer."
+      },
+      {
+        "label": "Últimos dias",
+        "value": "Tinha contratado um advogado para anular essa venda."
+      }
+    ]
+  },
+  "people": [
+    {
+      "id": "adelaide",
+      "code": "INT-01",
+      "name": "Adelaide",
+      "fullName": "Adelaide Prates",
+      "age": 63,
+      "role": "Síndica do prédio",
+      "photo": "/cases/apagao/adelaide.svg",
+      "statement": "Passei no 902 às 20h30 para deixar a ata da assembleia e subi para casa. No apagão eu estava no meu apartamento, no escuro, como todo mundo.",
+      "relation": "Comprou o apartamento de Ernesto em 2022, com usufruto: ele moraria lá até morrer.",
+      "motive": "Ernesto queria anular a venda. Com ele morto, o apartamento seria dela de vez.",
+      "facts": [
+        "Síndica há oito anos.",
+        "Visitou o 902 às 20:30.",
+        "Tem a senha do quadro de chaves."
+      ],
+      "docIds": [
+        "int-adelaide",
+        "chaves",
+        "app-concentrador",
+        "contrato"
+      ]
+    },
+    {
+      "id": "wilson",
+      "code": "INT-02",
+      "name": "Wilson",
+      "fullName": "Wilson Farias",
+      "age": 35,
+      "role": "Porteiro do turno da noite",
+      "photo": "/cases/apagao/wilson.svg",
+      "statement": "Ouvi um barulho na garagem e fui ver. Quando voltei, a luz caiu. Achei a porta da casa de força aberta e religuei o disjuntor.",
+      "relation": "Porteiro há três anos.",
+      "motive": "Saiu da portaria pouco antes do apagão, e tem a senha do quadro de chaves.",
+      "facts": [
+        "Estava fora da portaria às 21:00.",
+        "Religou a luz às 21:20.",
+        "Tem senha do quadro de chaves."
+      ],
+      "docIds": [
+        "int-wilson",
+        "alibis"
+      ]
+    },
+    {
+      "id": "neide",
+      "code": "INT-03",
+      "name": "Neide",
+      "fullName": "Neide Barros",
+      "age": 52,
+      "role": "Cuidadora de Ernesto",
+      "photo": "/cases/apagao/neide.svg",
+      "statement": "Às 19h55 conferi tudo, como todo dia: oxigênio ligado, bateria carregada e no lugar. Tirei foto. Saí às 20h.",
+      "relation": "Cuidava de Ernesto de dia havia cinco anos.",
+      "motive": "Era a última pessoa que mexeu no aparelho antes de sair.",
+      "facts": [
+        "Cuidava do aparelho todo dia.",
+        "Saiu às 20:02.",
+        "Fotografou a bateria no lugar."
+      ],
+      "docIds": [
+        "int-neide",
+        "alibis"
+      ]
+    }
+  ],
+  "scene": {
+    "image": "/cases/apagao/cena.svg",
+    "caption": "Casa de força e 9º andar · 22:30 · Foto da perícia.",
+    "alt": "Ilustração: o quadro de disjuntores, o aparelho de oxigênio, uma pequena caixa, a porta do elevador e a porta da casa de força."
+  },
+  "evidence": [
+    {
+      "id": "disjuntor",
+      "code": "EV-01",
+      "marker": "1",
+      "kind": "indicio",
+      "title": "Disjuntor geral",
+      "location": "Casa de força, subsolo",
+      "image": "/cases/apagao/ev-disjuntor.svg",
+      "body": "Quando o disjuntor desarma sozinho, a alavanca para no meio e acende a luz **\"DESARMADO\"**. Ela está apagada: **a alavanca foi baixada com a mão**.",
+      "x": 18,
+      "y": 40
+    },
+    {
+      "id": "concentrador",
+      "code": "EV-02",
+      "marker": "2",
+      "kind": "indicio",
+      "title": "Concentrador de oxigênio",
+      "location": "Quarto do 902",
+      "image": "/cases/apagao/ev-concentrador.svg",
+      "body": "Aparelho em bom estado. **O compartimento da bateria reserva está vazio** e a tampa, fechada.",
+      "x": 44,
+      "y": 70
+    },
+    {
+      "id": "bateria",
+      "code": "EV-03",
+      "marker": "3",
+      "kind": "indicio",
+      "title": "Bateria reserva",
+      "location": "Lixeira do depósito de limpeza, 10º andar",
+      "image": "/cases/apagao/ev-bateria.svg",
+      "body": "A bateria do concentrador, carregada, **embrulhada no edital da assembleia de segunda**. Os editais só foram impressos pela síndica e ainda não tinham sido distribuídos.",
+      "x": 62,
+      "y": 84
+    },
+    {
+      "id": "ref-elevador",
+      "code": "EV-04",
+      "marker": "A",
+      "kind": "referencia",
+      "title": "Elevador social",
+      "location": "Hall do 9º andar",
+      "body": "Registra cada parada por andar.",
+      "x": 72,
+      "y": 50
+    },
+    {
+      "id": "ref-porta",
+      "code": "EV-05",
+      "marker": "B",
+      "kind": "referencia",
+      "title": "Porta da casa de força",
+      "location": "Subsolo",
+      "body": "Abre só com a chave guardada no quadro de chaves eletrônico da portaria.",
+      "x": 92,
+      "y": 56
+    },
+    {
+      "id": "campainha",
+      "code": "C1",
+      "marker": "C1",
+      "kind": "midia",
+      "title": "Câmera da campainha do 902",
+      "location": "Porta do 902 · 20:30 a 20:36",
+      "image": "/cases/apagao/ev-campainha.svg",
+      "body": "**Adelaide toca às 20:30** com um envelope, entra e **sai às 20:36**, com a bolsa fechada junto ao corpo. Ninguém mais entra no 902 até 21:35."
+    }
+  ],
+  "documents": [
+    {
+      "id": "relatorio",
+      "code": "DOC-01",
+      "group": "oficial",
+      "icon": "report",
+      "title": "Relatório de ocorrência",
+      "subtitle": "Delegacia de Homicídios · 23/11/2024",
+      "body": "### Comunicação\nO vizinho do 901 achou a porta do 902 entreaberta às **21:35** e chamou a polícia.\n\n### Local\nConcentrador parado, sem bateria reserva. Disjuntor geral religado pelo porteiro às 21:20. A bateria foi achada no depósito de limpeza do 10º andar.\n\n### Prédio\nApagão das **21:00 às 21:20**, só no Edifício Solar."
+    },
+    {
+      "id": "laudo",
+      "code": "DOC-02",
+      "group": "oficial",
+      "icon": "lab",
+      "title": "Laudo do IML",
+      "subtitle": "Instituto Médico Legal · 24/11/2024",
+      "body": "### Causa da morte\nInsuficiência respiratória por falta de oxigênio suplementar.\n\n### Hora provável\nEntre **21:10 e 21:30**.\n\n> Com a bateria reserva, o aparelho teria funcionado por até quatro horas sem luz."
+    },
+    {
+      "id": "int-adelaide",
+      "code": "INT-01",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Adelaide Prates",
+      "subtitle": "Síndica · 24/11/2024 · 10:00",
+      "body": "> \"Levei a ata da assembleia para ele assinar. Fiquei uns minutos e subi.\"\n\n> \"O quadro de chaves? A senha 01 é minha, mas o porteiro também tem acesso.\"\n\n> \"A venda foi justa. Paguei R$ 300 mil.\""
+    },
+    {
+      "id": "int-wilson",
+      "code": "INT-02",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Wilson Farias",
+      "subtitle": "Porteiro · 23/11/2024 · 23:00",
+      "body": "> \"Às 20h55 ouvi uma batida na garagem. Fui ver: era só uma lata caída.\"\n\n> \"Voltei às 21h05, já no escuro. A chave da casa de força estava no quadro. Desci com a lanterna, a porta estava destrancada, e religuei às 21h20.\""
+    },
+    {
+      "id": "int-neide",
+      "code": "INT-03",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Neide Barros",
+      "subtitle": "Cuidadora · 24/11/2024 · 09:00",
+      "body": "> \"Todo dia, antes de sair, confiro e fotografo o aparelho. Bateria 100%, no lugar.\"\n\n> \"Ele me disse que a síndica estava 'nervosa' com o advogado.\""
+    },
+    {
+      "id": "chaves",
+      "code": "DOC-03",
+      "group": "registro",
+      "icon": "alarm",
+      "title": "Quadro de chaves eletrônico",
+      "subtitle": "Portaria · 23/11/2024",
+      "body": "| Hora | Evento | Chave | Senha |\n| --- | --- | --- | --- |\n| **20:58** | **Retirada** | **Casa de força** | **01 (síndica)** |\n| **21:05** | **Devolvida** | **Casa de força** | **01 (síndica)** |\n| 21:15 | Retirada | Casa de força | 03 (porteiro) |\n| 21:25 | Devolvida | Casa de força | 03 (porteiro) |"
+    },
+    {
+      "id": "app-concentrador",
+      "code": "DOC-04",
+      "group": "registro",
+      "icon": "phone",
+      "title": "Aplicativo do concentrador",
+      "subtitle": "Histórico do aparelho · 23/11/2024",
+      "body": "| Hora | Evento |\n| --- | --- |\n| 19:55 | Bateria reserva: 100%, encaixada |\n| **20:32** | **Bateria reserva removida** |\n| **21:00** | **Falta de energia · sem bateria · aparelho parado** |\n| 21:20 | Energia restabelecida · aparelho aguardando religamento |"
+    },
+    {
+      "id": "contrato",
+      "code": "DOC-05",
+      "group": "oficial",
+      "icon": "papers",
+      "title": "Contrato e carta do advogado",
+      "subtitle": "Apartamento 902",
+      "body": "### Contrato de 2022\nErnesto vende o 902 a Adelaide Prates por R$ 300 mil, com **usufruto vitalício**: ele mora no apartamento até morrer. O imóvel vale R$ 1,1 milhão.\n\n### Carta do advogado, 18/11/2024\n> \"O Sr. Ernesto pedirá a anulação da venda por preço vil e pressão indevida. A ação será protocolada na segunda-feira, 25/11.\""
+    },
+    {
+      "id": "concessionaria",
+      "code": "DOC-06",
+      "group": "oficial",
+      "icon": "papers",
+      "title": "Companhia de energia",
+      "subtitle": "Ofício · 25/11/2024",
+      "body": "Não houve interrupção no fornecimento da Av. Central entre 20:00 e 22:00 de 23/11/2024. O medidor do Edifício Solar registra queda de consumo às **21:00:12**, compatível com o desligamento do disjuntor geral **dentro do prédio**."
+    },
+    {
+      "id": "alibis",
+      "code": "DOC-07",
+      "group": "registro",
+      "icon": "receipt",
+      "title": "Álibis conferidos",
+      "subtitle": "Checklist · câmeras · ônibus",
+      "body": "### Neide Barros\nFoto do checklist às **19:55** com a bateria encaixada. Câmera da portaria: sai às **20:02**. Cartão de ônibus usado às 20:10. O aplicativo mostra a bateria no lugar até 20:32.\n\n### Wilson Farias\nA câmera da garagem, que tem bateria própria, mostra Wilson na rampa de **20:56 às 21:04**. A garagem fica no lado oposto da casa de força. A senha 03 dele só aparece às 21:15."
+    }
+  ],
+  "timeline": [
+    {
+      "at": "2024-11-18T10:00",
+      "type": "documento",
+      "text": "Advogado avisa que pedirá a anulação da venda na segunda, 25/11.",
+      "sources": [
+        "DOC-05"
+      ],
+      "people": [
+        "vitima",
+        "adelaide"
+      ]
+    },
+    {
+      "at": "2024-11-23T19:55",
+      "type": "registro",
+      "text": "Neide confere: bateria reserva 100%, encaixada.",
+      "sources": [
+        "DOC-04",
+        "DOC-07"
+      ],
+      "people": [
+        "neide"
+      ]
+    },
+    {
+      "at": "2024-11-23T20:02",
+      "type": "registro",
+      "text": "Neide sai do prédio.",
+      "sources": [
+        "DOC-07"
+      ],
+      "people": [
+        "neide"
+      ]
+    },
+    {
+      "at": "2024-11-23T20:30",
+      "type": "documento",
+      "text": "Adelaide entra no 902 com um envelope.",
+      "sources": [
+        "C1"
+      ],
+      "people": [
+        "adelaide"
+      ]
+    },
+    {
+      "at": "2024-11-23T20:32",
+      "type": "registro",
+      "text": "A bateria reserva é removida.",
+      "sources": [
+        "DOC-04"
+      ],
+      "people": []
+    },
+    {
+      "at": "2024-11-23T20:36",
+      "type": "documento",
+      "text": "Adelaide sai do 902.",
+      "sources": [
+        "C1"
+      ],
+      "people": [
+        "adelaide"
+      ]
+    },
+    {
+      "at": "2024-11-23T20:56",
+      "type": "registro",
+      "text": "Wilson vai à garagem.",
+      "sources": [
+        "DOC-07"
+      ],
+      "people": [
+        "wilson"
+      ]
+    },
+    {
+      "at": "2024-11-23T20:58",
+      "type": "registro",
+      "text": "Chave da casa de força retirada com a senha 01.",
+      "sources": [
+        "DOC-03"
+      ],
+      "people": [
+        "adelaide"
+      ]
+    },
+    {
+      "at": "2024-11-23T21:00",
+      "type": "registro",
+      "text": "Disjuntor geral desligado. O concentrador para.",
+      "sources": [
+        "DOC-06",
+        "DOC-04"
+      ],
+      "people": [
+        "vitima"
+      ]
+    },
+    {
+      "at": "2024-11-23T21:05",
+      "type": "registro",
+      "text": "Chave devolvida com a senha 01.",
+      "sources": [
+        "DOC-03"
+      ],
+      "people": [
+        "adelaide"
+      ]
+    },
+    {
+      "at": "2024-11-23T21:15",
+      "type": "registro",
+      "text": "Wilson pega a chave com a senha 03.",
+      "sources": [
+        "DOC-03"
+      ],
+      "people": [
+        "wilson"
+      ]
+    },
+    {
+      "at": "2024-11-23T21:20",
+      "type": "registro",
+      "text": "Wilson religa o disjuntor.",
+      "sources": [
+        "INT-02",
+        "DOC-04"
+      ],
+      "people": [
+        "wilson"
+      ]
+    },
+    {
+      "at": "2024-11-23T21:35",
+      "type": "registro",
+      "text": "O vizinho encontra Ernesto.",
+      "sources": [
+        "DOC-01"
+      ],
+      "people": [
+        "vitima"
+      ]
+    }
+  ],
+  "timelineFilters": [
+    {
+      "id": "noite",
+      "label": "Noite toda",
+      "from": "2024-11-23T19:30",
+      "to": "2024-11-23T22:00"
+    },
+    {
+      "id": "antes",
+      "label": "Antes do apagão",
+      "from": "2024-11-23T19:50",
+      "to": "2024-11-23T21:00"
+    }
+  ],
+  "reflection": [
+    "Um apagão de 20 minutos mataria Ernesto se a bateria estivesse no lugar?",
+    "Quem esteve no 902 entre o checklist de Neide e o apagão?",
+    "Um disjuntor que desarma sozinho fica igual a um desligado com a mão?",
+    "O que mudaria para a dona do apartamento se a ação de anulação fosse protocolada?"
+  ],
+  "accusation": {
+    "whoPrompt": "Quem causou a morte de Ernesto?",
+    "who": [
+      {
+        "key": "adelaide",
+        "label": "Adelaide Prates",
+        "personId": "adelaide"
+      },
+      {
+        "key": "wilson",
+        "label": "Wilson Farias",
+        "personId": "wilson"
+      },
+      {
+        "key": "neide",
+        "label": "Neide Barros",
+        "personId": "neide"
+      },
+      {
+        "key": "acidente",
+        "label": "Ninguém: foi uma pane elétrica"
+      }
+    ],
+    "motivePrompt": "Por quê?",
+    "motive": [
+      {
+        "key": "m-usufruto",
+        "label": "Ficar com o apartamento antes que a venda fosse anulada"
+      },
+      {
+        "key": "m-heranca",
+        "label": "Receber uma herança"
+      },
+      {
+        "key": "m-demissao",
+        "label": "Vingar uma ameaça de demissão"
+      },
+      {
+        "key": "m-roubo",
+        "label": "Roubar o apartamento no escuro"
+      }
+    ],
+    "timePrompt": "Quando o plano começou a ser executado?",
+    "time": [
+      {
+        "key": "t-1955",
+        "label": "Às 19:55, na troca de turno da cuidadora"
+      },
+      {
+        "key": "t-2032",
+        "label": "Às 20:32, com a retirada da bateria"
+      },
+      {
+        "key": "t-2100",
+        "label": "Só às 21:00, no apagão"
+      },
+      {
+        "key": "t-2120",
+        "label": "Às 21:20, quando a luz voltou"
+      }
+    ],
+    "evidencePrompt": "Que provas sustentam a sua acusação?",
+    "evidence": {
+      "min": 2,
+      "max": 6,
+      "options": [
+        {
+          "key": "e-app",
+          "label": "Aplicativo: bateria removida às 20:32"
+        },
+        {
+          "key": "e-campainha",
+          "label": "Câmera: Adelaide no 902 das 20:30 às 20:36"
+        },
+        {
+          "key": "e-edital",
+          "label": "Bateria embrulhada no edital que só a síndica tinha"
+        },
+        {
+          "key": "e-senha01",
+          "label": "Chave da casa de força retirada às 20:58 com a senha 01"
+        },
+        {
+          "key": "e-manual",
+          "label": "Disjuntor baixado com a mão, sem luz de desarme"
+        },
+        {
+          "key": "e-energia",
+          "label": "A companhia de energia confirma: a rua não ficou sem luz"
+        },
+        {
+          "key": "e-carta",
+          "label": "Carta do advogado: anulação na segunda"
+        },
+        {
+          "key": "e-checklist",
+          "label": "Foto do checklist às 19:55 com a bateria no lugar"
+        },
+        {
+          "key": "e-garagem",
+          "label": "Câmera da garagem com Wilson das 20:56 às 21:04"
+        },
+        {
+          "key": "e-portaria",
+          "label": "Wilson saiu da portaria antes do apagão"
+        },
+        {
+          "key": "e-neide-ultima",
+          "label": "Neide foi a última a mexer no aparelho"
+        },
+        {
+          "key": "e-religou",
+          "label": "Wilson religou o disjuntor às 21:20"
+        }
+      ]
+    }
+  }
+}

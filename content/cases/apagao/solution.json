@@ -1,0 +1,22 @@
+{
+  "who": "adelaide",
+  "motive": "m-usufruto",
+  "time": "t-2032",
+  "evidence": {
+    "key": ["e-app", "e-campainha", "e-edital", "e-senha01", "e-manual", "e-energia", "e-carta", "e-checklist", "e-garagem"],
+    "minKey": 3,
+    "wrong": ["e-portaria", "e-neide-ultima"]
+  },
+  "resolution": {
+    "pt-BR": {
+      "title": "O apagão foi só a segunda metade",
+      "body": "Em 2022, Adelaide comprou o 902 por R$ 300 mil, um terço do valor, com usufruto: Ernesto moraria lá até morrer. Na semana do crime, o advogado dele avisou que pediria a anulação da venda na segunda-feira.\n\nUm apagão sozinho não mataria Ernesto: a bateria reserva aguentaria quatro horas. Por isso o plano começou antes. Às 19:55 Neide fotografou a bateria no lugar. Às 20:30 Adelaide entrou no 902 com o edital da assembleia, e às 20:32 o aplicativo registrou a bateria removida. Ela saiu às 20:36 e jogou a bateria, embrulhada num edital, no lixo do 10º andar.\n\nÀs 20:58, aproveitando que Wilson tinha ido à garagem, ela retirou a chave da casa de força com a própria senha, 01. Às 21:00 baixou o disjuntor com a mão: a companhia de energia confirma que a rua não ficou sem luz. Às 21:05 devolveu a chave. Sem energia e sem bateria, o aparelho parou, e Ernesto morreu entre 21:10 e 21:30.\n\nWilson estava na garagem, filmado, e só usou a senha dele às 21:15, para religar a luz. Neide saiu às 20:02, com a bateria ainda no lugar.",
+      "perQuestion": {
+        "who": "Adelaide: só ela entrou no 902 entre o checklist e o apagão, e a senha 01 é a dela.",
+        "motive": "Ficar com o apartamento de R$ 1,1 milhão antes que a ação de anulação fosse protocolada na segunda.",
+        "time": "Às 20:32, quando a bateria foi retirada. Sem esse passo, o apagão das 21:00 não teria matado ninguém.",
+        "evidence": "O aplicativo do aparelho, a câmera da campainha e o quadro de chaves. O ofício da companhia prova que o apagão foi provocado no prédio."
+      }
+    }
+  }
+}

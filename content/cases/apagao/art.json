@@ -1,0 +1,26 @@
+{
+  "palette": { "top": "#1a1e28", "bottom": "#06080c", "floor": "#2a2a30", "light": "#c8d8ff" },
+  "cover": [
+    { "type": "breaker", "x": 50, "y": 48, "s": 1.2 },
+    { "type": "lamp", "x": 50, "y": 10, "s": 0.6 }
+  ],
+  "scene": [
+    { "type": "breaker", "x": 18, "y": 40, "s": 1, "evidence": "disjuntor" },
+    { "type": "oxygen", "x": 44, "y": 70, "s": 0.8, "evidence": "concentrador" },
+    { "type": "box", "x": 62, "y": 84, "s": 0.45, "color": "#3a3a3a", "evidence": "bateria" },
+    { "type": "elevator", "x": 72, "y": 50, "s": 0.9, "evidence": "ref-elevador" },
+    { "type": "door", "x": 92, "y": 56, "s": 0.85, "evidence": "ref-porta" }
+  ],
+  "portraits": {
+    "vitima": { "skin": "#e0bfa0", "hair": "#e6e2db", "shirt": "#5a5a6a", "style": "bald", "acc": "glasses", "bg": ["#1a1e28", "#06080c"] },
+    "adelaide": { "skin": "#e6c3a6", "hair": "#b0a8a0", "shirt": "#6a2a3a", "style": "bob", "acc": "glasses", "bg": ["#3a1e28", "#140a0e"] },
+    "wilson": { "skin": "#7a4a30", "hair": "#1a1410", "shirt": "#2a3a5a", "style": "short", "acc": "cap", "capColor": "#1a2a4a", "bg": ["#24343d", "#0d1418"] },
+    "neide": { "skin": "#a8714d", "hair": "#2a1c12", "shirt": "#e6e2db", "style": "bun", "bg": ["#2f3a30", "#101410"] }
+  },
+  "evidence": {
+    "disjuntor": { "kind": "prop", "prop": "breaker", "s": 2, "caption": "Alavanca em OFF · luz de desarme apagada" },
+    "concentrador": { "kind": "prop", "prop": "oxygen", "s": 1.4, "caption": "Compartimento da bateria vazio" },
+    "bateria": { "kind": "paper", "lines": ["EDIFÍCIO SOLAR — EDITAL", "Assembleia geral · seg 25/11 · 19h", "A síndica: Adelaide Prates", "(embrulhava a bateria reserva)"] },
+    "campainha": { "kind": "screen", "title": "CAMPAINHA 902 · 20:30–20:36", "lines": ["20:30 Adelaide toca, envelope na mão", "20:31 entra", "20:36 sai, bolsa junto ao corpo", "Até 21:35: ninguém mais"] }
+  }
+}
