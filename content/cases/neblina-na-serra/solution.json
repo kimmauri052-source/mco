@@ -1,0 +1,22 @@
+{
+  "who": "marcos",
+  "motive": "m-heranca",
+  "time": "t-0233",
+  "evidence": {
+    "key": ["e-trilha", "e-botas", "e-geada", "e-caldeira", "e-foto", "e-pergunta", "e-testamento", "e-incorporadora", "e-portao", "e-gps"],
+    "minKey": 3,
+    "wrong": ["e-briga", "e-diego-saiu"]
+  },
+  "resolution": {
+    "pt-BR": {
+      "title": "A geada guardou os passos",
+      "body": "Marcos Teixeira devia R$ 690 mil e tinha uma oferta de R$ 4,2 milhões pelas terras, desde que a pousada fosse dele. Mas o tio já rascunhava um novo testamento, deixando tudo para Lúcia e os funcionários. Marcos chegou sem avisar e, no jantar, perguntou a que horas o tio punha lenha na caldeira.\n\nÀs 02:10 a geada começou a cobrir o gramado. Às 02:31 Jaime abriu a fornalha e, às 02:33, fechou. Ninguém mais pôs lenha depois disso, porque ele morreu ali, na saída do galpão. Marcos calçou as botas, atravessou o gramado já branco, pegou uma acha da pilha e golpeou o tio por trás. Voltou pelo mesmo caminho e deixou as botas na varanda.\n\nAs pegadas dos dois estão sobre a geada, então tudo aconteceu depois das 02:10. Às 05:31, a foto de Diego já mostra a trilha completa.\n\nA briga com Lúcia foi às 23:00, mas o carro dela saiu às 23:34 e só voltou às 06:15. Diego estava a 12 km dali, segundo o GPS das fotos.",
+      "perQuestion": {
+        "who": "Marcos: a única trilha até o galpão sai e volta ao chalé 3, com as botas dele, que ainda tinham lascas da lenha.",
+        "motive": "Herdar a pousada antes que o novo testamento fosse assinado e vendê-la à incorporadora para pagar as dívidas.",
+        "time": "Logo depois das 02:33: foi a última vez que a fornalha foi aberta, e as pegadas, sobre a geada, são posteriores às 02:10.",
+        "evidence": "A trilha sobre a geada, as botas e o painel da caldeira. A câmera do portão e o GPS tiram Lúcia e Diego."
+      }
+    }
+  }
+}

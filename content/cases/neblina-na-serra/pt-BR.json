@@ -1,0 +1,546 @@
+{
+  "slug": "neblina-na-serra",
+  "number": 9,
+  "kind": "caso",
+  "status": "publicado",
+  "difficulty": "media",
+  "duration": [
+    20,
+    30
+  ],
+  "cover": "/cases/neblina-na-serra/capa.svg",
+  "title": "Neblina na Serra",
+  "tagline": "A geada cobre tudo o que aconteceu antes dela. E guarda tudo o que veio depois.",
+  "intro": {
+    "whatHappened": "Na madrugada mais fria do ano, o dono da Pousada Neblina foi encontrado morto ao lado do galpão da caldeira, que aquece os chalés. Alguém o golpeou com uma acha de lenha. Sobre o gramado branco de geada, uma única trilha de pegadas ligava um chalé ao galpão.",
+    "mission": "Descobrir quem matou o dono da pousada, por quê e em que momento da madrugada."
+  },
+  "briefing": {
+    "agency": "Delegacia de Vila Real do Norte (fictícia)",
+    "caseNumber": "IP 0874/2024",
+    "date": "Sábado, 22 de junho de 2024",
+    "time": "07:00 — corpo encontrado",
+    "place": "Pousada Neblina · Serra do Vento, km 31",
+    "unit": "Delegacia de Homicídios · Del. Rosana Pires",
+    "headline": "Dono de pousada morto na madrugada gelada",
+    "summary": "Jaime Corrêa, 67 anos, foi encontrado pela cozinheira junto ao galpão da caldeira. A temperatura chegou a −3 °C. A pousada tinha dois hóspedes, nos chalés 1 e 3. A perícia fotografou as pegadas sobre a geada antes que o sol as derretesse."
+  },
+  "victim": {
+    "name": "Jaime Corrêa",
+    "age": 67,
+    "photo": "/cases/neblina-na-serra/vitima.svg",
+    "facts": [
+      {
+        "label": "Ocupação",
+        "value": "Dono da Pousada Neblina há 30 anos."
+      },
+      {
+        "label": "Rotina",
+        "value": "Toda noite de frio, por volta das 2h30, ia pôr lenha na caldeira dos chalés."
+      },
+      {
+        "label": "Propostas",
+        "value": "Recusou três ofertas de uma incorporadora pelas terras da pousada."
+      },
+      {
+        "label": "Família",
+        "value": "Viúvo, sem filhos. O único parente vivo é um sobrinho."
+      }
+    ]
+  },
+  "people": [
+    {
+      "id": "marcos",
+      "code": "INT-01",
+      "name": "Marcos",
+      "fullName": "Marcos Teixeira",
+      "age": 45,
+      "role": "Sobrinho da vítima, hóspede do chalé 3",
+      "photo": "/cases/neblina-na-serra/marcos.svg",
+      "statement": "Vim passar o fim de semana com o meu tio. Dormi às 23h e só acordei com a gritaria, às 7h30.",
+      "relation": "Único parente do tio. Chegou na sexta sem avisar.",
+      "motive": "É o único herdeiro, tem dívidas e a incorporadora ainda quer as terras.",
+      "facts": [
+        "Único herdeiro.",
+        "Hospedado no chalé 3.",
+        "Diz que dormiu a noite toda."
+      ],
+      "docIds": [
+        "int-marcos",
+        "testamento",
+        "email",
+        "caldeira"
+      ]
+    },
+    {
+      "id": "lucia",
+      "code": "INT-02",
+      "name": "Lúcia",
+      "fullName": "Lúcia Andrade",
+      "age": 58,
+      "role": "Cozinheira e gerente da pousada",
+      "photo": "/cases/neblina-na-serra/lucia.svg",
+      "statement": "Brigamos às 11 da noite por causa de salário atrasado, é verdade. Depois peguei o carro e fui dormir na casa da minha filha, na cidade.",
+      "relation": "Trabalha na pousada há 20 anos. Mora na casinha do portão.",
+      "motive": "Três meses de salário atrasado, e uma briga feia na véspera.",
+      "facts": [
+        "Discutiu com a vítima às 23:00.",
+        "Encontrou o corpo às 7h.",
+        "Diz que dormiu na cidade."
+      ],
+      "docIds": [
+        "int-lucia",
+        "alibis"
+      ]
+    },
+    {
+      "id": "diego",
+      "code": "INT-03",
+      "name": "Diego",
+      "fullName": "Diego Ramos",
+      "age": 30,
+      "role": "Fotógrafo, hóspede do chalé 1",
+      "photo": "/cases/neblina-na-serra/diego.svg",
+      "statement": "Saí às 5h30 para fotografar o nascer do sol no mirante. Quando saí, já tinha uma trilha de pegadas no gramado. Até fotografei.",
+      "relation": "Hóspede de primeira vez. Veio fotografar a geada.",
+      "motive": "Saiu de madrugada e estava sozinho.",
+      "facts": [
+        "Saiu do chalé de madrugada.",
+        "Fotografou o gramado às 5h31.",
+        "Não conhecia a vítima."
+      ],
+      "docIds": [
+        "int-diego",
+        "alibis"
+      ]
+    }
+  ],
+  "scene": {
+    "image": "/cases/neblina-na-serra/cena.svg",
+    "caption": "Gramado entre os chalés e o galpão · 07:20 · Foto da perícia.",
+    "alt": "Ilustração do gramado coberto de geada: uma trilha de pegadas, um par de botas junto a um chalé, uma pilha de lenha, uma árvore, uma cerca e a porta do galpão da caldeira."
+  },
+  "evidence": [
+    {
+      "id": "pegadas",
+      "code": "EV-01",
+      "marker": "1",
+      "kind": "indicio",
+      "title": "Trilha de pegadas",
+      "location": "Gramado, do chalé 3 ao galpão",
+      "image": "/cases/neblina-na-serra/ev-pegadas.svg",
+      "body": "Pegadas número 42, **por cima da geada**, indo do chalé 3 ao galpão e voltando. A sola tem um desenho de losangos. As pegadas da vítima, da casa até o galpão, também estão sobre a geada.",
+      "x": 56,
+      "y": 84
+    },
+    {
+      "id": "botas",
+      "code": "EV-02",
+      "marker": "2",
+      "kind": "indicio",
+      "title": "Botas na porta do chalé 3",
+      "location": "Varanda do chalé 3",
+      "image": "/cases/neblina-na-serra/ev-botas.svg",
+      "body": "Botas número 42, **sola em losangos**, ainda úmidas por dentro. Presas na sola, **lascas de eucalipto**, a mesma madeira da pilha de lenha do galpão.",
+      "x": 16,
+      "y": 86
+    },
+    {
+      "id": "lenha",
+      "code": "EV-03",
+      "marker": "3",
+      "kind": "indicio",
+      "title": "Acha de lenha",
+      "location": "Ao lado do corpo",
+      "image": "/cases/neblina-na-serra/ev-lenha.svg",
+      "body": "Acha de eucalipto com sangue da vítima. Saiu da pilha do galpão.",
+      "x": 74,
+      "y": 80
+    },
+    {
+      "id": "ref-arvore",
+      "code": "EV-04",
+      "marker": "A",
+      "kind": "referencia",
+      "title": "Araucária",
+      "location": "Meio do gramado",
+      "body": "Sob a copa não se formou geada. Ninguém passou por ali.",
+      "x": 38,
+      "y": 48
+    },
+    {
+      "id": "ref-galpao",
+      "code": "EV-05",
+      "marker": "B",
+      "kind": "referencia",
+      "title": "Porta do galpão",
+      "location": "Galpão da caldeira",
+      "body": "Aberta. A caldeira está fria.",
+      "x": 88,
+      "y": 56
+    },
+    {
+      "id": "foto",
+      "code": "C1",
+      "marker": "C1",
+      "kind": "midia",
+      "title": "Foto de Diego",
+      "location": "Porta do chalé 1 · 05:31",
+      "image": "/cases/neblina-na-serra/ev-foto.svg",
+      "body": "Diego fotografou o gramado ao sair. **A trilha do chalé 3 até o galpão e de volta já está lá**, nítida sobre a geada. Nenhuma outra pegada."
+    }
+  ],
+  "documents": [
+    {
+      "id": "relatorio",
+      "code": "DOC-01",
+      "group": "oficial",
+      "icon": "report",
+      "title": "Relatório de ocorrência",
+      "subtitle": "Delegacia de Homicídios · 22/06/2024",
+      "body": "### Comunicação\nLúcia Andrade chamou a polícia às **07:04**.\n\n### Local\nCorpo ao lado da porta do galpão. Acha de lenha com sangue ao lado. Gramado coberto de geada, fotografado às 07:25 antes do degelo.\n\n### Pegadas sobre a geada\n1. Da casa principal ao galpão: botas da vítima, só ida.\n2. Do chalé 3 ao galpão e de volta: número 42, sola em losangos.\n3. Do chalé 1 ao estacionamento e de volta: tênis de Diego.\n4. Do portão ao galpão: tamancos de Lúcia (manhã)."
+    },
+    {
+      "id": "laudo",
+      "code": "DOC-02",
+      "group": "oficial",
+      "icon": "lab",
+      "title": "Laudo do IML",
+      "subtitle": "Instituto Médico Legal · 23/06/2024",
+      "body": "### Causa da morte\nTraumatismo craniano. Um único golpe por trás.\n\n### Hora provável\nEntre **01:00 e 05:00**. O frio intenso impede maior precisão."
+    },
+    {
+      "id": "int-marcos",
+      "code": "INT-01",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Marcos Teixeira",
+      "subtitle": "Sobrinho · 22/06/2024 · 10:00",
+      "body": "> \"Jantei com o meu tio e fui dormir às 11. Tomei um remédio, apaguei.\"\n\n> \"As botas? Ficam na varanda. Qualquer um pode ter usado.\"\n\n> \"A incorporadora me procurou, sim. Mas a pousada era dele.\""
+    },
+    {
+      "id": "int-lucia",
+      "code": "INT-02",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Lúcia Andrade",
+      "subtitle": "Cozinheira · 22/06/2024 · 11:00",
+      "body": "> \"No jantar, o sobrinho perguntou a que horas o seu Jaime punha lenha na caldeira. Achei curioso.\"\n\n> \"Às 11 brigamos por causa do salário. Fiquei com raiva, peguei o carro e fui para a casa da minha filha.\"\n\n> \"Voltei às 6h15 para o café. Às 7h fui chamar o seu Jaime e achei ele lá.\""
+    },
+    {
+      "id": "int-diego",
+      "code": "INT-03",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Diego Ramos",
+      "subtitle": "Fotógrafo · 22/06/2024 · 12:00",
+      "body": "> \"Saí às 5h30 pelo estacionamento, nem pisei perto do galpão. Fotografei o gramado porque a trilha ficou bonita na geada.\"\n\n> \"Voltei às 6h50, com o sol.\""
+    },
+    {
+      "id": "estacao",
+      "code": "DOC-03",
+      "group": "registro",
+      "icon": "papers",
+      "title": "Estação meteorológica",
+      "subtitle": "Estação da pousada · madrugada de 22/06",
+      "body": "| Hora | Temperatura | Geada |\n| --- | --- | --- |\n| 00:00 | 2 °C | não |\n| 01:00 | 0,5 °C | não |\n| **02:10** | **−0,5 °C** | **começa a se formar** |\n| 03:00 | −2 °C | sim |\n| 05:00 | −3 °C | sim |\n| 07:40 | 1 °C | derretendo |\n\n> Pegadas feitas antes das 02:10 ficam cobertas pela geada. Pegadas feitas depois ficam marcadas por cima."
+    },
+    {
+      "id": "caldeira",
+      "code": "DOC-04",
+      "group": "registro",
+      "icon": "alarm",
+      "title": "Painel da caldeira",
+      "subtitle": "Sensor da fornalha · madrugada de 22/06",
+      "body": "| Hora | Evento | Temperatura da água |\n| --- | --- | --- |\n| 23:50 | Porta da fornalha aberta / fechada | 70 °C |\n| **02:31** | **Porta da fornalha aberta** | 58 °C |\n| **02:33** | **Porta da fornalha fechada** | 59 °C |\n| 04:00 | — | 48 °C |\n| 06:00 | — | 31 °C |\n\nDepois das 02:33, ninguém mais pôs lenha."
+    },
+    {
+      "id": "email",
+      "code": "DOC-05",
+      "group": "registro",
+      "icon": "message",
+      "title": "E-mail da incorporadora",
+      "subtitle": "Para Marcos Teixeira · 10/06/2024",
+      "body": "> \"Marcos, a proposta de R$ 4,2 milhões continua de pé. Sabemos que o senhor é o único herdeiro. Assim que a pousada estiver no seu nome, fechamos em 30 dias.\"\n\n### Situação financeira de Marcos\nR$ 690 mil em dívidas e um pedido de falência da sua empresa."
+    },
+    {
+      "id": "testamento",
+      "code": "DOC-06",
+      "group": "oficial",
+      "icon": "papers",
+      "title": "Testamento de Jaime",
+      "subtitle": "Cartório de Vila Real · 2019",
+      "body": "Deixa a Pousada Neblina e as terras ao sobrinho **Marcos Teixeira**.\n\n> Anotação de Jaime no rascunho de um novo testamento, de 18/06/2024, ainda não assinado: \"Deixar a pousada para a Lúcia e os funcionários. O Marcos só quer vender.\""
+    },
+    {
+      "id": "alibis",
+      "code": "DOC-07",
+      "group": "registro",
+      "icon": "receipt",
+      "title": "Álibis conferidos",
+      "subtitle": "Câmera do portão · GPS das fotos",
+      "body": "### Lúcia Andrade\nCâmera do portão: o carro dela sai às **23:34** e volta às **06:15**. A filha e o genro confirmam que ela dormiu lá. Nenhuma pegada da casinha do portão sobre a geada antes das 6h15.\n\n### Diego Ramos\nAs fotos de Diego têm GPS: estacionamento às **05:33**, mirante (a 12 km) das **05:58 às 06:35**. As pegadas dele vão do chalé 1 ao estacionamento, longe do galpão."
+    }
+  ],
+  "timeline": [
+    {
+      "at": "2024-06-21T20:30",
+      "type": "depoimento",
+      "text": "No jantar, Marcos pergunta a que horas o tio põe lenha na caldeira.",
+      "sources": [
+        "INT-02"
+      ],
+      "people": [
+        "marcos",
+        "vitima"
+      ]
+    },
+    {
+      "at": "2024-06-21T23:00",
+      "type": "depoimento",
+      "text": "Lúcia e Jaime discutem por causa de salário.",
+      "sources": [
+        "INT-02"
+      ],
+      "people": [
+        "lucia",
+        "vitima"
+      ]
+    },
+    {
+      "at": "2024-06-21T23:34",
+      "type": "registro",
+      "text": "O carro de Lúcia sai pelo portão.",
+      "sources": [
+        "DOC-07"
+      ],
+      "people": [
+        "lucia"
+      ]
+    },
+    {
+      "at": "2024-06-21T23:50",
+      "type": "registro",
+      "text": "Jaime põe lenha na caldeira.",
+      "sources": [
+        "DOC-04"
+      ],
+      "people": [
+        "vitima"
+      ]
+    },
+    {
+      "at": "2024-06-22T02:10",
+      "type": "registro",
+      "text": "A geada começa a se formar.",
+      "sources": [
+        "DOC-03"
+      ],
+      "people": []
+    },
+    {
+      "at": "2024-06-22T02:31",
+      "type": "registro",
+      "text": "A porta da fornalha é aberta.",
+      "sources": [
+        "DOC-04"
+      ],
+      "people": [
+        "vitima"
+      ]
+    },
+    {
+      "at": "2024-06-22T02:33",
+      "type": "registro",
+      "text": "A porta da fornalha é fechada. Ninguém mais põe lenha.",
+      "sources": [
+        "DOC-04"
+      ],
+      "people": [
+        "vitima"
+      ]
+    },
+    {
+      "at": "2024-06-22T05:31",
+      "type": "documento",
+      "text": "Diego fotografa a trilha do chalé 3 ao galpão, já marcada.",
+      "sources": [
+        "C1"
+      ],
+      "people": [
+        "diego"
+      ]
+    },
+    {
+      "at": "2024-06-22T05:58",
+      "type": "registro",
+      "text": "Fotos de Diego no mirante, a 12 km.",
+      "sources": [
+        "DOC-07"
+      ],
+      "people": [
+        "diego"
+      ]
+    },
+    {
+      "at": "2024-06-22T06:15",
+      "type": "registro",
+      "text": "Lúcia volta à pousada.",
+      "sources": [
+        "DOC-07"
+      ],
+      "people": [
+        "lucia"
+      ]
+    },
+    {
+      "at": "2024-06-22T07:00",
+      "type": "registro",
+      "text": "Lúcia encontra o corpo.",
+      "sources": [
+        "DOC-01"
+      ],
+      "people": [
+        "lucia",
+        "vitima"
+      ]
+    }
+  ],
+  "timelineFilters": [
+    {
+      "id": "madrugada",
+      "label": "Madrugada",
+      "from": "2024-06-22T00:00",
+      "to": "2024-06-22T07:30"
+    },
+    {
+      "id": "geada",
+      "label": "Depois da geada",
+      "from": "2024-06-22T02:10",
+      "to": "2024-06-22T05:31"
+    }
+  ],
+  "reflection": [
+    "Pegadas por cima da geada foram feitas antes ou depois das 02:10?",
+    "Se a vítima tivesse sido morta antes das 02:10, as pegadas dela estariam sobre a geada?",
+    "Quem sabia a que horas Jaime ia até a caldeira?",
+    "O que mudaria para o herdeiro se o novo testamento fosse assinado?"
+  ],
+  "accusation": {
+    "whoPrompt": "Quem matou Jaime Corrêa?",
+    "who": [
+      {
+        "key": "marcos",
+        "label": "Marcos Teixeira",
+        "personId": "marcos"
+      },
+      {
+        "key": "lucia",
+        "label": "Lúcia Andrade",
+        "personId": "lucia"
+      },
+      {
+        "key": "diego",
+        "label": "Diego Ramos",
+        "personId": "diego"
+      },
+      {
+        "key": "fora",
+        "label": "Um estranho vindo da estrada"
+      }
+    ],
+    "motivePrompt": "Por quê?",
+    "motive": [
+      {
+        "key": "m-heranca",
+        "label": "Herdar antes do novo testamento e vender as terras à incorporadora"
+      },
+      {
+        "key": "m-salario",
+        "label": "Vingança pelo salário atrasado"
+      },
+      {
+        "key": "m-roubo",
+        "label": "Roubar a pousada"
+      },
+      {
+        "key": "m-acidente",
+        "label": "Não houve motivo: foi um acidente"
+      }
+    ],
+    "timePrompt": "Quando Jaime foi morto?",
+    "time": [
+      {
+        "key": "t-2300",
+        "label": "Por volta das 23:00, depois da briga"
+      },
+      {
+        "key": "t-0233",
+        "label": "Logo depois das 02:33, ao sair da caldeira"
+      },
+      {
+        "key": "t-0530",
+        "label": "Por volta das 05:30, quando Diego saiu"
+      },
+      {
+        "key": "t-0615",
+        "label": "Por volta das 06:15, quando Lúcia voltou"
+      }
+    ],
+    "evidencePrompt": "Que provas sustentam a sua acusação?",
+    "evidence": {
+      "min": 2,
+      "max": 6,
+      "options": [
+        {
+          "key": "e-trilha",
+          "label": "Trilha sobre a geada do chalé 3 ao galpão e de volta"
+        },
+        {
+          "key": "e-botas",
+          "label": "Botas 42, sola em losangos, úmidas e com lascas de eucalipto"
+        },
+        {
+          "key": "e-geada",
+          "label": "A geada começou às 02:10"
+        },
+        {
+          "key": "e-caldeira",
+          "label": "Fornalha aberta às 02:31 e ninguém mais pôs lenha"
+        },
+        {
+          "key": "e-foto",
+          "label": "Foto das 05:31 com a trilha já marcada"
+        },
+        {
+          "key": "e-pergunta",
+          "label": "Marcos perguntou a hora da caldeira no jantar"
+        },
+        {
+          "key": "e-testamento",
+          "label": "Rascunho do novo testamento tirando Marcos da herança"
+        },
+        {
+          "key": "e-incorporadora",
+          "label": "E-mail da incorporadora e as dívidas de Marcos"
+        },
+        {
+          "key": "e-portao",
+          "label": "Carro de Lúcia fora das 23:34 às 06:15"
+        },
+        {
+          "key": "e-gps",
+          "label": "GPS das fotos de Diego no mirante"
+        },
+        {
+          "key": "e-briga",
+          "label": "A briga de Lúcia com Jaime às 23:00"
+        },
+        {
+          "key": "e-diego-saiu",
+          "label": "Diego saiu sozinho de madrugada"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "palette": { "top": "#5a6a7a", "bottom": "#1e2630", "floor": "#c8d4dc", "light": "#ffffff" },
+  "cover": [
+    { "type": "tree", "x": 30, "y": 56, "s": 1.1 },
+    { "type": "fence", "x": 62, "y": 72, "s": 0.6 },
+    { "type": "footprints", "x": 55, "y": 86, "s": 1, "color": "#6a7a8a" }
+  ],
+  "scene": [
+    { "type": "tree", "x": 38, "y": 48, "s": 1.1, "evidence": "ref-arvore" },
+    { "type": "fence", "x": 14, "y": 70, "s": 0.4 },
+    { "type": "footprints", "x": 56, "y": 84, "s": 1, "color": "#6a7a8a", "evidence": "pegadas" },
+    { "type": "boots", "x": 16, "y": 86, "s": 0.8, "evidence": "botas" },
+    { "type": "box", "x": 74, "y": 80, "s": 0.8, "color": "#7a5a3a", "evidence": "lenha" },
+    { "type": "door", "x": 88, "y": 56, "s": 0.85, "evidence": "ref-galpao" }
+  ],
+  "portraits": {
+    "vitima": { "skin": "#e0bfa0", "hair": "#e6e2db", "shirt": "#5a3a2a", "style": "bald", "acc": "beard", "bg": ["#5a6a7a", "#1e2630"] },
+    "marcos": { "skin": "#e6c3a6", "hair": "#3a2a1d", "shirt": "#2a4a3a", "style": "short", "acc": "scarf", "bg": ["#2c3a30", "#0f1610"] },
+    "lucia": { "skin": "#a8714d", "hair": "#4a4540", "shirt": "#7a4a2a", "style": "bun", "bg": ["#3a2f2a", "#14100e"] },
+    "diego": { "skin": "#c98f6a", "hair": "#1a120c", "shirt": "#3a4a6a", "style": "curly", "acc": "cap", "capColor": "#2a2a2a", "bg": ["#24343d", "#0d1418"] }
+  },
+  "evidence": {
+    "pegadas": { "kind": "prop", "prop": "footprints", "s": 2.2, "color": "#6a7a8a", "caption": "Nº 42 · sobre a geada · ida e volta" },
+    "botas": { "kind": "prop", "prop": "boots", "s": 2.2, "caption": "Sola em losangos · lascas de eucalipto" },
+    "lenha": { "kind": "prop", "prop": "box", "s": 2, "color": "#7a5a3a", "caption": "Acha de eucalipto · sangue da vítima" },
+    "foto": { "kind": "screen", "title": "IMG_0412 · 05:31 · chalé 1", "lines": ["Gramado branco de geada", "Trilha: chalé 3 → galpão → chalé 3", "Nenhuma outra pegada", "GPS: Pousada Neblina"] }
+  }
+}
