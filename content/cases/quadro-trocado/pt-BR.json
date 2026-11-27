@@ -1,0 +1,546 @@
+{
+  "slug": "quadro-trocado",
+  "number": 4,
+  "kind": "caso",
+  "status": "publicado",
+  "difficulty": "media",
+  "duration": [
+    20,
+    30
+  ],
+  "cover": "/cases/quadro-trocado/capa.svg",
+  "title": "Quadro Trocado",
+  "tagline": "O quadro continua na parede. Só que não é mais o mesmo.",
+  "intro": {
+    "whatHappened": "Na segunda de manhã, a restauradora da Galeria Fonte olhou o quadro mais valioso da casa sob luz ultravioleta e não encontrou o retoque que ela mesma tinha feito. O \"Varal ao Vento\", da pintora Zélia Amaral, tinha sido trocado por uma cópia. Ninguém viu nada. O alarme não disparou.",
+    "mission": "Descobrir quem trocou o quadro, por quê e quando a troca aconteceu."
+  },
+  "briefing": {
+    "agency": "Delegacia de Vila Real do Norte (fictícia)",
+    "caseNumber": "IP 0733/2024",
+    "date": "Segunda-feira, 22 de abril de 2024",
+    "time": "09:20 — troca descoberta",
+    "place": "Galeria Fonte · Sala 2 · Rua das Acácias, 51, Vila Real do Norte",
+    "unit": "Delegacia de Patrimônio · Del. Rosana Pires",
+    "headline": "Quadro substituído por cópia",
+    "summary": "Celso Fonte, dono da galeria, comunicou a troca do quadro \"Varal ao Vento\" (1971), avaliado em R$ 900 mil. A cópia é boa, mas não tem o retoque no canto inferior direito, visível só sob luz UV, que a restauradora Lívia Saraiva fez em março."
+  },
+  "victim": {
+    "name": "Celso Fonte",
+    "age": 70,
+    "photo": "/cases/quadro-trocado/vitima.svg",
+    "facts": [
+      {
+        "label": "Ocupação",
+        "value": "Dono da Galeria Fonte há 35 anos."
+      },
+      {
+        "label": "O quadro",
+        "value": "\"Varal ao Vento\", de Zélia Amaral, a peça mais valiosa do acervo."
+      },
+      {
+        "label": "Segurança",
+        "value": "A sala 2 tem vitrine com sensor de umidade e alarme por senha."
+      },
+      {
+        "label": "Finanças",
+        "value": "A galeria passava por um ano difícil, segundo ele mesmo."
+      }
+    ]
+  },
+  "people": [
+    {
+      "id": "otto",
+      "code": "INT-01",
+      "name": "Otto",
+      "fullName": "Otto Brand",
+      "age": 52,
+      "role": "Curador da galeria",
+      "photo": "/cases/quadro-trocado/otto.svg",
+      "statement": "Domingo à noite eu jantei no centro e fui para casa. Não passei na galeria.",
+      "relation": "Curador há dez anos. Tem a senha do alarme e a chave da vitrine.",
+      "motive": "Tinha dívidas pessoais grandes, segundo o banco.",
+      "facts": [
+        "Uma das duas pessoas com a senha do alarme.",
+        "Diz que jantou no centro no domingo.",
+        "Organizou a exposição do quadro."
+      ],
+      "docIds": [
+        "int-otto",
+        "alarme",
+        "sensor",
+        "email",
+        "comprovantes"
+      ]
+    },
+    {
+      "id": "livia",
+      "code": "INT-02",
+      "name": "Lívia",
+      "fullName": "Lívia Saraiva",
+      "age": 29,
+      "role": "Restauradora contratada",
+      "photo": "/cases/quadro-trocado/livia.svg",
+      "statement": "O quadro passou três semanas no meu ateliê. Devolvi na sexta, fotografado e com o meu retoque. Quem trocou foi depois disso.",
+      "relation": "Restaurou o quadro em março e abril. Foi quem descobriu a troca.",
+      "motive": "Teve o quadro nas mãos por semanas e sabe pintar. Seria a falsificadora ideal.",
+      "facts": [
+        "Teve acesso longo ao original.",
+        "Sabe exatamente onde fica o retoque.",
+        "Viajou no domingo à noite."
+      ],
+      "docIds": [
+        "int-livia",
+        "laudo",
+        "comprovantes"
+      ]
+    },
+    {
+      "id": "abel",
+      "code": "INT-03",
+      "name": "Abel",
+      "fullName": "Abel Ferraz",
+      "age": 74,
+      "role": "Colecionador, antigo dono do quadro",
+      "photo": "/cases/quadro-trocado/abel.svg",
+      "statement": "Vendi esse quadro para a galeria e me arrependo todos os dias. Mas passei o fim de semana internado.",
+      "relation": "Vendeu o quadro à galeria em 2019. Tentou comprá-lo de volta duas vezes.",
+      "motive": "Queria o quadro de volta a qualquer custo.",
+      "facts": [
+        "Fez duas propostas de recompra, recusadas.",
+        "Visitou a sala 2 no sábado à tarde.",
+        "Diz que estava internado no domingo."
+      ],
+      "docIds": [
+        "int-abel",
+        "comprovantes"
+      ]
+    }
+  ],
+  "scene": {
+    "image": "/cases/quadro-trocado/cena.svg",
+    "caption": "Sala 2 · 10:00 de segunda · Foto da perícia.",
+    "alt": "Ilustração da sala da galeria: quadro na parede dentro de uma vitrine, uma câmera no canto, uma porta e uma luminária, com uma caixa no chão."
+  },
+  "evidence": [
+    {
+      "id": "vitrine",
+      "code": "EV-01",
+      "marker": "1",
+      "kind": "indicio",
+      "title": "Parafusos da vitrine",
+      "location": "Moldura da vitrine da sala 2",
+      "image": "/cases/quadro-trocado/ev-vitrine.svg",
+      "body": "Os quatro parafusos da vitrine têm **riscos novos de chave de fenda**. A vitrine foi aberta depois da última limpeza, feita na sexta à tarde.",
+      "x": 45,
+      "y": 38
+    },
+    {
+      "id": "etiqueta",
+      "code": "EV-02",
+      "marker": "2",
+      "kind": "indicio",
+      "title": "Etiqueta do verso",
+      "location": "Verso da tela na parede",
+      "image": "/cases/quadro-trocado/ev-etiqueta.svg",
+      "body": "A etiqueta do verso, com o número de inventário, está **colada sobre outra etiqueta arrancada**. O papel é novo e a cola ainda cheira.",
+      "x": 62,
+      "y": 56
+    },
+    {
+      "id": "luvas",
+      "code": "EV-03",
+      "marker": "3",
+      "kind": "indicio",
+      "title": "Luvas de algodão",
+      "location": "Lixo do escritório do curador",
+      "image": "/cases/quadro-trocado/ev-luvas.svg",
+      "body": "Um par de **luvas brancas de manuseio de obras**, com resíduo de pó de moldura. A galeria só usa esse modelo para mover quadros.",
+      "x": 22,
+      "y": 84
+    },
+    {
+      "id": "ref-camera",
+      "code": "EV-04",
+      "marker": "A",
+      "kind": "referencia",
+      "title": "Câmera da sala 2",
+      "location": "Canto superior da sala",
+      "body": "Desligada desde quarta para troca de cabo, segundo a ordem de serviço. Não gravou nada no fim de semana.",
+      "x": 88,
+      "y": 12
+    },
+    {
+      "id": "ref-porta",
+      "code": "EV-05",
+      "marker": "B",
+      "kind": "referencia",
+      "title": "Porta da sala 2",
+      "location": "Entrada da sala",
+      "body": "Fechadura sem marcas de arrombamento.",
+      "x": 88,
+      "y": 58
+    },
+    {
+      "id": "foto",
+      "code": "C1",
+      "marker": "C1",
+      "kind": "midia",
+      "title": "Foto de visitante",
+      "location": "Rede social de uma visitante · sábado 15:02",
+      "image": "/cases/quadro-trocado/ev-foto.svg",
+      "body": "Uma visitante publicou uma foto do quadro no sábado às 15:02. Com luz normal, original e cópia são **idênticos**: a foto não prova qual dos dois estava na parede."
+    }
+  ],
+  "documents": [
+    {
+      "id": "relatorio",
+      "code": "DOC-01",
+      "group": "oficial",
+      "icon": "report",
+      "title": "Relatório de ocorrência",
+      "subtitle": "Delegacia de Patrimônio · 22/04/2024",
+      "body": "### Comunicação\nÀs **09:40**, Celso Fonte comunicou a troca, constatada pela restauradora às 09:20.\n\n### Local\nVitrine fechada, sem dano aparente, mas com riscos nos parafusos. Câmera da sala desligada para manutenção desde quarta. Nenhum sinal de arrombamento nas portas.\n\n### Acesso\nSó duas pessoas têm a senha do alarme: o curador Otto Brand e o vigia diurno, que folgou no fim de semana."
+    },
+    {
+      "id": "laudo",
+      "code": "DOC-02",
+      "group": "oficial",
+      "icon": "lab",
+      "title": "Laudo da restauradora",
+      "subtitle": "Lívia Saraiva · ateliê · 19/04 e 22/04/2024",
+      "body": "### Entrega, sexta 19/04, 17:00\nQuadro fotografado sob luz UV na entrega, na presença de Otto Brand, que assinou o recebimento. **O retoque no canto inferior direito aparece como uma mancha escura em forma de lua.**\n\n### Exame, segunda 22/04, 09:20\nSob luz UV, o canto inferior direito é uniforme: **não há retoque**. A tela tem tinta acrílica moderna, que fluoresce diferente da tinta a óleo de 1971.\n\n> Conclusão: a obra na parede não é o original entregue na sexta."
+    },
+    {
+      "id": "int-otto",
+      "code": "INT-01",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Otto Brand",
+      "subtitle": "Curador · 22/04/2024 · 11:00",
+      "body": "> \"Recebi o quadro da Lívia na sexta e pendurei. Estava perfeito.\"\n\n> \"No domingo jantei no Bistrô Lume, no centro, e fui direto para casa.\"\n\n> \"A senha do alarme? Eu e o vigia. Mas o vigia estava de folga.\""
+    },
+    {
+      "id": "int-livia",
+      "code": "INT-02",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Lívia Saraiva",
+      "subtitle": "Restauradora · 22/04/2024 · 12:30",
+      "body": "> \"Devolvi o original na sexta, com fotos em UV. O Otto assinou.\"\n\n> \"Domingo à noite peguei o ônibus das 20h30 para São Paulo, para um curso. Voltei hoje cedo.\"\n\n> \"Uma cópia dessas leva semanas. Quem fez sabia o que estava fazendo, mas esqueceu o meu retoque.\""
+    },
+    {
+      "id": "int-abel",
+      "code": "INT-03",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Abel Ferraz",
+      "subtitle": "Colecionador · 22/04/2024 · 15:00",
+      "body": "> \"Fui ver o quadro no sábado à tarde, como faço todo mês.\"\n\n> \"No sábado à noite passei mal e fui internado. Saí hoje de manhã.\""
+    },
+    {
+      "id": "alarme",
+      "code": "DOC-03",
+      "group": "registro",
+      "icon": "alarm",
+      "title": "Registro do alarme",
+      "subtitle": "Central da Galeria Fonte · 19 a 22/04",
+      "body": "| Dia | Hora | Evento | Senha |\n| --- | --- | --- | --- |\n| Sex 19/04 | 18:30 | Alarme armado | Otto |\n| Sáb 20/04 | 09:00 | Desarmado | vigia |\n| Sáb 20/04 | 18:00 | Armado | vigia |\n| **Dom 21/04** | **21:35** | **Desarmado** | **Otto** |\n| **Dom 21/04** | **21:58** | **Armado** | **Otto** |\n| Seg 22/04 | 09:00 | Desarmado | vigia |"
+    },
+    {
+      "id": "sensor",
+      "code": "DOC-04",
+      "group": "registro",
+      "icon": "papers",
+      "title": "Sensor de umidade da vitrine",
+      "subtitle": "Microclima da sala 2",
+      "body": "A vitrine é vedada: a umidade só muda quando ela é aberta.\n\n| Dia | Hora | Umidade |\n| --- | --- | --- |\n| Sáb 20/04 | 15:00 | 50% (estável) |\n| Dom 21/04 | 21:30 | 50% |\n| **Dom 21/04** | **21:40** | **63%** |\n| **Dom 21/04** | **21:50** | **64%** |\n| Dom 21/04 | 22:30 | 55% |\n| Seg 22/04 | 06:00 | 50% |\n\nNão há nenhuma outra abertura entre sexta à tarde e segunda."
+    },
+    {
+      "id": "email",
+      "code": "DOC-05",
+      "group": "registro",
+      "icon": "message",
+      "title": "E-mails do curador",
+      "subtitle": "Conta pessoal de Otto Brand, apreendida",
+      "body": "### 02/04, de \"M. Q.\" para Otto\n> \"Confirmo o valor de 600 mil pelo Varal. Pagamento na entrega. Preciso dele até o fim de abril.\"\n\n### 18/04, de Otto para \"M. Q.\"\n> \"A peça volta do restauro sexta. Entrego domingo à noite. A substituta já está pronta.\"\n\n### Extrato bancário de Otto\nDívidas de R$ 410 mil em três bancos, duas com cobrança judicial."
+    },
+    {
+      "id": "comprovantes",
+      "code": "DOC-06",
+      "group": "registro",
+      "icon": "receipt",
+      "title": "Álibis conferidos",
+      "subtitle": "Bistrô Lume · ônibus · hospital",
+      "body": "### Otto Brand\nConta do Bistrô Lume paga às **21:12**. O bistrô fica a **10 minutos a pé** da galeria.\n\n### Lívia Saraiva\nPassagem do ônibus das **20:30** para São Paulo, com embarque registrado e foto da plataforma às 20:22.\n\n### Abel Ferraz\nInternado no Hospital Santa Clara de **sábado 22:40 a segunda 08:10**, com registros de enfermagem a cada duas horas."
+    }
+  ],
+  "timeline": [
+    {
+      "at": "2024-04-19T17:00",
+      "type": "documento",
+      "text": "Lívia entrega o original, fotografado em UV; Otto assina o recebimento.",
+      "sources": [
+        "DOC-02"
+      ],
+      "people": [
+        "livia",
+        "otto"
+      ]
+    },
+    {
+      "at": "2024-04-19T18:30",
+      "type": "registro",
+      "text": "Otto arma o alarme.",
+      "sources": [
+        "DOC-03"
+      ],
+      "people": [
+        "otto"
+      ]
+    },
+    {
+      "at": "2024-04-20T15:00",
+      "type": "registro",
+      "text": "Abel visita a sala 2; umidade da vitrine estável.",
+      "sources": [
+        "DOC-04",
+        "INT-03"
+      ],
+      "people": [
+        "abel"
+      ]
+    },
+    {
+      "at": "2024-04-20T15:02",
+      "type": "documento",
+      "text": "Visitante publica foto do quadro.",
+      "sources": [
+        "C1"
+      ],
+      "people": []
+    },
+    {
+      "at": "2024-04-20T22:40",
+      "type": "registro",
+      "text": "Abel é internado no Hospital Santa Clara.",
+      "sources": [
+        "DOC-06"
+      ],
+      "people": [
+        "abel"
+      ]
+    },
+    {
+      "at": "2024-04-21T20:30",
+      "type": "registro",
+      "text": "Lívia embarca no ônibus para São Paulo.",
+      "sources": [
+        "DOC-06"
+      ],
+      "people": [
+        "livia"
+      ]
+    },
+    {
+      "at": "2024-04-21T21:12",
+      "type": "registro",
+      "text": "Otto paga a conta no Bistrô Lume.",
+      "sources": [
+        "DOC-06"
+      ],
+      "people": [
+        "otto"
+      ]
+    },
+    {
+      "at": "2024-04-21T21:35",
+      "type": "registro",
+      "text": "Alarme desarmado com a senha de Otto.",
+      "sources": [
+        "DOC-03"
+      ],
+      "people": [
+        "otto"
+      ]
+    },
+    {
+      "at": "2024-04-21T21:40",
+      "type": "registro",
+      "text": "A umidade da vitrine sobe: ela foi aberta.",
+      "sources": [
+        "DOC-04"
+      ],
+      "people": []
+    },
+    {
+      "at": "2024-04-21T21:58",
+      "type": "registro",
+      "text": "Alarme armado com a senha de Otto.",
+      "sources": [
+        "DOC-03"
+      ],
+      "people": [
+        "otto"
+      ]
+    },
+    {
+      "at": "2024-04-22T09:00",
+      "type": "registro",
+      "text": "O vigia desarma o alarme.",
+      "sources": [
+        "DOC-03"
+      ],
+      "people": []
+    },
+    {
+      "at": "2024-04-22T09:20",
+      "type": "documento",
+      "text": "Lívia constata a troca sob luz UV.",
+      "sources": [
+        "DOC-02",
+        "DOC-01"
+      ],
+      "people": [
+        "livia"
+      ]
+    }
+  ],
+  "timelineFilters": [
+    {
+      "id": "domingo",
+      "label": "Domingo",
+      "from": "2024-04-21T00:00",
+      "to": "2024-04-22T00:00"
+    },
+    {
+      "id": "noite",
+      "label": "Dom 21:00 – 22:30",
+      "from": "2024-04-21T21:00",
+      "to": "2024-04-21T22:30"
+    }
+  ],
+  "reflection": [
+    "Quando a vitrine foi aberta de verdade, e quem podia desligar o alarme nessa hora?",
+    "A foto de sábado prova que o original ainda estava lá?",
+    "Quem tinha motivo para trocar o quadro, e não só para levá-lo?",
+    "As luvas no lixo do escritório apontam para quem?"
+  ],
+  "accusation": {
+    "whoPrompt": "Quem trocou o quadro?",
+    "who": [
+      {
+        "key": "otto",
+        "label": "Otto Brand",
+        "personId": "otto"
+      },
+      {
+        "key": "livia",
+        "label": "Lívia Saraiva",
+        "personId": "livia"
+      },
+      {
+        "key": "abel",
+        "label": "Abel Ferraz",
+        "personId": "abel"
+      },
+      {
+        "key": "fora",
+        "label": "Um ladrão de fora, sem ajuda de ninguém"
+      }
+    ],
+    "motivePrompt": "Por quê?",
+    "motive": [
+      {
+        "key": "m-venda",
+        "label": "Vender o original a um comprador e pagar dívidas"
+      },
+      {
+        "key": "m-recuperar",
+        "label": "Recuperar o quadro que tinha vendido"
+      },
+      {
+        "key": "m-prestigio",
+        "label": "Provar que é melhor pintora que a artista"
+      },
+      {
+        "key": "m-seguro",
+        "label": "Receber o seguro da galeria"
+      }
+    ],
+    "timePrompt": "Quando o quadro foi trocado?",
+    "time": [
+      {
+        "key": "t-sex",
+        "label": "Sexta, antes das 17:00, ainda no ateliê"
+      },
+      {
+        "key": "t-sab",
+        "label": "Sábado, durante o horário de visitas"
+      },
+      {
+        "key": "t-dom",
+        "label": "Domingo, entre 21:35 e 21:58"
+      },
+      {
+        "key": "t-seg",
+        "label": "Segunda de manhã, antes das 09:20"
+      }
+    ],
+    "evidencePrompt": "Que provas sustentam a sua acusação?",
+    "evidence": {
+      "min": 2,
+      "max": 6,
+      "options": [
+        {
+          "key": "e-alarme",
+          "label": "Alarme desarmado e rearmado com a senha de Otto no domingo à noite"
+        },
+        {
+          "key": "e-sensor",
+          "label": "A umidade da vitrine subiu às 21:40 de domingo"
+        },
+        {
+          "key": "e-email",
+          "label": "E-mail: \"Entrego domingo à noite. A substituta já está pronta.\""
+        },
+        {
+          "key": "e-uv-sexta",
+          "label": "Fotos UV da entrega na sexta, assinadas por Otto"
+        },
+        {
+          "key": "e-luvas",
+          "label": "Luvas de manuseio no lixo do escritório do curador"
+        },
+        {
+          "key": "e-bistro",
+          "label": "Bistrô pago às 21:12, a 10 minutos da galeria"
+        },
+        {
+          "key": "e-dividas",
+          "label": "Dívidas de R$ 410 mil em nome de Otto"
+        },
+        {
+          "key": "e-parafusos",
+          "label": "Riscos novos nos parafusos da vitrine"
+        },
+        {
+          "key": "e-foto",
+          "label": "A foto da visitante no sábado"
+        },
+        {
+          "key": "e-camera",
+          "label": "A câmera estava desligada para manutenção"
+        },
+        {
+          "key": "e-onibus",
+          "label": "Embarque de Lívia às 20:30"
+        },
+        {
+          "key": "e-hospital",
+          "label": "Internação de Abel"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "who": "otto",
+  "motive": "m-venda",
+  "time": "t-dom",
+  "evidence": {
+    "key": ["e-alarme", "e-sensor", "e-email", "e-uv-sexta", "e-luvas", "e-bistro", "e-dividas", "e-parafusos"],
+    "minKey": 3,
+    "wrong": ["e-foto"]
+  },
+  "resolution": {
+    "pt-BR": {
+      "title": "A cópia já estava pronta antes do restauro acabar",
+      "body": "Otto Brand devia R$ 410 mil e tinha um comprador, \"M. Q.\", disposto a pagar R$ 600 mil pelo original. Na quinta escreveu: \"Entrego domingo à noite. A substituta já está pronta.\"\n\nNa sexta, Otto recebeu o original da restauradora e assinou o recebimento junto às fotos em UV que mostram o retoque. Ele não sabia que esse retoque só aparece sob luz ultravioleta, nem que a cópia não o teria.\n\nNo domingo, pagou o jantar no Bistrô Lume às 21:12 e caminhou dez minutos até a galeria. Às 21:35 desarmou o alarme com a própria senha. Às 21:40 abriu a vitrine, e o sensor registrou a umidade subindo. Trocou o quadro, colou uma etiqueta nova sobre a do verso, jogou as luvas no lixo do escritório e rearmou o alarme às 21:58.\n\nA foto de sábado não ajuda ninguém: com luz comum, cópia e original são iguais. Lívia já estava no ônibus para São Paulo desde as 20:30, e Abel estava internado desde sábado à noite.",
+      "perQuestion": {
+        "who": "Otto: a única senha usada no domingo foi a dele, e ele já tinha combinado a entrega por e-mail.",
+        "motive": "Vender o original por R$ 600 mil para cobrir dívidas de R$ 410 mil. Não houve seguro acionado nem interesse em reaver o quadro.",
+        "time": "A vitrine só foi aberta uma vez entre sexta e segunda: às 21:40 de domingo, dentro da janela em que o alarme esteve desarmado (21:35 a 21:58).",
+        "evidence": "Alarme com a senha de Otto, sensor da vitrine e o e-mail fecham o caso. As fotos UV de sexta provam que o original estava inteiro na entrega."
+      }
+    }
+  }
+}
