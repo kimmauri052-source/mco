@@ -1,0 +1,29 @@
+{
+  "palette": { "top": "#3a3428", "bottom": "#14120c", "floor": "#4a4030", "light": "#fff0c8" },
+  "cover": [
+    { "type": "typewriter", "x": 50, "y": 62, "s": 1.1 },
+    { "type": "envelope", "x": 70, "y": 34, "s": 0.9 },
+    { "type": "envelope", "x": 30, "y": 30, "s": 0.7 }
+  ],
+  "scene": [
+    { "type": "desk", "x": 36, "y": 72, "s": 1 },
+    { "type": "typewriter", "x": 32, "y": 60, "s": 0.7, "evidence": "maquina" },
+    { "type": "envelope", "x": 50, "y": 65.5, "s": 0.5, "evidence": "carta" },
+    { "type": "ticket", "x": 22, "y": 66.5, "s": 0.5, "evidence": "selos" },
+    { "type": "shelf", "x": 20, "y": 26, "s": 0.8 },
+    { "type": "mailbox", "x": 70, "y": 66, "s": 0.9, "evidence": "ref-caixa" },
+    { "type": "door", "x": 90, "y": 56, "s": 0.85, "evidence": "ref-porta" }
+  ],
+  "portraits": {
+    "vitima": { "skin": "#e0bfa0", "hair": "#5a3a2a", "shirt": "#2a4a6a", "style": "bob", "acc": "glasses", "bg": ["#3a3428", "#14120c"] },
+    "lourival": { "skin": "#e6c3a6", "hair": "#b0a8a0", "shirt": "#5a5a5a", "style": "bald", "acc": "glasses", "bg": ["#2e2a33", "#111014"] },
+    "valter": { "skin": "#c99a76", "hair": "#2a1c12", "shirt": "#1a2a4a", "style": "short", "bg": ["#24343d", "#0d1418"] },
+    "sonia": { "skin": "#8e5c3e", "hair": "#1a120c", "shirt": "#8a3a5a", "style": "long", "bg": ["#3a2f3f", "#141016"] }
+  },
+  "evidence": {
+    "carta": { "kind": "paper", "lines": ["Desista antes do debate", "ou a cidade inteira vai saber.", "Livro A-31, folha 112.", "(todo \"e\" acima da linha)"] },
+    "maquina": { "kind": "prop", "prop": "typewriter", "s": 1.8, "caption": "Haste do \"e\" torta · fita nova" },
+    "selos": { "kind": "paper", "lines": ["FOLHA DE SELOS 0436–0455", "0436 0437 0438 0439 0440", "____ ____ ____ ____ ____", "0446 0447 ... (faltam 0441–0445)"] },
+    "caixa-eletronico": { "kind": "screen", "title": "CAIXA ELETRÔNICO · CAM 1 · 11:36", "lines": ["Homem de chapéu, paletó cinza", "Envelope na caixa de correio", "Rosto encoberto", "Broche com brasão do cartório"] }
+  }
+}

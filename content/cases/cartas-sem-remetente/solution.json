@@ -1,0 +1,22 @@
+{
+  "who": "lourival",
+  "motive": "m-cargo",
+  "time": "t-seg-manha",
+  "evidence": {
+    "key": ["e-livro", "e-pericia", "e-selos", "e-compra", "e-ponto", "e-23set", "e-broche", "e-cargo", "e-radio", "e-sonia-pericia"],
+    "minKey": 3,
+    "wrong": ["e-sonia-maquina", "e-beneficio"]
+  },
+  "resolution": {
+    "pt-BR": {
+      "title": "A máquina que ninguém usava",
+      "body": "Lourival Brito tinha um acordo com o coordenador da campanha adversária: se Válter vencesse, ele ganharia a Secretaria de Administração. Em 5 de setembro escreveu: \"Ela vai desistir até o debate. Sei de uma coisa que ninguém sabe.\"\n\nO que só ele sabia estava no Livro A-31, folha 112, no arquivo do cartório onde trabalha há 35 anos. Ele trocou a fita da velha máquina de escrever do arquivo, cuja haste do \"e\" é torta, e datilografou as cartas. Os selos, de 0441 a 0445, saíram de uma folha comprada no cartão dele.\n\nToda segunda de carta, Lourival saiu para o almoço às 11:31 e atravessou a rua até a caixa de correio, antes da coleta das 11:40. Na única segunda sem carta, 23/09, ele só saiu às 12:15. No dia 14/10, a câmera do caixa eletrônico filmou um homem com o broche do cartório pondo o envelope às 11:36.\n\nVálter estava ao vivo no rádio nessas manhãs, e não há mensagens dele com Lourival. A máquina de Sônia é de outro tipo e não tem o defeito, e ela estava na escola.",
+      "perQuestion": {
+        "who": "Lourival: só alguém do cartório conhecia o livro e a folha, a máquina é a do arquivo e os selos saíram da folha dele.",
+        "motive": "O cargo prometido pela campanha adversária, caso Marta desistisse.",
+        "time": "Segunda 14/10, entre 11:31, quando ele saiu do cartório, e a coleta das 11:40. A câmera o mostra às 11:36.",
+        "evidence": "A perícia da máquina, os selos e o ponto das segundas. O rádio e a perícia da outra máquina tiram Válter e Sônia."
+      }
+    }
+  }
+}
