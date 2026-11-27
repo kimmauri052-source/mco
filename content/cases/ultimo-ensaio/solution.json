@@ -1,0 +1,22 @@
+{
+  "who": "fabio",
+  "motive": "m-papel",
+  "time": "t-2041",
+  "evidence": {
+    "key": ["e-canal7", "e-monitor", "e-recibo", "e-chave", "e-quadro", "e-trava", "e-msg", "e-intercom", "e-foto", "e-checklist"],
+    "minKey": 3,
+    "wrong": ["e-intervalo", "e-briga"]
+  },
+  "resolution": {
+    "pt-BR": {
+      "title": "O microfone que ninguém desligou",
+      "body": "Fábio Nunes queria estar na marca X na estreia, diante do olheiro da produtora de TV. Na sexta anterior, enquanto Dalva almoçava, a chave da varanda ficou no quadro da coxia. Às 13:12, Fábio pagou uma cópia tetra no Chaveiro Rápido.\n\nNo ato 2, ele disse que ficou no camarim 2 ouvindo pelo monitor, mas o monitor estava desligado desde terça. E o microfone de corpo dele continuava ligado: às 20:38 gravou uma porta e passos em degraus de metal; às 20:40, a voz de Helena alta e direta, vinda de baixo; às 20:41, a respiração dele, o estalo da trava e o baque. Às 20:42, os passos descendo. Na pressa, a cópia da chave caiu no terceiro degrau.\n\nA trava não abre sozinha e estava fechada às 19:30. Não podia ter sido preparada no intervalo para cair depois: foi aberta com Helena já na marca, às 20:41.\n\nNesse minuto, Dalva chamava deixas na mesa da coxia, filmada pela câmera, e Renato aparece na fila 8 na foto das 20:41:02.",
+      "perQuestion": {
+        "who": "Fábio: o microfone dele gravou a subida, a trava e a descida, e o recibo da cópia da chave está no cartão dele.",
+        "motive": "Assumir o papel principal na estreia. Ele mesmo escreveu: \"quem vai estar na marca X sou eu\".",
+        "time": "Às 20:41. A trava exige força para abrir e não fica \"armada\": foi solta no exato momento em que Helena estava na marca.",
+        "evidence": "A gravação do canal 7, o monitor desligado e o recibo do chaveiro. O intercomunicador e a foto tiram Dalva e Renato."
+      }
+    }
+  }
+}

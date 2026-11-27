@@ -1,0 +1,557 @@
+{
+  "slug": "ultimo-ensaio",
+  "number": 8,
+  "kind": "caso",
+  "status": "publicado",
+  "difficulty": "dificil",
+  "duration": [
+    30,
+    40
+  ],
+  "cover": "/cases/ultimo-ensaio/capa.svg",
+  "title": "Último Ensaio",
+  "tagline": "No teatro, todo mundo tem um álibi. Até o microfone.",
+  "intro": {
+    "whatHappened": "No ensaio geral da véspera da estreia, um saco de areia de 40 quilos caiu do alto do palco e atingiu a atriz principal no meio do monólogo. Ela sobreviveu, mas está em coma. A trava da corda que segurava o saco estava aberta.",
+    "mission": "Descobrir quem soltou a trava, por quê e em que momento."
+  },
+  "briefing": {
+    "agency": "Delegacia de Vila Real do Norte (fictícia)",
+    "caseNumber": "IP 1240/2024",
+    "date": "Quinta-feira, 12 de setembro de 2024",
+    "time": "20:41 — queda do saco de areia",
+    "place": "Teatro Municipal de Vila Real do Norte · palco principal",
+    "unit": "Delegacia de Homicídios · Del. Rosana Pires",
+    "headline": "Atriz atingida no ensaio geral",
+    "summary": "Helena Castro, 52 anos, foi atingida por um contrapeso da vara 12 durante o ensaio geral de \"A Casa das Marés\". A trava de corda da vara fica na varanda de manobra, uma passarela a oito metros de altura, trancada por uma porta com chave especial."
+  },
+  "victim": {
+    "name": "Helena Castro",
+    "age": 52,
+    "photo": "/cases/ultimo-ensaio/vitima.svg",
+    "facts": [
+      {
+        "label": "Ocupação",
+        "value": "Atriz principal de \"A Casa das Marés\"."
+      },
+      {
+        "label": "Estado",
+        "value": "Em coma no Hospital Santa Clara."
+      },
+      {
+        "label": "A cena",
+        "value": "Às 20:40 começa o monólogo dela, sempre na marca X, sob a vara 12."
+      },
+      {
+        "label": "A estreia",
+        "value": "Seria na sexta, com críticos e um olheiro de uma produtora de TV."
+      }
+    ]
+  },
+  "people": [
+    {
+      "id": "fabio",
+      "code": "INT-01",
+      "name": "Fábio",
+      "fullName": "Fábio Nunes",
+      "age": 33,
+      "role": "Ator substituto da protagonista",
+      "photo": "/cases/ultimo-ensaio/fabio.svg",
+      "statement": "Eu estava no camarim 2, de microfone ligado, ouvindo o ensaio pelo monitor. Só saí quando ouvi os gritos.",
+      "relation": "Substituto de todos os papéis principais. Se Helena não puder, ele assume o papel na estreia.",
+      "motive": "Com Helena fora, ele estrearia no papel principal na frente do olheiro da TV.",
+      "facts": [
+        "É o substituto da protagonista.",
+        "Estava fora de cena no ato 2.",
+        "Diz que ficou no camarim."
+      ],
+      "docIds": [
+        "int-fabio",
+        "microfones",
+        "chaveiro",
+        "mensagens"
+      ]
+    },
+    {
+      "id": "dalva",
+      "code": "INT-02",
+      "name": "Dalva",
+      "fullName": "Dalva Ribeiro",
+      "age": 45,
+      "role": "Contrarregra e diretora de cena",
+      "photo": "/cases/ultimo-ensaio/dalva.svg",
+      "statement": "A chave da varanda fica comigo, sempre. Às 19h30 conferi todas as travas. Durante o ato 2 eu não saí da mesa de comando.",
+      "relation": "Responsável pela varanda de manobra e pelas travas.",
+      "motive": "É a única com a chave da varanda. Helena reclamou dela à produção na semana anterior.",
+      "facts": [
+        "Única com a chave oficial da varanda.",
+        "Conferiu as travas às 19:30.",
+        "Chama as deixas pelo intercomunicador."
+      ],
+      "docIds": [
+        "int-dalva",
+        "checklist",
+        "alibis"
+      ]
+    },
+    {
+      "id": "renato",
+      "code": "INT-03",
+      "name": "Renato",
+      "fullName": "Renato Viana",
+      "age": 60,
+      "role": "Diretor da peça, ex-marido da vítima",
+      "photo": "/cases/ultimo-ensaio/renato.svg",
+      "statement": "Discutimos sobre o final da peça, sim. Discutimos há vinte anos. Eu estava na fila 8, gravando as minhas notas.",
+      "relation": "Ex-marido de Helena. Dirige a peça.",
+      "motive": "Brigou com Helena na véspera: ela queria mudar o final e ameaçou sair.",
+      "facts": [
+        "Discutiu com a vítima na quarta.",
+        "Assistiu ao ensaio da plateia.",
+        "Conhece a maquinaria do palco."
+      ],
+      "docIds": [
+        "int-renato",
+        "alibis"
+      ]
+    }
+  ],
+  "scene": {
+    "image": "/cases/ultimo-ensaio/cena.svg",
+    "caption": "Palco principal · 22:00 · Foto da perícia.",
+    "alt": "Ilustração do palco: cortina vermelha à esquerda, uma corda pendurada, sacos de areia caídos no centro, um pedestal de microfone, uma chave no chão e a porta da escada da varanda."
+  },
+  "evidence": [
+    {
+      "id": "trava",
+      "code": "EV-01",
+      "marker": "1",
+      "kind": "indicio",
+      "title": "Trava da vara 12",
+      "location": "Varanda de manobra, 8 metros acima do palco",
+      "image": "/cases/ultimo-ensaio/ev-trava.svg",
+      "body": "A corda está **inteira**, sem desgaste. A alavanca da trava está aberta. Para abri-la é preciso puxar com força: **não abre sozinha nem com vibração**.",
+      "x": 44,
+      "y": 24
+    },
+    {
+      "id": "chave",
+      "code": "EV-02",
+      "marker": "2",
+      "kind": "indicio",
+      "title": "Chave no degrau",
+      "location": "Escada da varanda, terceiro degrau",
+      "image": "/cases/ultimo-ensaio/ev-chave.svg",
+      "body": "Uma chave de metal brilhante, **cópia recente**, ainda com rebarba. Abre a porta da varanda. A chave original estava no bolso de Dalva.",
+      "x": 72,
+      "y": 86
+    },
+    {
+      "id": "sacos",
+      "code": "EV-03",
+      "marker": "3",
+      "kind": "indicio",
+      "title": "Saco de areia",
+      "location": "Marca X, centro do palco",
+      "image": "/cases/ultimo-ensaio/ev-sacos.svg",
+      "body": "Contrapeso de 40 kg da vara 12, caído exatamente sobre a marca X, onde Helena faz o monólogo.",
+      "x": 46,
+      "y": 80
+    },
+    {
+      "id": "ref-cortina",
+      "code": "EV-04",
+      "marker": "A",
+      "kind": "referencia",
+      "title": "Coxia esquerda",
+      "location": "Lado esquerdo do palco",
+      "body": "Onde fica a mesa de comando de Dalva, com câmera própria.",
+      "x": 10,
+      "y": 45
+    },
+    {
+      "id": "ref-porta",
+      "code": "EV-05",
+      "marker": "B",
+      "kind": "referencia",
+      "title": "Porta da varanda",
+      "location": "Fundo do palco, à direita",
+      "body": "Fechadura tetra. Só existe uma chave oficial.",
+      "x": 88,
+      "y": 56
+    },
+    {
+      "id": "foto",
+      "code": "C1",
+      "marker": "C1",
+      "kind": "midia",
+      "title": "Foto do fotógrafo do ensaio",
+      "location": "Fundo da plateia · 20:41:02",
+      "image": "/cases/ultimo-ensaio/ev-foto.svg",
+      "body": "Foto tirada um segundo antes da queda. Helena na marca X. **Renato aparece na fila 8**, de costas, com o gravador na mão. **Dalva aparece iluminada na mesa da coxia**."
+    }
+  ],
+  "documents": [
+    {
+      "id": "relatorio",
+      "code": "DOC-01",
+      "group": "oficial",
+      "icon": "report",
+      "title": "Relatório de ocorrência",
+      "subtitle": "Delegacia de Homicídios · 12/09/2024",
+      "body": "### Comunicação\nO teatro chamou o resgate às **20:43**. A polícia chegou às 21:05.\n\n### Local\nTrava da vara 12 aberta. Porta da varanda trancada quando a polícia chegou. Uma chave copiada achada no terceiro degrau da escada da varanda.\n\n### Ensaio\nAto 1 das 20:00 às 20:15. Intervalo das 20:15 às 20:30. Ato 2 a partir das 20:30. Monólogo de Helena às 20:40."
+    },
+    {
+      "id": "pericia",
+      "code": "DOC-02",
+      "group": "oficial",
+      "icon": "lab",
+      "title": "Perícia da trava e da chave",
+      "subtitle": "Instituto de Criminalística · 13/09/2024",
+      "body": "### Trava\nMecanismo em perfeito estado. A alavanca exige cerca de 15 kg de força para abrir. Abertura intencional.\n\n### Chave\nCópia feita em máquina, com rebarba de no máximo uma semana. Marca gravada no metal: **\"Chaveiro Rápido\"**.\n\n### Digitais\nNenhuma digital aproveitável: a alavanca é de borracha."
+    },
+    {
+      "id": "int-fabio",
+      "code": "INT-01",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Fábio Nunes",
+      "subtitle": "Ator substituto · 12/09/2024 · 23:00",
+      "body": "> \"No ato 2 eu não entro. Fiquei no camarim 2, ouvindo pelo monitor, com o microfone no corpo, como manda a técnica.\"\n\n> \"Ouvi o barulho e os gritos pelo monitor e corri.\"\n\n> \"Ficar com o papel? Ninguém quer assim.\""
+    },
+    {
+      "id": "int-dalva",
+      "code": "INT-02",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Dalva Ribeiro",
+      "subtitle": "Contrarregra · 12/09/2024 · 23:30",
+      "body": "> \"Às 19h30 conferi as travas e assinei o checklist. A da vara 12 estava fechada.\"\n\n> \"No intervalo, subi para ajustar a vara 5 e desci. Tranquei a porta.\"\n\n> \"No ato 2 eu chamo uma deixa por minuto. Não dá para sair da mesa.\""
+    },
+    {
+      "id": "int-renato",
+      "code": "INT-03",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Renato Viana",
+      "subtitle": "Diretor · 13/09/2024 · 09:00",
+      "body": "> \"Ela queria mudar o final na véspera da estreia. Brigamos. É o nosso jeito.\"\n\n> \"Assisti tudo da fila 8, gravando notas no gravador. Estão todas lá, com hora.\""
+    },
+    {
+      "id": "microfones",
+      "code": "DOC-03",
+      "group": "registro",
+      "icon": "phone",
+      "title": "Gravação dos microfones",
+      "subtitle": "Mesa de som · gravação de todos os canais",
+      "body": "O técnico grava todos os canais no ensaio geral.\n\n| Hora | Canal | O que se ouve |\n| --- | --- | --- |\n| 20:38 | 7 (Fábio) | Porta abrindo. Passos em degraus de metal. |\n| **20:40** | **7 (Fábio)** | **A voz de Helena, alta e direta, como se viesse de baixo.** |\n| **20:41** | **7 (Fábio)** | **Respiração forte. Um estalo metálico. Um baque.** |\n| 20:41 | 1 (Helena) | Monólogo interrompido. |\n| 20:42 | 7 (Fábio) | Passos rápidos em degraus de metal. |\n\n> O técnico: \"O monitor do camarim 2 está desligado para conserto desde terça. Lá dentro não dá para ouvir o palco.\""
+    },
+    {
+      "id": "chaveiro",
+      "code": "DOC-04",
+      "group": "registro",
+      "icon": "receipt",
+      "title": "Recibo do Chaveiro Rápido",
+      "subtitle": "Rua do Comércio, 88 · 06/09/2024",
+      "body": "Cópia de chave tetra · 1 unidade · R$ 45,00\n\nPagamento no cartão: **Fábio Nunes**, 06/09/2024, 13:12.\n\n> O chaveiro: \"Ele trouxe a chave e pediu para esperar. Disse que era da casa da mãe.\""
+    },
+    {
+      "id": "checklist",
+      "code": "DOC-05",
+      "group": "oficial",
+      "icon": "papers",
+      "title": "Checklist das travas",
+      "subtitle": "Assinado por Dalva Ribeiro · 19:30",
+      "body": "| Vara | Trava | Conferida |\n| --- | --- | --- |\n| 5 | Fechada | ✔ |\n| 9 | Fechada | ✔ |\n| **12** | **Fechada** | **✔** |\n| 14 | Fechada | ✔ |\n\nObservação de Dalva: \"Chave da varanda deixada no quadro da coxia de 12:30 a 13:30 de sexta passada, quando fui almoçar. Não vai se repetir.\""
+    },
+    {
+      "id": "mensagens",
+      "code": "DOC-06",
+      "group": "registro",
+      "icon": "message",
+      "title": "Mensagens de Fábio",
+      "subtitle": "Celular de Fábio Nunes, apreendido",
+      "body": "### De um amigo, 10/09\n> \"O olheiro da produtora vai na estreia mesmo?\"\n\n### Fábio, 10/09\n> \"Vai. E na estreia quem vai estar na marca X sou eu. Pode apostar.\""
+    },
+    {
+      "id": "alibis",
+      "code": "DOC-07",
+      "group": "registro",
+      "icon": "receipt",
+      "title": "Álibis conferidos",
+      "subtitle": "Intercomunicador · gravador · câmera da coxia",
+      "body": "### Dalva Ribeiro\nO intercomunicador grava a voz dela chamando deixas às **20:39, 20:40 e 20:41**. A câmera da coxia mostra Dalva na mesa de comando de 20:30 até 20:42.\n\n### Renato Viana\nO gravador tem notas com hora às **20:39** e **20:41**, com o som do palco ao fundo, de longe, como se ouve da plateia. A foto das 20:41:02 mostra Renato na fila 8."
+    }
+  ],
+  "timeline": [
+    {
+      "at": "2024-09-06T12:30",
+      "type": "documento",
+      "text": "Chave da varanda fica no quadro da coxia durante o almoço de Dalva.",
+      "sources": [
+        "DOC-05"
+      ],
+      "people": [
+        "dalva"
+      ]
+    },
+    {
+      "at": "2024-09-06T13:12",
+      "type": "registro",
+      "text": "Fábio paga a cópia de uma chave tetra no Chaveiro Rápido.",
+      "sources": [
+        "DOC-04"
+      ],
+      "people": [
+        "fabio"
+      ]
+    },
+    {
+      "at": "2024-09-10T20:00",
+      "type": "documento",
+      "text": "Fábio: \"Na estreia quem vai estar na marca X sou eu.\"",
+      "sources": [
+        "DOC-06"
+      ],
+      "people": [
+        "fabio"
+      ]
+    },
+    {
+      "at": "2024-09-12T19:30",
+      "type": "documento",
+      "text": "Dalva confere as travas: a da vara 12 está fechada.",
+      "sources": [
+        "DOC-05"
+      ],
+      "people": [
+        "dalva"
+      ]
+    },
+    {
+      "at": "2024-09-12T20:15",
+      "type": "registro",
+      "text": "Intervalo: Dalva sobe à varanda para ajustar a vara 5.",
+      "sources": [
+        "DOC-01",
+        "INT-02"
+      ],
+      "people": [
+        "dalva"
+      ]
+    },
+    {
+      "at": "2024-09-12T20:30",
+      "type": "registro",
+      "text": "Começa o ato 2.",
+      "sources": [
+        "DOC-01"
+      ],
+      "people": []
+    },
+    {
+      "at": "2024-09-12T20:38",
+      "type": "registro",
+      "text": "Canal 7: porta e passos em degraus de metal.",
+      "sources": [
+        "DOC-03"
+      ],
+      "people": [
+        "fabio"
+      ]
+    },
+    {
+      "at": "2024-09-12T20:40",
+      "type": "registro",
+      "text": "Helena começa o monólogo na marca X.",
+      "sources": [
+        "DOC-03"
+      ],
+      "people": [
+        "vitima"
+      ]
+    },
+    {
+      "at": "2024-09-12T20:41",
+      "type": "registro",
+      "text": "Canal 7: estalo metálico. O saco de areia cai.",
+      "sources": [
+        "DOC-03",
+        "C1"
+      ],
+      "people": [
+        "fabio",
+        "vitima"
+      ]
+    },
+    {
+      "at": "2024-09-12T20:41",
+      "type": "registro",
+      "text": "Dalva chama deixa; Renato grava nota na fila 8.",
+      "sources": [
+        "DOC-07"
+      ],
+      "people": [
+        "dalva",
+        "renato"
+      ]
+    },
+    {
+      "at": "2024-09-12T20:42",
+      "type": "registro",
+      "text": "Canal 7: passos rápidos descendo a escada.",
+      "sources": [
+        "DOC-03"
+      ],
+      "people": [
+        "fabio"
+      ]
+    },
+    {
+      "at": "2024-09-12T20:43",
+      "type": "registro",
+      "text": "O resgate é chamado.",
+      "sources": [
+        "DOC-01"
+      ],
+      "people": []
+    }
+  ],
+  "timelineFilters": [
+    {
+      "id": "ensaio",
+      "label": "Noite do ensaio",
+      "from": "2024-09-12T19:00",
+      "to": "2024-09-12T21:00"
+    },
+    {
+      "id": "queda",
+      "label": "20:35 – 20:45",
+      "from": "2024-09-12T20:35",
+      "to": "2024-09-12T20:45"
+    }
+  ],
+  "reflection": [
+    "A trava estava fechada às 19:30. Ela poderia ter sido preparada no intervalo e cair sozinha depois?",
+    "Quem estava no camarim conseguia ouvir o palco?",
+    "O que um microfone de corpo grava além da voz?",
+    "Como alguém teria uma cópia de uma chave que nunca sai do bolso da contrarregra?"
+  ],
+  "accusation": {
+    "whoPrompt": "Quem soltou a trava?",
+    "who": [
+      {
+        "key": "fabio",
+        "label": "Fábio Nunes",
+        "personId": "fabio"
+      },
+      {
+        "key": "dalva",
+        "label": "Dalva Ribeiro",
+        "personId": "dalva"
+      },
+      {
+        "key": "renato",
+        "label": "Renato Viana",
+        "personId": "renato"
+      },
+      {
+        "key": "acidente",
+        "label": "Ninguém: a trava falhou"
+      }
+    ],
+    "motivePrompt": "Por quê?",
+    "motive": [
+      {
+        "key": "m-papel",
+        "label": "Assumir o papel principal na estreia, diante do olheiro da TV"
+      },
+      {
+        "key": "m-final",
+        "label": "Impedir a mudança no final da peça"
+      },
+      {
+        "key": "m-reclamacao",
+        "label": "Vingar a reclamação feita à produção"
+      },
+      {
+        "key": "m-ciume",
+        "label": "Ciúme do ex-casamento"
+      }
+    ],
+    "timePrompt": "Quando a trava foi solta?",
+    "time": [
+      {
+        "key": "t-1930",
+        "label": "Antes das 19:30, na conferência"
+      },
+      {
+        "key": "t-intervalo",
+        "label": "No intervalo, entre 20:15 e 20:30"
+      },
+      {
+        "key": "t-2041",
+        "label": "Às 20:41, com Helena na marca X"
+      },
+      {
+        "key": "t-2043",
+        "label": "Depois da queda, para simular acidente"
+      }
+    ],
+    "evidencePrompt": "Que provas sustentam a sua acusação?",
+    "evidence": {
+      "min": 2,
+      "max": 6,
+      "options": [
+        {
+          "key": "e-canal7",
+          "label": "Canal 7 grava passos de metal, a voz de Helena de perto e o estalo às 20:41"
+        },
+        {
+          "key": "e-monitor",
+          "label": "O monitor do camarim 2 estava desligado desde terça"
+        },
+        {
+          "key": "e-recibo",
+          "label": "Recibo da cópia de chave tetra pago por Fábio"
+        },
+        {
+          "key": "e-chave",
+          "label": "Chave copiada, com rebarba, na escada da varanda"
+        },
+        {
+          "key": "e-quadro",
+          "label": "A chave oficial ficou no quadro da coxia no almoço de sexta"
+        },
+        {
+          "key": "e-trava",
+          "label": "A trava exige força: não abre sozinha"
+        },
+        {
+          "key": "e-msg",
+          "label": "\"Na estreia quem vai estar na marca X sou eu\""
+        },
+        {
+          "key": "e-intercom",
+          "label": "Dalva chamando deixas às 20:39, 20:40 e 20:41"
+        },
+        {
+          "key": "e-foto",
+          "label": "Foto das 20:41 com Renato na fila 8"
+        },
+        {
+          "key": "e-intervalo",
+          "label": "Dalva subiu à varanda no intervalo"
+        },
+        {
+          "key": "e-briga",
+          "label": "Renato brigou com Helena sobre o final"
+        },
+        {
+          "key": "e-checklist",
+          "label": "Checklist das 19:30 com a trava 12 fechada"
+        }
+      ]
+    }
+  }
+}
