@@ -1,0 +1,30 @@
+{
+  "palette": { "top": "#2a3a2e", "bottom": "#0e1410", "floor": "#3a3026", "light": "#f0f0d8" },
+  "cover": [
+    { "type": "chessboard", "x": 50, "y": 60, "s": 1.2 },
+    { "type": "lamp", "x": 50, "y": 12, "s": 0.6 }
+  ],
+  "scene": [
+    { "type": "table", "x": 32, "y": 72, "s": 1 },
+    { "type": "chessboard", "x": 30, "y": 64, "s": 0.7, "evidence": "ref-tabuleiro" },
+    { "type": "clock", "x": 44, "y": 67, "s": 0.35 },
+    { "type": "chair", "x": 10, "y": 72, "s": 0.9 },
+    { "type": "bag", "x": 10, "y": 60, "s": 0.6, "color": "#3a3a52", "evidence": "paleto" },
+    { "type": "bag", "x": 54, "y": 86, "s": 0.6, "color": "#5a6a3a", "evidence": "mochila" },
+    { "type": "box", "x": 72, "y": 40, "s": 0.8, "color": "#3a6a4a", "evidence": "vitrine" },
+    { "type": "door", "x": 90, "y": 56, "s": 0.85, "evidence": "ref-porta" },
+    { "type": "lamp", "x": 32, "y": 8, "s": 0.6 }
+  ],
+  "portraits": {
+    "vitima": { "skin": "#e0bfa0", "hair": "#e6e2db", "shirt": "#2a3a2e", "style": "bald", "acc": "glasses", "bg": ["#2a3a2e", "#0e1410"] },
+    "helio": { "skin": "#d6a684", "hair": "#5a5550", "shirt": "#3a3a52", "style": "short", "acc": "glasses", "bg": ["#2e2a33", "#111014"] },
+    "caio": { "skin": "#7a4a30", "hair": "#1a120c", "shirt": "#5a6a3a", "style": "curly", "bg": ["#24343d", "#0d1418"] },
+    "vera": { "skin": "#e6c3a6", "hair": "#8a5a2a", "shirt": "#1a1a1a", "style": "bob", "bg": ["#33302a", "#12110e"] }
+  },
+  "evidence": {
+    "vitrine": { "kind": "prop", "prop": "box", "s": 2, "color": "#3a6a4a", "caption": "Vidro intacto · forro de feltro verde" },
+    "paleto": { "kind": "prop", "prop": "bag", "s": 2, "color": "#3a3a52", "caption": "Fiapos de feltro verde · molho de chaves" },
+    "mochila": { "kind": "prop", "prop": "bag", "s": 2, "color": "#5a6a3a", "caption": "6 livros de aberturas · 1 relógio" },
+    "transmissao": { "kind": "screen", "title": "AO VIVO · TABULEIRO 1 · 21:14", "lines": ["Pretas: Caio, sentado", "Brancas: cadeira vazia", "Relógio das brancas correndo", "Vazia de 21:11 a 21:20"] }
+  }
+}

@@ -1,0 +1,559 @@
+{
+  "slug": "xeque-no-clube",
+  "number": 11,
+  "kind": "caso",
+  "status": "publicado",
+  "difficulty": "media",
+  "duration": [
+    20,
+    30
+  ],
+  "cover": "/cases/xeque-no-clube/capa.svg",
+  "title": "Xeque no Clube",
+  "tagline": "Na final do torneio, o tabuleiro gravou cada lance. E também cada minuto sem lance.",
+  "intro": {
+    "whatHappened": "Durante a final do torneio anual do Clube de Xadrez de Vila Real, alguém abriu a vitrine da sala de troféus e levou o jogo de xadrez de prata de 1902, a peça mais valiosa do clube. O sumiço só foi notado na entrega dos prêmios.",
+    "mission": "Descobrir quem levou o jogo de prata, por quê e a que horas."
+  },
+  "briefing": {
+    "agency": "Delegacia de Vila Real do Norte (fictícia)",
+    "caseNumber": "BO 3015/2024",
+    "date": "Sábado, 16 de novembro de 2024",
+    "time": "22:30 — furto descoberto",
+    "place": "Clube de Xadrez de Vila Real · Sala de troféus · Praça da Matriz, 3",
+    "unit": "Delegacia de Furtos · Inv. Paulo Teles",
+    "headline": "Jogo de xadrez de prata furtado durante torneio",
+    "summary": "Arnaldo Neves, presidente do clube, comunicou o furto do jogo de prata de 1902, avaliado em R$ 300 mil. A vitrine tem alarme com senha. A final, no salão ao lado, era transmitida ao vivo com tabuleiros eletrônicos que registram cada lance."
+  },
+  "victim": {
+    "name": "Arnaldo Neves",
+    "age": 72,
+    "photo": "/cases/xeque-no-clube/vitima.svg",
+    "facts": [
+      {
+        "label": "Cargo",
+        "value": "Presidente do Clube de Xadrez de Vila Real."
+      },
+      {
+        "label": "A peça",
+        "value": "Jogo de prata de 1902, doado pelo fundador do clube."
+      },
+      {
+        "label": "Na noite",
+        "value": "Comentava a final ao vivo, no palco, com microfone."
+      },
+      {
+        "label": "Senha da vitrine",
+        "value": "Só ele e o tesoureiro conhecem."
+      }
+    ]
+  },
+  "people": [
+    {
+      "id": "helio",
+      "code": "INT-01",
+      "name": "Hélio",
+      "fullName": "Hélio Bastos",
+      "age": 50,
+      "role": "Tesoureiro do clube e finalista",
+      "photo": "/cases/xeque-no-clube/helio.svg",
+      "statement": "Joguei a final inteira. Não saí do tabuleiro um minuto: estava numa posição difícil, pensando.",
+      "relation": "Tesoureiro há seis anos. Guarda as chaves do clube.",
+      "motive": "A auditoria das contas do clube estava marcada para segunda.",
+      "facts": [
+        "Finalista do torneio.",
+        "Tem as chaves e a senha da vitrine.",
+        "Diz que não saiu do tabuleiro."
+      ],
+      "docIds": [
+        "int-helio",
+        "dgt",
+        "alarme",
+        "mensagens",
+        "contas"
+      ]
+    },
+    {
+      "id": "caio",
+      "code": "INT-02",
+      "name": "Caio",
+      "fullName": "Caio Mendes",
+      "age": 19,
+      "role": "Finalista, adversário de Hélio",
+      "photo": "/cases/xeque-no-clube/caio.svg",
+      "statement": "Fiquei sentado a partida toda. Saí às 21h40 porque perdi e queria ir embora logo.",
+      "relation": "Jovem promessa do clube. Jogou a final contra Hélio.",
+      "motive": "Saiu às pressas com uma mochila pesada.",
+      "facts": [
+        "Adversário de Hélio na final.",
+        "Saiu antes da entrega dos prêmios.",
+        "Levava uma mochila cheia."
+      ],
+      "docIds": [
+        "int-caio",
+        "alibis"
+      ]
+    },
+    {
+      "id": "vera",
+      "code": "INT-03",
+      "name": "Vera",
+      "fullName": "Vera Saldanha",
+      "age": 44,
+      "role": "Árbitra do torneio",
+      "photo": "/cases/xeque-no-clube/vera.svg",
+      "statement": "Tenho a chave da sala de troféus para guardar as medalhas. Mas não sei a senha da vitrine e passei a noite resolvendo uma confusão no tabuleiro 3.",
+      "relation": "Árbitra do torneio há dez anos.",
+      "motive": "Coleciona peças de xadrez antigas.",
+      "facts": [
+        "Tem chave da sala de troféus.",
+        "Coleciona peças antigas.",
+        "Diz que estava no tabuleiro 3."
+      ],
+      "docIds": [
+        "int-vera",
+        "alibis"
+      ]
+    }
+  ],
+  "scene": {
+    "image": "/cases/xeque-no-clube/cena.svg",
+    "caption": "Salão e sala de troféus · 23:00 · Foto da perícia.",
+    "alt": "Ilustração do salão do clube: um tabuleiro de xadrez sobre a mesa, um relógio, a vitrine vazia, um paletó numa cadeira, uma mochila no chão e a porta da sala de troféus."
+  },
+  "evidence": [
+    {
+      "id": "vitrine",
+      "code": "EV-01",
+      "marker": "1",
+      "kind": "indicio",
+      "title": "Vitrine vazia",
+      "location": "Sala de troféus",
+      "image": "/cases/xeque-no-clube/ev-vitrine.svg",
+      "body": "Vidro intacto, aberta com chave. O fundo é de **feltro verde**. Só sobrou a marca do tabuleiro na poeira.",
+      "x": 72,
+      "y": 40
+    },
+    {
+      "id": "paleto",
+      "code": "EV-02",
+      "marker": "2",
+      "kind": "indicio",
+      "title": "Paletó de Hélio",
+      "location": "Encosto da cadeira do tabuleiro 1",
+      "image": "/cases/xeque-no-clube/ev-paleto.svg",
+      "body": "Nas mangas, **fiapos de feltro verde**, iguais ao forro da vitrine. No bolso, o molho de chaves do tesoureiro, com a chave da vitrine.",
+      "x": 10,
+      "y": 60
+    },
+    {
+      "id": "mochila",
+      "code": "EV-03",
+      "marker": "3",
+      "kind": "indicio",
+      "title": "Mochila de Caio",
+      "location": "Revistada na saída, às 21:45",
+      "image": "/cases/xeque-no-clube/ev-mochila.svg",
+      "body": "Pesada, sim: **seis livros de aberturas e um relógio de xadrez**. Nada de prata.",
+      "x": 54,
+      "y": 86
+    },
+    {
+      "id": "ref-tabuleiro",
+      "code": "EV-04",
+      "marker": "A",
+      "kind": "referencia",
+      "title": "Tabuleiro 1",
+      "location": "Mesa da final",
+      "body": "Tabuleiro eletrônico: cada peça levantada ou posta fica registrada com hora, e o relógio mostra de quem é a vez.",
+      "x": 30,
+      "y": 64
+    },
+    {
+      "id": "ref-porta",
+      "code": "EV-05",
+      "marker": "B",
+      "kind": "referencia",
+      "title": "Porta da sala de troféus",
+      "location": "Corredor ao lado dos banheiros",
+      "body": "Sem marcas. Fica a dez passos do banheiro masculino.",
+      "x": 90,
+      "y": 56
+    },
+    {
+      "id": "transmissao",
+      "code": "C1",
+      "marker": "C1",
+      "kind": "midia",
+      "title": "Transmissão ao vivo",
+      "location": "Câmera do alto, tabuleiro 1 · 21:10 a 21:22",
+      "image": "/cases/xeque-no-clube/ev-transmissao.svg",
+      "body": "A câmera de cima do tabuleiro 1 mostra **Caio sentado o tempo todo** e **a cadeira de Hélio vazia das 21:11 às 21:20**, com o relógio dele correndo."
+    }
+  ],
+  "documents": [
+    {
+      "id": "relatorio",
+      "code": "DOC-01",
+      "group": "oficial",
+      "icon": "report",
+      "title": "Boletim de ocorrência",
+      "subtitle": "Delegacia de Furtos · 16/11/2024",
+      "body": "### Comunicação\nÀs **22:34**, Arnaldo Neves comunicou o furto, notado quando foi buscar o troféu para a premiação.\n\n### Local\nVitrine aberta com chave, sem dano. Alarme da vitrine armado quando o furto foi notado.\n\n### Chaves e senha\nChave da sala de troféus: presidente, tesoureiro e árbitra. Chave da vitrine: presidente e tesoureiro. Senha do alarme: presidente (senha 1) e tesoureiro (senha 2)."
+    },
+    {
+      "id": "alarme",
+      "code": "DOC-02",
+      "group": "registro",
+      "icon": "alarm",
+      "title": "Alarme da vitrine",
+      "subtitle": "Central do clube · 16/11/2024",
+      "body": "| Hora | Evento | Senha |\n| --- | --- | --- |\n| 18:00 | Armado | 1 (Arnaldo) |\n| **21:14** | **Desarmado** | **2 (tesoureiro)** |\n| **21:16** | **Porta da vitrine aberta** | — |\n| 21:17 | Porta da vitrine fechada | — |\n| **21:18** | **Armado** | **2 (tesoureiro)** |\n| 22:31 | Desarmado | 1 (Arnaldo) |"
+    },
+    {
+      "id": "dgt",
+      "code": "DOC-03",
+      "group": "registro",
+      "icon": "papers",
+      "title": "Registro do tabuleiro 1",
+      "subtitle": "Tabuleiro eletrônico · final",
+      "body": "| Hora | Lance | Quem | Relógio |\n| --- | --- | --- | --- |\n| 21:04 | 30. Td1 | Hélio (brancas) | vez de Caio |\n| 21:09 | 30... Cc6 | Caio (pretas) | vez de Hélio |\n| — | **nenhuma peça tocada** | — | **relógio de Hélio corre 12 min** |\n| **21:21** | **31. Cxe5** | Hélio | vez de Caio |\n| 21:24 | 31... Dxe5 | Caio | vez de Hélio |\n| 21:38 | 41. Dxf7+ | Hélio | Caio abandona |\n\n> Pelo regulamento, o jogador pode sair da mesa durante a própria vez, com o relógio correndo."
+    },
+    {
+      "id": "int-helio",
+      "code": "INT-01",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Hélio Bastos",
+      "subtitle": "Tesoureiro · 16/11/2024 · 23:30",
+      "body": "> \"Doze minutos num lance é normal numa final. Eu estava pensando, de cabeça baixa.\"\n\n> \"Feltro verde? A mesa do salão também tem.\"\n\n> \"As contas estão em ordem. A auditoria é só rotina.\""
+    },
+    {
+      "id": "int-caio",
+      "code": "INT-02",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Caio Mendes",
+      "subtitle": "Finalista · 17/11/2024 · 10:00",
+      "body": "> \"Ele levantou logo depois do meu lance 30, disse que ia ao banheiro. Voltou bem depois, suando.\"\n\n> \"Perdi às 21h38 e fui embora com a minha mochila, que a árbitra até revistou.\""
+    },
+    {
+      "id": "int-vera",
+      "code": "INT-03",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Vera Saldanha",
+      "subtitle": "Árbitra · 17/11/2024 · 11:00",
+      "body": "> \"Às 21h12 houve uma briga no tabuleiro 3 por um relógio que falhou. Fiquei lá até 21h20, resolvendo.\"\n\n> \"Revistei a mochila do Caio na saída, a pedido do presidente. Só livros.\""
+    },
+    {
+      "id": "mensagens",
+      "code": "DOC-04",
+      "group": "registro",
+      "icon": "message",
+      "title": "Mensagens de Hélio",
+      "subtitle": "Celular de Hélio Bastos, apreendido",
+      "body": "### Com um colecionador, 12/11\n> Colecionador: \"O jogo de 1902 completo? Pago R$ 300 mil em espécie.\"\n\n> Hélio: \"Entrego no domingo de manhã. Ninguém vai notar até a premiação.\""
+    },
+    {
+      "id": "contas",
+      "code": "DOC-05",
+      "group": "oficial",
+      "icon": "papers",
+      "title": "Contas do clube",
+      "subtitle": "Pré-auditoria · 18/11/2024",
+      "body": "Saques não justificados de **R$ 280 mil** da conta do clube nos últimos dois anos, todos autorizados pelo tesoureiro.\n\n> A auditoria externa estava marcada para segunda, 18/11, às 9h."
+    },
+    {
+      "id": "alibis",
+      "code": "DOC-06",
+      "group": "registro",
+      "icon": "receipt",
+      "title": "Álibis conferidos",
+      "subtitle": "Transmissão · súmula da arbitragem",
+      "body": "### Caio Mendes\nA transmissão mostra Caio sentado no tabuleiro 1 de **21:00 até 21:38**. Revistado às 21:45: só livros e um relógio.\n\n### Vera Saldanha\nSúmula da arbitragem: ocorrência no tabuleiro 3 das **21:12 às 21:20**, assinada pelos dois jogadores. A câmera geral do salão mostra Vera ali o tempo todo.\n\n### Arnaldo Neves\nNo palco, comentando ao vivo, das 20:00 às 22:20."
+    }
+  ],
+  "timeline": [
+    {
+      "at": "2024-11-12T19:00",
+      "type": "documento",
+      "text": "Hélio combina entregar o jogo de 1902 a um colecionador.",
+      "sources": [
+        "DOC-04"
+      ],
+      "people": [
+        "helio"
+      ]
+    },
+    {
+      "at": "2024-11-16T18:00",
+      "type": "registro",
+      "text": "Arnaldo arma o alarme da vitrine.",
+      "sources": [
+        "DOC-02"
+      ],
+      "people": [
+        "vitima"
+      ]
+    },
+    {
+      "at": "2024-11-16T21:09",
+      "type": "registro",
+      "text": "Caio joga o lance 30. Vez de Hélio.",
+      "sources": [
+        "DOC-03"
+      ],
+      "people": [
+        "caio"
+      ]
+    },
+    {
+      "at": "2024-11-16T21:11",
+      "type": "documento",
+      "text": "A cadeira de Hélio fica vazia na transmissão.",
+      "sources": [
+        "C1"
+      ],
+      "people": [
+        "helio"
+      ]
+    },
+    {
+      "at": "2024-11-16T21:12",
+      "type": "registro",
+      "text": "Vera vai resolver a disputa no tabuleiro 3.",
+      "sources": [
+        "DOC-06"
+      ],
+      "people": [
+        "vera"
+      ]
+    },
+    {
+      "at": "2024-11-16T21:14",
+      "type": "registro",
+      "text": "Alarme da vitrine desarmado com a senha 2.",
+      "sources": [
+        "DOC-02"
+      ],
+      "people": [
+        "helio"
+      ]
+    },
+    {
+      "at": "2024-11-16T21:16",
+      "type": "registro",
+      "text": "A porta da vitrine é aberta.",
+      "sources": [
+        "DOC-02"
+      ],
+      "people": []
+    },
+    {
+      "at": "2024-11-16T21:18",
+      "type": "registro",
+      "text": "Alarme rearmado com a senha 2.",
+      "sources": [
+        "DOC-02"
+      ],
+      "people": [
+        "helio"
+      ]
+    },
+    {
+      "at": "2024-11-16T21:20",
+      "type": "documento",
+      "text": "Hélio volta à cadeira.",
+      "sources": [
+        "C1"
+      ],
+      "people": [
+        "helio"
+      ]
+    },
+    {
+      "at": "2024-11-16T21:21",
+      "type": "registro",
+      "text": "Hélio joga o lance 31.",
+      "sources": [
+        "DOC-03"
+      ],
+      "people": [
+        "helio"
+      ]
+    },
+    {
+      "at": "2024-11-16T21:38",
+      "type": "registro",
+      "text": "Caio abandona a partida.",
+      "sources": [
+        "DOC-03"
+      ],
+      "people": [
+        "caio"
+      ]
+    },
+    {
+      "at": "2024-11-16T21:45",
+      "type": "registro",
+      "text": "Mochila de Caio revistada na saída: só livros.",
+      "sources": [
+        "DOC-06"
+      ],
+      "people": [
+        "caio",
+        "vera"
+      ]
+    },
+    {
+      "at": "2024-11-16T22:31",
+      "type": "registro",
+      "text": "Arnaldo desarma a vitrine e nota o furto.",
+      "sources": [
+        "DOC-02",
+        "DOC-01"
+      ],
+      "people": [
+        "vitima"
+      ]
+    }
+  ],
+  "timelineFilters": [
+    {
+      "id": "final",
+      "label": "Final",
+      "from": "2024-11-16T21:00",
+      "to": "2024-11-16T22:40"
+    },
+    {
+      "id": "lance",
+      "label": "Lance 31 (21:09 – 21:21)",
+      "from": "2024-11-16T21:09",
+      "to": "2024-11-16T21:21"
+    }
+  ],
+  "reflection": [
+    "O tabuleiro registra lances. O que ele mostra quando ninguém toca nas peças?",
+    "Quem conhecia a senha 2 do alarme?",
+    "Uma mochila pesada prova alguma coisa depois de revistada?",
+    "O que o tesoureiro precisava esconder até segunda de manhã?"
+  ],
+  "accusation": {
+    "whoPrompt": "Quem levou o jogo de prata?",
+    "who": [
+      {
+        "key": "helio",
+        "label": "Hélio Bastos",
+        "personId": "helio"
+      },
+      {
+        "key": "caio",
+        "label": "Caio Mendes",
+        "personId": "caio"
+      },
+      {
+        "key": "vera",
+        "label": "Vera Saldanha",
+        "personId": "vera"
+      },
+      {
+        "key": "fora",
+        "label": "Um visitante da plateia"
+      }
+    ],
+    "motivePrompt": "Por quê?",
+    "motive": [
+      {
+        "key": "m-rombo",
+        "label": "Vender o jogo e cobrir o desvio antes da auditoria"
+      },
+      {
+        "key": "m-colecao",
+        "label": "Completar a própria coleção"
+      },
+      {
+        "key": "m-derrota",
+        "label": "Vingar a derrota na final"
+      },
+      {
+        "key": "m-seguro",
+        "label": "Receber o seguro do clube"
+      }
+    ],
+    "timePrompt": "Quando o jogo foi tirado da vitrine?",
+    "time": [
+      {
+        "key": "t-1800",
+        "label": "Antes das 18:00, antes de o alarme ser armado"
+      },
+      {
+        "key": "t-2116",
+        "label": "Às 21:16, durante o lance 31"
+      },
+      {
+        "key": "t-2140",
+        "label": "Às 21:40, depois do fim da partida"
+      },
+      {
+        "key": "t-2230",
+        "label": "Às 22:30, na hora da premiação"
+      }
+    ],
+    "evidencePrompt": "Que provas sustentam a sua acusação?",
+    "evidence": {
+      "min": 2,
+      "max": 6,
+      "options": [
+        {
+          "key": "e-senha2",
+          "label": "Alarme desarmado e rearmado com a senha 2, do tesoureiro"
+        },
+        {
+          "key": "e-lacuna",
+          "label": "Tabuleiro: 12 minutos sem nenhuma peça tocada na vez de Hélio"
+        },
+        {
+          "key": "e-cadeira",
+          "label": "Transmissão: cadeira de Hélio vazia das 21:11 às 21:20"
+        },
+        {
+          "key": "e-feltro",
+          "label": "Feltro verde da vitrine nas mangas do paletó de Hélio"
+        },
+        {
+          "key": "e-chaves",
+          "label": "Chave da vitrine no molho do tesoureiro"
+        },
+        {
+          "key": "e-msg",
+          "label": "Mensagem ao colecionador: \"Entrego no domingo\""
+        },
+        {
+          "key": "e-contas",
+          "label": "R$ 280 mil sacados e auditoria na segunda"
+        },
+        {
+          "key": "e-arbitragem",
+          "label": "Súmula de Vera no tabuleiro 3 das 21:12 às 21:20"
+        },
+        {
+          "key": "e-caio-sentado",
+          "label": "Transmissão com Caio sentado a partida toda"
+        },
+        {
+          "key": "e-mochila",
+          "label": "Caio saiu às pressas com uma mochila pesada"
+        },
+        {
+          "key": "e-colecao",
+          "label": "Vera coleciona peças antigas"
+        },
+        {
+          "key": "e-palco",
+          "label": "Arnaldo comentou no palco até 22:20"
+        }
+      ]
+    }
+  }
+}

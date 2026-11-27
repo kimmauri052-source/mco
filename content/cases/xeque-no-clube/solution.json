@@ -1,0 +1,22 @@
+{
+  "who": "helio",
+  "motive": "m-rombo",
+  "time": "t-2116",
+  "evidence": {
+    "key": ["e-senha2", "e-lacuna", "e-cadeira", "e-feltro", "e-chaves", "e-msg", "e-contas", "e-arbitragem", "e-caio-sentado", "e-palco"],
+    "minKey": 3,
+    "wrong": ["e-mochila", "e-colecao"]
+  },
+  "resolution": {
+    "pt-BR": {
+      "title": "Doze minutos para pensar",
+      "body": "Hélio Bastos tinha sacado R$ 280 mil da conta do clube, e a auditoria era na segunda. Na terça, combinou vender o jogo de prata de 1902 a um colecionador por R$ 300 mil em espécie, com entrega no domingo.\n\nNa final, esperou um lance do adversário que lhe desse tempo. Às 21:09 Caio jogou, e o relógio de Hélio começou a correr. O regulamento permite sair da mesa na própria vez: ele disse que ia ao banheiro, a dez passos da sala de troféus. Às 21:14 desarmou o alarme com a senha 2, a do tesoureiro. Às 21:16 abriu a vitrine com a chave do próprio molho, tirou o jogo do forro de feltro verde e rearmou o alarme às 21:18. Voltou à cadeira às 21:20 e jogou às 21:21.\n\nO tabuleiro registra cada peça tocada: em 12 minutos, nada. A transmissão mostra a cadeira dele vazia. Caio ficou sentado o tempo todo, e a mochila dele só tinha livros. Vera estava no tabuleiro 3, e Arnaldo, no palco.",
+      "perQuestion": {
+        "who": "Hélio: a senha 2 e a chave da vitrine são dele, a cadeira estava vazia na hora exata, e o feltro da vitrine ficou nas mangas.",
+        "motive": "Vender o jogo por R$ 300 mil e cobrir os R$ 280 mil desviados antes da auditoria de segunda.",
+        "time": "Às 21:16, dentro da janela em que o alarme esteve desarmado (21:14 a 21:18), durante a pausa de Hélio no lance 31.",
+        "evidence": "O registro do alarme, a lacuna no tabuleiro e a transmissão. A súmula e a câmera tiram Vera e Caio."
+      }
+    }
+  }
+}
