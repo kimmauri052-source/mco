@@ -1,0 +1,22 @@
+{
+  "who": "sandro",
+  "motive": "m-processo",
+  "time": "t-2033",
+  "evidence": {
+    "key": ["e-molho", "e-kds", "e-ordem", "e-oleo", "e-nota", "e-caneta", "e-chapelaria", "e-processo", "e-cam-ana", "e-cam-paulo"],
+    "minKey": 3,
+    "wrong": ["e-seguro", "e-base"]
+  },
+  "resolution": {
+    "pt-BR": {
+      "title": "O molho que só o chef fez",
+      "body": "Sandro Pacheco ia perder o Âmbar: o advogado dele previa derrota na audiência de 18/10, e o restaurante iria a leilão. Se Teresa morresse, o processo pararia. Ele a convidou para um jantar \"de acordo\".\n\nNo dia 3, comprou óleo de amendoim torrado num mercado oriental. Na sexta, às 20:14, entrou na chapelaria e tirou a caneta de adrenalina do casaco de Teresa. Mandou Ana preparar só a base do risoto e deixá-la na estação dele, algo que nunca fazia. Às 20:33, finalizou o molho com o óleo de amendoim, e às 20:36 serviu o prato com as próprias mãos.\n\nO laudo mostra amendoim só no molho, não na base que Ana fez. Ana estava no peixe das 20:26 às 20:40, e Paulo não saiu da mesa até a esposa passar mal. A caneta estava no dólmã reserva de Sandro.",
+      "perQuestion": {
+        "who": "Sandro: ele finalizou o molho, comprou o óleo, e a caneta da vítima estava no dólmã dele.",
+        "motive": "Parar o processo que levaria o Âmbar a leilão.",
+        "time": "Às 20:33, no molho de finalização. A base das 20:25 estava limpa.",
+        "evidence": "O laudo do molho, a tela de pedidos e a caneta no dólmã. As câmeras tiram Ana e Paulo."
+      }
+    }
+  }
+}

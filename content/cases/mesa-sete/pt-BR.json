@@ -1,0 +1,528 @@
+{
+  "slug": "mesa-sete",
+  "number": 10,
+  "kind": "caso",
+  "status": "publicado",
+  "difficulty": "media",
+  "duration": [
+    25,
+    35
+  ],
+  "cover": "/cases/mesa-sete/capa.svg",
+  "title": "Mesa Sete",
+  "tagline": "A comanda dizia \"alergia a amendoim\" em letras maiúsculas. Alguém leu com atenção.",
+  "intro": {
+    "whatHappened": "Na sexta à noite, uma cliente do Restaurante Âmbar teve uma reação alérgica grave logo depois do prato principal e morreu antes de a ambulância chegar. Ela era alérgica a amendoim, e a cozinha sabia. A caneta de adrenalina que ela sempre carregava tinha sumido.",
+    "mission": "Descobrir quem pôs amendoim no prato, por quê e em que momento."
+  },
+  "briefing": {
+    "agency": "Delegacia de Vila Real do Norte (fictícia)",
+    "caseNumber": "IP 1377/2024",
+    "date": "Sexta-feira, 11 de outubro de 2024",
+    "time": "20:52 — morte constatada",
+    "place": "Restaurante Âmbar · Mesa 7 · Rua das Acácias, 12, Vila Real do Norte",
+    "unit": "Delegacia de Homicídios · Del. Rosana Pires",
+    "headline": "Cliente alérgica morre em restaurante",
+    "summary": "Teresa Gouveia, 49 anos, jantava com o marido na mesa 7. A comanda do pedido trazia \"ALERGIA AMENDOIM\" em destaque. O laudo encontrou amendoim no molho do risoto. A caneta de adrenalina dela não estava no casaco."
+  },
+  "victim": {
+    "name": "Teresa Gouveia",
+    "age": 49,
+    "photo": "/cases/mesa-sete/vitima.svg",
+    "facts": [
+      {
+        "label": "Ocupação",
+        "value": "Empresária, ex-sócia do chef do Âmbar."
+      },
+      {
+        "label": "Saúde",
+        "value": "Alergia grave a amendoim. Andava sempre com caneta de adrenalina."
+      },
+      {
+        "label": "Negócios",
+        "value": "Processava o chef para ficar com o restaurante."
+      },
+      {
+        "label": "O jantar",
+        "value": "Era uma tentativa de acordo antes da audiência."
+      }
+    ]
+  },
+  "people": [
+    {
+      "id": "sandro",
+      "code": "INT-01",
+      "name": "Sandro",
+      "fullName": "Sandro Pacheco",
+      "age": 40,
+      "role": "Chef e dono do Âmbar",
+      "photo": "/cases/mesa-sete/sandro.svg",
+      "statement": "Quem faz o risoto é a Ana, do começo ao fim. Eu só fui à mesa cumprimentar. Na minha cozinha não entra amendoim.",
+      "relation": "Ex-sócio da vítima. Os dois brigavam na justiça pelo restaurante.",
+      "motive": "A audiência da semana seguinte podia lhe tirar o Âmbar.",
+      "facts": [
+        "Dono e chef do restaurante.",
+        "Diz que não tocou no risoto.",
+        "Convidou a vítima para jantar."
+      ],
+      "docIds": [
+        "int-sandro",
+        "kds",
+        "compras",
+        "processo"
+      ]
+    },
+    {
+      "id": "ana",
+      "code": "INT-02",
+      "name": "Ana",
+      "fullName": "Ana Leal",
+      "age": 28,
+      "role": "Subchef, responsável pelos risotos",
+      "photo": "/cases/mesa-sete/ana.svg",
+      "statement": "Fiz a base do risoto da mesa 7 às 20h25 e deixei na estação do chef, como ele mandou. Depois fui para o peixe.",
+      "relation": "Subchef do Âmbar há dois anos.",
+      "motive": "O risoto é a especialidade dela. Se houve erro, foi na estação dela.",
+      "facts": [
+        "Prepara todos os risotos.",
+        "Fez a base do prato da vítima.",
+        "Diz que o chef finalizou o prato."
+      ],
+      "docIds": [
+        "int-ana",
+        "kds",
+        "alibis"
+      ]
+    },
+    {
+      "id": "paulo",
+      "code": "INT-03",
+      "name": "Paulo",
+      "fullName": "Paulo Gouveia",
+      "age": 52,
+      "role": "Marido da vítima",
+      "photo": "/cases/mesa-sete/paulo.svg",
+      "statement": "A caneta estava no casaco dela, na chapelaria. Quando ela começou a passar mal, eu corri lá e não achei.",
+      "relation": "Casado com Teresa há 18 anos.",
+      "motive": "É o beneficiário do seguro de vida da esposa.",
+      "facts": [
+        "Jantava com a vítima.",
+        "Foi buscar a caneta e não encontrou.",
+        "Beneficiário do seguro."
+      ],
+      "docIds": [
+        "int-paulo",
+        "alibis"
+      ]
+    }
+  ],
+  "scene": {
+    "image": "/cases/mesa-sete/cena.svg",
+    "caption": "Cozinha e salão do Âmbar · 22:00 · Foto da perícia.",
+    "alt": "Ilustração do restaurante: a mesa 7 com um prato, uma garrafa de óleo na bancada, um dólmã de chef pendurado, uma luminária e a porta da cozinha."
+  },
+  "evidence": [
+    {
+      "id": "prato",
+      "code": "EV-01",
+      "marker": "1",
+      "kind": "indicio",
+      "title": "O prato da mesa 7",
+      "location": "Mesa 7",
+      "image": "/cases/mesa-sete/ev-prato.svg",
+      "body": "Restos de risoto de cogumelos. O laudo achou **óleo de amendoim no molho de finalização**, e não na base do arroz.",
+      "x": 26,
+      "y": 66
+    },
+    {
+      "id": "oleo",
+      "code": "EV-02",
+      "marker": "2",
+      "kind": "indicio",
+      "title": "Garrafinha de óleo",
+      "location": "Gaveta da estação do chef",
+      "image": "/cases/mesa-sete/ev-oleo.svg",
+      "body": "Garrafinha de **óleo de amendoim torrado**, quase cheia, escondida atrás das facas do chef. Nenhum prato do cardápio leva amendoim.",
+      "x": 62,
+      "y": 62
+    },
+    {
+      "id": "dolma",
+      "code": "EV-03",
+      "marker": "3",
+      "kind": "indicio",
+      "title": "Dólmã no armário",
+      "location": "Armário do chef, no vestiário",
+      "image": "/cases/mesa-sete/ev-dolma.svg",
+      "body": "No bolso do dólmã reserva de Sandro estava **a caneta de adrenalina de Teresa**, com o nome dela na etiqueta da farmácia.",
+      "x": 74,
+      "y": 36
+    },
+    {
+      "id": "ref-mesa",
+      "code": "EV-04",
+      "marker": "A",
+      "kind": "referencia",
+      "title": "Mesa 7",
+      "location": "Salão, junto à janela",
+      "body": "Duas cadeiras. A vítima sentava de frente para a cozinha.",
+      "x": 30,
+      "y": 72
+    },
+    {
+      "id": "ref-porta",
+      "code": "EV-05",
+      "marker": "B",
+      "kind": "referencia",
+      "title": "Porta da cozinha",
+      "location": "Fundo do salão",
+      "body": "Porta vaivém, entre o passe e o salão.",
+      "x": 92,
+      "y": 56
+    },
+    {
+      "id": "chapelaria",
+      "code": "C1",
+      "marker": "C1",
+      "kind": "midia",
+      "title": "Câmera da chapelaria",
+      "location": "Entrada do restaurante · 20:14 a 20:16",
+      "image": "/cases/mesa-sete/ev-chapelaria.svg",
+      "body": "**Sandro entra na chapelaria às 20:14**, mexe nos casacos pendurados e sai às 20:16 com a mão no bolso do dólmã. A chapelaria não é caminho para a cozinha."
+    }
+  ],
+  "documents": [
+    {
+      "id": "relatorio",
+      "code": "DOC-01",
+      "group": "oficial",
+      "icon": "report",
+      "title": "Relatório de ocorrência",
+      "subtitle": "Delegacia de Homicídios · 11/10/2024",
+      "body": "### Comunicação\nO restaurante ligou para a emergência às **20:44**. A ambulância chegou às 20:58. Morte constatada às 20:52 pelo médico de outra mesa.\n\n### Local\nPrato da mesa 7 apreendido. Comanda com \"ALERGIA AMENDOIM\" em letras vermelhas. Caneta de adrenalina ausente do casaco da vítima, na chapelaria."
+    },
+    {
+      "id": "laudo",
+      "code": "DOC-02",
+      "group": "oficial",
+      "icon": "lab",
+      "title": "Laudo do IML e do laboratório",
+      "subtitle": "Instituto Médico Legal · 12/10/2024",
+      "body": "### Causa da morte\nChoque anafilático por proteína de amendoim.\n\n### Análise do prato\n- Base do risoto (arroz e caldo): **sem amendoim**.\n- Molho de finalização (manteiga e ervas): **óleo de amendoim torrado** em grande quantidade.\n\n### Tempo\nOs sintomas começam de 5 a 10 minutos depois de comer. Sem adrenalina, a morte pode vir em minutos."
+    },
+    {
+      "id": "int-sandro",
+      "code": "INT-01",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Sandro Pacheco",
+      "subtitle": "Chef · 11/10/2024 · 23:00",
+      "body": "> \"Convidei a Teresa para fazermos as pazes. Ia propor um acordo.\"\n\n> \"O risoto é da Ana. Eu passo no salão, cumprimento as mesas, só isso.\"\n\n> \"Óleo de amendoim? Não sei como isso foi parar na minha gaveta.\""
+    },
+    {
+      "id": "int-ana",
+      "code": "INT-02",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Ana Leal",
+      "subtitle": "Subchef · 11/10/2024 · 23:40",
+      "body": "> \"Normalmente eu finalizo o risoto. Mas para a mesa 7 o chef disse: 'faz a base e deixa na minha estação, esse eu termino'.\"\n\n> \"Às 20h25 deixei a base lá. Depois fiquei no peixe das mesas 3 e 9.\""
+    },
+    {
+      "id": "int-paulo",
+      "code": "INT-03",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Paulo Gouveia",
+      "subtitle": "Marido · 12/10/2024 · 10:00",
+      "body": "> \"Ela comeu umas garfadas e começou a coçar o pescoço. Corri na chapelaria e o casaco estava lá, mas a caneta não.\"\n\n> \"Eu não saí da mesa antes disso.\""
+    },
+    {
+      "id": "kds",
+      "code": "DOC-03",
+      "group": "registro",
+      "icon": "papers",
+      "title": "Tela da cozinha (pedidos)",
+      "subtitle": "Sistema de pedidos · 11/10/2024",
+      "body": "| Hora | Mesa | Etapa | Usuário |\n| --- | --- | --- | --- |\n| 20:10 | 7 | Pedido: risoto de cogumelos · **ALERGIA AMENDOIM** | garçom |\n| 20:25 | 7 | Base pronta | Ana |\n| 20:32 | 3 | Peixe finalizado | Ana |\n| **20:33** | **7** | **Risoto finalizado (molho)** | **Sandro** |\n| 20:34 | 9 | Peixe finalizado | Ana |\n| 20:36 | 7 | Servido | Sandro |"
+    },
+    {
+      "id": "compras",
+      "code": "DOC-04",
+      "group": "registro",
+      "icon": "receipt",
+      "title": "Nota de compra",
+      "subtitle": "Mercado Oriental · 03/10/2024",
+      "body": "1 óleo de amendoim torrado 250 ml · R$ 38,90\n\nPago no cartão: **Sandro Pacheco**, 03/10/2024, 16:40.\n\n> Nenhum fornecedor do Âmbar entrega óleo de amendoim."
+    },
+    {
+      "id": "processo",
+      "code": "DOC-05",
+      "group": "oficial",
+      "icon": "papers",
+      "title": "Processo de Teresa contra Sandro",
+      "subtitle": "Vara Cível · audiência em 18/10/2024",
+      "body": "Teresa cobra R$ 1,2 milhão investido no Âmbar e pede a penhora do restaurante.\n\n> Parecer do advogado de Sandro, 01/10: \"As chances de perdermos são altas. Se perdermos, o Âmbar vai a leilão.\"\n\n> Se a autora morrer, o processo é suspenso até os herdeiros decidirem continuar."
+    },
+    {
+      "id": "alibis",
+      "code": "DOC-06",
+      "group": "registro",
+      "icon": "receipt",
+      "title": "Álibis conferidos",
+      "subtitle": "Câmeras do salão e da cozinha",
+      "body": "### Ana Leal\nA câmera da cozinha mostra Ana na estação do peixe das **20:26 às 20:40**, sem ir à estação do chef. A tela de pedidos confirma os pratos das 20:32 e 20:34.\n\n### Paulo Gouveia\nA câmera do salão mostra Paulo sentado na mesa 7 das **20:05 às 20:42**, quando se levanta e corre para a chapelaria."
+    }
+  ],
+  "timeline": [
+    {
+      "at": "2024-10-03T16:40",
+      "type": "registro",
+      "text": "Sandro compra óleo de amendoim torrado.",
+      "sources": [
+        "DOC-04"
+      ],
+      "people": [
+        "sandro"
+      ]
+    },
+    {
+      "at": "2024-10-11T20:05",
+      "type": "registro",
+      "text": "Teresa e Paulo sentam-se na mesa 7. Os casacos ficam na chapelaria.",
+      "sources": [
+        "DOC-06"
+      ],
+      "people": [
+        "vitima",
+        "paulo"
+      ]
+    },
+    {
+      "at": "2024-10-11T20:10",
+      "type": "registro",
+      "text": "Pedido da mesa 7 com \"ALERGIA AMENDOIM\".",
+      "sources": [
+        "DOC-03"
+      ],
+      "people": [
+        "vitima"
+      ]
+    },
+    {
+      "at": "2024-10-11T20:14",
+      "type": "documento",
+      "text": "Sandro entra na chapelaria e mexe nos casacos.",
+      "sources": [
+        "C1"
+      ],
+      "people": [
+        "sandro"
+      ]
+    },
+    {
+      "at": "2024-10-11T20:25",
+      "type": "registro",
+      "text": "Ana deixa a base do risoto na estação do chef.",
+      "sources": [
+        "DOC-03",
+        "INT-02"
+      ],
+      "people": [
+        "ana"
+      ]
+    },
+    {
+      "at": "2024-10-11T20:33",
+      "type": "registro",
+      "text": "Sandro finaliza o molho do risoto da mesa 7.",
+      "sources": [
+        "DOC-03"
+      ],
+      "people": [
+        "sandro"
+      ]
+    },
+    {
+      "at": "2024-10-11T20:36",
+      "type": "registro",
+      "text": "Sandro serve o prato pessoalmente.",
+      "sources": [
+        "DOC-03"
+      ],
+      "people": [
+        "sandro",
+        "vitima"
+      ]
+    },
+    {
+      "at": "2024-10-11T20:42",
+      "type": "registro",
+      "text": "Paulo corre à chapelaria: a caneta sumiu.",
+      "sources": [
+        "DOC-06",
+        "INT-03"
+      ],
+      "people": [
+        "paulo"
+      ]
+    },
+    {
+      "at": "2024-10-11T20:44",
+      "type": "registro",
+      "text": "O restaurante chama a emergência.",
+      "sources": [
+        "DOC-01"
+      ],
+      "people": []
+    },
+    {
+      "at": "2024-10-11T20:52",
+      "type": "registro",
+      "text": "Morte constatada.",
+      "sources": [
+        "DOC-01"
+      ],
+      "people": [
+        "vitima"
+      ]
+    }
+  ],
+  "timelineFilters": [
+    {
+      "id": "jantar",
+      "label": "O jantar",
+      "from": "2024-10-11T20:00",
+      "to": "2024-10-11T21:00"
+    },
+    {
+      "id": "prato",
+      "label": "20:20 – 20:40",
+      "from": "2024-10-11T20:20",
+      "to": "2024-10-11T20:40"
+    }
+  ],
+  "reflection": [
+    "O amendoim estava na base ou no molho? Quem fez cada parte?",
+    "Por que o chef finalizaria pessoalmente um prato que nunca finaliza?",
+    "Quem tirou a caneta de adrenalina do casaco, e quando?",
+    "O que o chef perderia na audiência da semana seguinte?"
+  ],
+  "accusation": {
+    "whoPrompt": "Quem pôs amendoim no prato?",
+    "who": [
+      {
+        "key": "sandro",
+        "label": "Sandro Pacheco",
+        "personId": "sandro"
+      },
+      {
+        "key": "ana",
+        "label": "Ana Leal",
+        "personId": "ana"
+      },
+      {
+        "key": "paulo",
+        "label": "Paulo Gouveia",
+        "personId": "paulo"
+      },
+      {
+        "key": "erro",
+        "label": "Ninguém: foi um erro da cozinha"
+      }
+    ],
+    "motivePrompt": "Por quê?",
+    "motive": [
+      {
+        "key": "m-processo",
+        "label": "Não perder o restaurante na audiência"
+      },
+      {
+        "key": "m-seguro",
+        "label": "Receber o seguro de vida"
+      },
+      {
+        "key": "m-culpa",
+        "label": "Ficar com o cargo do chef"
+      },
+      {
+        "key": "m-critica",
+        "label": "Vingar uma crítica ruim"
+      }
+    ],
+    "timePrompt": "Quando o amendoim foi posto no prato?",
+    "time": [
+      {
+        "key": "t-2025",
+        "label": "Às 20:25, na base do risoto"
+      },
+      {
+        "key": "t-2033",
+        "label": "Às 20:33, no molho de finalização"
+      },
+      {
+        "key": "t-2036",
+        "label": "Às 20:36, já na mesa"
+      },
+      {
+        "key": "t-2014",
+        "label": "Às 20:14, antes de o prato começar"
+      }
+    ],
+    "evidencePrompt": "Que provas sustentam a sua acusação?",
+    "evidence": {
+      "min": 2,
+      "max": 6,
+      "options": [
+        {
+          "key": "e-molho",
+          "label": "Amendoim só no molho de finalização, não na base"
+        },
+        {
+          "key": "e-kds",
+          "label": "Tela de pedidos: Sandro finalizou o risoto às 20:33"
+        },
+        {
+          "key": "e-ordem",
+          "label": "Sandro mandou Ana deixar a base na estação dele"
+        },
+        {
+          "key": "e-oleo",
+          "label": "Óleo de amendoim na gaveta do chef"
+        },
+        {
+          "key": "e-nota",
+          "label": "Nota da compra do óleo no cartão de Sandro"
+        },
+        {
+          "key": "e-caneta",
+          "label": "A caneta de adrenalina no dólmã de Sandro"
+        },
+        {
+          "key": "e-chapelaria",
+          "label": "Câmera: Sandro na chapelaria às 20:14"
+        },
+        {
+          "key": "e-processo",
+          "label": "Processo que podia levar o restaurante a leilão"
+        },
+        {
+          "key": "e-cam-ana",
+          "label": "Câmera da cozinha com Ana no peixe das 20:26 às 20:40"
+        },
+        {
+          "key": "e-cam-paulo",
+          "label": "Câmera do salão com Paulo na mesa até 20:42"
+        },
+        {
+          "key": "e-seguro",
+          "label": "Paulo é o beneficiário do seguro"
+        },
+        {
+          "key": "e-base",
+          "label": "Ana fez a base do risoto"
+        }
+      ]
+    }
+  }
+}

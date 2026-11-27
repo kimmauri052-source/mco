@@ -1,0 +1,31 @@
+{
+  "palette": { "top": "#3a2a1a", "bottom": "#140e08", "floor": "#4a3426", "light": "#ffe0b0" },
+  "cover": [
+    { "type": "table", "x": 50, "y": 70, "s": 1.1 },
+    { "type": "plate", "x": 50, "y": 62, "s": 1 },
+    { "type": "glass", "x": 64, "y": 60, "s": 0.8 },
+    { "type": "lamp", "x": 50, "y": 12, "s": 0.6 }
+  ],
+  "scene": [
+    { "type": "table", "x": 30, "y": 72, "s": 1, "evidence": "ref-mesa" },
+    { "type": "plate", "x": 26, "y": 66, "s": 0.8, "evidence": "prato" },
+    { "type": "glass", "x": 38, "y": 64, "s": 0.6 },
+    { "type": "desk", "x": 66, "y": 70, "s": 0.9 },
+    { "type": "bottle", "x": 62, "y": 62, "s": 0.6, "color": "#c9a040", "evidence": "oleo" },
+    { "type": "bag", "x": 74, "y": 36, "s": 0.8, "color": "#ece8e0", "evidence": "dolma" },
+    { "type": "door", "x": 92, "y": 56, "s": 0.85, "evidence": "ref-porta" },
+    { "type": "lamp", "x": 30, "y": 8, "s": 0.6 }
+  ],
+  "portraits": {
+    "vitima": { "skin": "#e6c3a6", "hair": "#2a1c12", "shirt": "#2a4a5a", "style": "bob", "bg": ["#3a2a1a", "#140e08"] },
+    "sandro": { "skin": "#d6a684", "hair": "#2a1c12", "shirt": "#ece8e0", "style": "short", "acc": "beard", "bg": ["#33302a", "#12110e"] },
+    "ana": { "skin": "#8e5c3e", "hair": "#1a120c", "shirt": "#ece8e0", "style": "bun", "bg": ["#2f3a30", "#101410"] },
+    "paulo": { "skin": "#e0bfa0", "hair": "#6a6560", "shirt": "#3a3a52", "style": "short", "acc": "glasses", "bg": ["#24343d", "#0d1418"] }
+  },
+  "evidence": {
+    "prato": { "kind": "prop", "prop": "plate", "s": 2.2, "caption": "Amendoim só no molho" },
+    "oleo": { "kind": "prop", "prop": "bottle", "s": 2.4, "color": "#c9a040", "caption": "Óleo de amendoim torrado · 250 ml" },
+    "dolma": { "kind": "paper", "lines": ["FARMÁCIA CENTRAL", "Adrenalina autoinjetável 0,3 mg", "Paciente: Teresa Gouveia", "(achada no dólmã de Sandro)"] },
+    "chapelaria": { "kind": "screen", "title": "CHAPELARIA · CAM 2 · 20:14–20:16", "lines": ["20:14 Sandro entra", "Mexe nos casacos da arara", "20:16 sai, mão no bolso do dólmã", "Volta para a cozinha"] }
+  }
+}
