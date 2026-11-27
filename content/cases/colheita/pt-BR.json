@@ -1,0 +1,551 @@
+{
+  "slug": "colheita",
+  "number": 14,
+  "kind": "caso",
+  "status": "publicado",
+  "difficulty": "media",
+  "duration": [
+    20,
+    30
+  ],
+  "cover": "/cases/colheita/capa.svg",
+  "title": "Colheita",
+  "tagline": "A colhedora tem GPS, cartão de operador e memória. Só não tem testemunhas.",
+  "intro": {
+    "whatHappened": "Na segunda de manhã, no auge da colheita, o dono da Fazenda Boa Vista foi encontrado morto entre os pés de café do talhão 14, atingido pela colhedora. Parecia um acidente do turno das seis. Mas a máquina tinha saído antes disso.",
+    "mission": "Descobrir quem matou o fazendeiro, por quê e a que horas."
+  },
+  "briefing": {
+    "agency": "Delegacia de Vila Real do Norte (fictícia)",
+    "caseNumber": "IP 0611/2024",
+    "date": "Segunda-feira, 10 de junho de 2024",
+    "time": "06:30 — corpo encontrado",
+    "place": "Fazenda Boa Vista · talhão 14 · Estrada Velha, km 22",
+    "unit": "Delegacia de Homicídios · Del. Rosana Pires",
+    "headline": "Fazendeiro morto no cafezal",
+    "summary": "Augusto Mattos, 64 anos, foi encontrado por colhedores no talhão 14, com ferimentos compatíveis com a colhedora da fazenda. O turno oficial começa às 6h. O operador da máquina diz que só trabalhou nos talhões 10 a 12."
+  },
+  "victim": {
+    "name": "Augusto Mattos",
+    "age": 64,
+    "photo": "/cases/colheita/vitima.svg",
+    "facts": [
+      {
+        "label": "Ocupação",
+        "value": "Dono da Fazenda Boa Vista, de café."
+      },
+      {
+        "label": "Domingo",
+        "value": "Passou o dia contando as sacas do armazém."
+      },
+      {
+        "label": "Plano",
+        "value": "Ia à delegacia na segunda de manhã."
+      },
+      {
+        "label": "Família",
+        "value": "Viúvo. Uma filha, agrônoma."
+      }
+    ]
+  },
+  "people": [
+    {
+      "id": "josue",
+      "code": "INT-01",
+      "name": "Josué",
+      "fullName": "Josué Lima",
+      "age": 48,
+      "role": "Administrador da fazenda",
+      "photo": "/cases/colheita/josue.svg",
+      "statement": "Acordei às 5h50, como sempre, e fui liberar o turno das 6h. Não chego perto da colhedora, quem opera é o Zeca.",
+      "relation": "Administra a fazenda há doze anos. Cuida do armazém e das vendas.",
+      "motive": "O patrão contou as sacas no domingo e ia à delegacia na segunda.",
+      "facts": [
+        "Cuida do armazém.",
+        "Tem o cartão mestre das máquinas.",
+        "Diz que acordou às 5h50."
+      ],
+      "docIds": [
+        "int-josue",
+        "telemetria",
+        "cartoes",
+        "mensagens",
+        "inventario"
+      ]
+    },
+    {
+      "id": "camila",
+      "code": "INT-02",
+      "name": "Camila",
+      "fullName": "Camila Mattos",
+      "age": 33,
+      "role": "Filha da vítima, agrônoma",
+      "photo": "/cases/colheita/camila.svg",
+      "statement": "Eu estava no leilão da cooperativa, em Três Pontes. Meu pai me ligou no domingo à noite dizendo que estavam roubando café.",
+      "relation": "Filha única e herdeira. Queria vender parte da fazenda.",
+      "motive": "Herdeira, e discutia com o pai sobre vender as terras.",
+      "facts": [
+        "Herdeira.",
+        "Queria vender parte da fazenda.",
+        "Diz que dormiu em outra cidade."
+      ],
+      "docIds": [
+        "int-camila",
+        "alibis"
+      ]
+    },
+    {
+      "id": "zeca",
+      "code": "INT-03",
+      "name": "Zeca",
+      "fullName": "José Carlos Moura",
+      "age": 55,
+      "role": "Operador da colhedora",
+      "photo": "/cases/colheita/zeca.svg",
+      "statement": "Peguei a máquina às 6h, no galpão. Ela estava molhada, achei estranho. Fui para os talhões 10, 11 e 12. No 14 eu nem entrei.",
+      "relation": "Opera a colhedora há oito anos.",
+      "motive": "É o operador da máquina que atingiu a vítima.",
+      "facts": [
+        "Opera a colhedora.",
+        "Diz que começou às 6h.",
+        "Notou a máquina molhada."
+      ],
+      "docIds": [
+        "int-zeca",
+        "alibis"
+      ]
+    }
+  ],
+  "scene": {
+    "image": "/cases/colheita/cena.svg",
+    "caption": "Talhão 14 e galpão · 07:30 · Foto da perícia.",
+    "alt": "Ilustração do cafezal ao amanhecer: uma colhedora, pés de café, sacas empilhadas, um celular no chão e a porteira do talhão."
+  },
+  "evidence": [
+    {
+      "id": "colhedora",
+      "code": "EV-01",
+      "marker": "1",
+      "kind": "indicio",
+      "title": "A colhedora",
+      "location": "Galpão das máquinas",
+      "image": "/cases/colheita/ev-colhedora.svg",
+      "body": "A máquina **foi lavada com mangueira** antes do turno: estava molhada às 6h, quando Zeca a pegou. Mesmo assim, a perícia achou sangue da vítima no eixo dianteiro.",
+      "x": 52,
+      "y": 66
+    },
+    {
+      "id": "sacas",
+      "code": "EV-02",
+      "marker": "2",
+      "kind": "indicio",
+      "title": "Sacas sem lacre",
+      "location": "Caçamba da picape da administração",
+      "image": "/cases/colheita/ev-sacas.svg",
+      "body": "Vinte sacas de café **sem o lacre da fazenda**, na picape que só Josué dirige. Os números de lote não aparecem no livro do armazém.",
+      "x": 78,
+      "y": 80
+    },
+    {
+      "id": "celular",
+      "code": "EV-03",
+      "marker": "3",
+      "kind": "indicio",
+      "title": "Celular da vítima",
+      "location": "Entre os pés de café, talhão 14",
+      "image": "/cases/colheita/ev-celular.svg",
+      "body": "Lanterna ainda ligada. Última mensagem, às 04:50, de Josué: **\"Seu Augusto, tem gente no talhão 14 levando café. Vem ver, estou indo.\"**",
+      "x": 26,
+      "y": 88
+    },
+    {
+      "id": "ref-cafe",
+      "code": "EV-04",
+      "marker": "A",
+      "kind": "referencia",
+      "title": "Pés de café",
+      "location": "Talhão 14",
+      "body": "Ainda não colhidos. A máquina só passaria aqui na quarta.",
+      "x": 12,
+      "y": 54
+    },
+    {
+      "id": "ref-porteira",
+      "code": "EV-05",
+      "marker": "B",
+      "kind": "referencia",
+      "title": "Porteira do talhão 14",
+      "location": "Estrada interna",
+      "body": "Aberta. Ninguém viu quem a abriu.",
+      "x": 88,
+      "y": 64
+    },
+    {
+      "id": "galpao",
+      "code": "C1",
+      "marker": "C1",
+      "kind": "midia",
+      "title": "Câmera do galpão",
+      "location": "Galpão das máquinas · 05:04 a 05:40",
+      "image": "/cases/colheita/ev-galpao.svg",
+      "body": "Imagem escura, com infravermelho. **05:04**: um homem de boné e lanterna entra no galpão. **05:07**: a colhedora sai. **05:21**: volta. **05:24 a 05:38**: o mesmo homem lava a máquina com a mangueira. A altura e o boné batem com Josué."
+    }
+  ],
+  "documents": [
+    {
+      "id": "relatorio",
+      "code": "DOC-01",
+      "group": "oficial",
+      "icon": "report",
+      "title": "Relatório de ocorrência",
+      "subtitle": "Delegacia de Homicídios · 10/06/2024",
+      "body": "### Comunicação\nColhedores manuais acharam o corpo às **06:30** e avisaram o administrador, que chamou a polícia às 06:42.\n\n### Local\nCorpo entre as fileiras do talhão 14, com marcas de pneu da colhedora. Celular da vítima com a lanterna ligada. Porteira aberta.\n\n### Máquina\nA única colhedora da fazenda estava nos talhões 10 a 12 desde as 6h, operada por Zeca."
+    },
+    {
+      "id": "laudo",
+      "code": "DOC-02",
+      "group": "oficial",
+      "icon": "lab",
+      "title": "Laudo do IML",
+      "subtitle": "Instituto Médico Legal · 11/06/2024",
+      "body": "### Causa da morte\nTraumatismos múltiplos compatíveis com a colhedora.\n\n### Hora provável\nEntre **04:45 e 05:45**. O corpo já estava frio às 06:30.\n\n### Observação\nNão há sinais de que a vítima tenha tentado fugir: ela estava de costas para a máquina."
+    },
+    {
+      "id": "int-josue",
+      "code": "INT-01",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Josué Lima",
+      "subtitle": "Administrador · 10/06/2024 · 09:00",
+      "body": "> \"Às 4h50? Eu estava dormindo. Alguém pegou o meu celular.\"\n\n> \"O cartão mestre fica comigo, mas qualquer um entra na sede.\"\n\n> \"As sacas na picape eram para a cooperativa.\""
+    },
+    {
+      "id": "int-camila",
+      "code": "INT-02",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Camila Mattos",
+      "subtitle": "Filha · 10/06/2024 · 13:00",
+      "body": "> \"No domingo às 22h meu pai ligou. Disse que faltavam 600 sacas e que ia à delegacia cedo. Disse: 'acho que é o Josué'.\"\n\n> \"Eu dormi no hotel da cooperativa, em Três Pontes, a duas horas daqui.\""
+    },
+    {
+      "id": "int-zeca",
+      "code": "INT-03",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de José Carlos Moura",
+      "subtitle": "Operador · 10/06/2024 · 10:30",
+      "body": "> \"Cheguei no ônibus dos colhedores, às 5h50. Passei o meu cartão às 6h.\"\n\n> \"A máquina estava molhada e o tanque, mais vazio que no sábado.\""
+    },
+    {
+      "id": "telemetria",
+      "code": "DOC-03",
+      "group": "registro",
+      "icon": "papers",
+      "title": "Telemetria da colhedora",
+      "subtitle": "GPS e motor · segunda 10/06",
+      "body": "| Hora | Evento | Cartão | Local |\n| --- | --- | --- | --- |\n| **05:07** | **Motor ligado** | **Mestre (administração)** | Galpão |\n| 05:10 | 3 km/h | Mestre | **Talhão 14, fileira 22** |\n| 05:12 | Parada | Mestre | Talhão 14 |\n| 05:21 | Motor desligado | Mestre | Galpão |\n| 06:00 | Motor ligado | Zeca | Galpão |\n| 06:08 – 08:00 | Colheita | Zeca | Talhões 10, 11 e 12 |"
+    },
+    {
+      "id": "cartoes",
+      "code": "DOC-04",
+      "group": "registro",
+      "icon": "alarm",
+      "title": "Cartões das máquinas",
+      "subtitle": "Cadastro da fazenda",
+      "body": "| Cartão | Titular | Liga quais máquinas |\n| --- | --- | --- |\n| Mestre | **Josué Lima (administração)** | Todas |\n| 07 | José Carlos Moura | Colhedora |\n| 11 | Diarista | Trator 2 |\n\nO cartão mestre estava no bolso da jaqueta de Josué às 08:00."
+    },
+    {
+      "id": "mensagens",
+      "code": "DOC-05",
+      "group": "registro",
+      "icon": "message",
+      "title": "Mensagens",
+      "subtitle": "Celulares de Augusto e Josué",
+      "body": "### Augusto para Camila, domingo 22:04\n> \"Faltam 600 sacas no armazém. Amanhã cedo vou à delegacia. Desconfio do Josué.\"\n\n### Josué para Augusto, segunda 04:50\n> \"Seu Augusto, tem gente no talhão 14 levando café. Vem ver, estou indo.\"\n\nO celular de Josué foi desbloqueado com a digital dele às 04:49."
+    },
+    {
+      "id": "inventario",
+      "code": "DOC-06",
+      "group": "oficial",
+      "icon": "papers",
+      "title": "Contagem do armazém",
+      "subtitle": "Feita por Augusto · domingo 09/06",
+      "body": "| | Sacas |\n| --- | --- |\n| No livro do armazém | 3.400 |\n| Contadas no domingo | 2.800 |\n| **Faltando** | **600 (cerca de R$ 840 mil)** |\n\n> Uma corretora de Três Pontes comprou 580 sacas \"sem nota\" de Josué Lima entre março e maio."
+    },
+    {
+      "id": "alibis",
+      "code": "DOC-07",
+      "group": "registro",
+      "icon": "receipt",
+      "title": "Álibis conferidos",
+      "subtitle": "Hotel · ônibus dos colhedores",
+      "body": "### Camila Mattos\nHotel da cooperativa em Três Pontes: cartão do quarto usado às **23:40** e às **06:50**. Câmera do corredor sem saídas no meio. A cidade fica a duas horas da fazenda.\n\n### José Carlos Moura\nO motorista do ônibus dos colhedores pegou Zeca na vila, a 8 km, às **05:25**. Chegaram à fazenda às 05:50. A vizinha o viu sair de casa às 05:15."
+    }
+  ],
+  "timeline": [
+    {
+      "at": "2024-06-09T22:04",
+      "type": "documento",
+      "text": "Augusto escreve à filha: faltam 600 sacas, desconfia de Josué.",
+      "sources": [
+        "DOC-05"
+      ],
+      "people": [
+        "vitima",
+        "camila"
+      ]
+    },
+    {
+      "at": "2024-06-09T23:40",
+      "type": "registro",
+      "text": "Camila entra no quarto do hotel em Três Pontes.",
+      "sources": [
+        "DOC-07"
+      ],
+      "people": [
+        "camila"
+      ]
+    },
+    {
+      "at": "2024-06-10T04:50",
+      "type": "documento",
+      "text": "Josué chama Augusto ao talhão 14.",
+      "sources": [
+        "DOC-05"
+      ],
+      "people": [
+        "josue",
+        "vitima"
+      ]
+    },
+    {
+      "at": "2024-06-10T05:04",
+      "type": "documento",
+      "text": "Homem de boné entra no galpão das máquinas.",
+      "sources": [
+        "C1"
+      ],
+      "people": [
+        "josue"
+      ]
+    },
+    {
+      "at": "2024-06-10T05:07",
+      "type": "registro",
+      "text": "Colhedora ligada com o cartão mestre.",
+      "sources": [
+        "DOC-03",
+        "DOC-04"
+      ],
+      "people": [
+        "josue"
+      ]
+    },
+    {
+      "at": "2024-06-10T05:10",
+      "type": "registro",
+      "text": "Colhedora no talhão 14, fileira 22.",
+      "sources": [
+        "DOC-03"
+      ],
+      "people": [
+        "josue",
+        "vitima"
+      ]
+    },
+    {
+      "at": "2024-06-10T05:21",
+      "type": "registro",
+      "text": "Colhedora volta ao galpão.",
+      "sources": [
+        "DOC-03",
+        "C1"
+      ],
+      "people": [
+        "josue"
+      ]
+    },
+    {
+      "at": "2024-06-10T05:24",
+      "type": "documento",
+      "text": "A máquina é lavada com mangueira.",
+      "sources": [
+        "C1"
+      ],
+      "people": [
+        "josue"
+      ]
+    },
+    {
+      "at": "2024-06-10T05:25",
+      "type": "registro",
+      "text": "Zeca embarca no ônibus, na vila.",
+      "sources": [
+        "DOC-07"
+      ],
+      "people": [
+        "zeca"
+      ]
+    },
+    {
+      "at": "2024-06-10T06:00",
+      "type": "registro",
+      "text": "Zeca liga a colhedora com o cartão dele.",
+      "sources": [
+        "DOC-03"
+      ],
+      "people": [
+        "zeca"
+      ]
+    },
+    {
+      "at": "2024-06-10T06:30",
+      "type": "registro",
+      "text": "Colhedores encontram o corpo.",
+      "sources": [
+        "DOC-01"
+      ],
+      "people": [
+        "vitima"
+      ]
+    }
+  ],
+  "timelineFilters": [
+    {
+      "id": "madrugada",
+      "label": "Madrugada",
+      "from": "2024-06-10T04:30",
+      "to": "2024-06-10T06:40"
+    },
+    {
+      "id": "antes",
+      "label": "Antes do turno",
+      "from": "2024-06-10T04:45",
+      "to": "2024-06-10T06:00"
+    }
+  ],
+  "reflection": [
+    "A colhedora só trabalhou depois das 6h?",
+    "Que cartão ligou a máquina antes do turno, e quem o tinha?",
+    "Por que Augusto foi ao talhão 14 de madrugada?",
+    "O que Augusto ia contar à polícia na segunda?"
+  ],
+  "accusation": {
+    "whoPrompt": "Quem matou Augusto Mattos?",
+    "who": [
+      {
+        "key": "josue",
+        "label": "Josué Lima",
+        "personId": "josue"
+      },
+      {
+        "key": "camila",
+        "label": "Camila Mattos",
+        "personId": "camila"
+      },
+      {
+        "key": "zeca",
+        "label": "José Carlos Moura",
+        "personId": "zeca"
+      },
+      {
+        "key": "acidente",
+        "label": "Ninguém: foi um acidente de trabalho"
+      }
+    ],
+    "motivePrompt": "Por quê?",
+    "motive": [
+      {
+        "key": "m-sacas",
+        "label": "Impedir a denúncia do desvio de 600 sacas"
+      },
+      {
+        "key": "m-heranca",
+        "label": "Herdar a fazenda e vendê-la"
+      },
+      {
+        "key": "m-salario",
+        "label": "Uma briga por salário"
+      },
+      {
+        "key": "m-ladroes",
+        "label": "Ladrões de café surpreendidos no talhão"
+      }
+    ],
+    "timePrompt": "Quando Augusto foi morto?",
+    "time": [
+      {
+        "key": "t-0450",
+        "label": "Às 04:50, na hora da mensagem"
+      },
+      {
+        "key": "t-0510",
+        "label": "Às 05:10, antes do turno"
+      },
+      {
+        "key": "t-0600",
+        "label": "Às 06:00, no início do turno"
+      },
+      {
+        "key": "t-0630",
+        "label": "Pouco antes das 06:30"
+      }
+    ],
+    "evidencePrompt": "Que provas sustentam a sua acusação?",
+    "evidence": {
+      "min": 2,
+      "max": 6,
+      "options": [
+        {
+          "key": "e-telemetria",
+          "label": "Telemetria: colhedora no talhão 14 às 05:10"
+        },
+        {
+          "key": "e-mestre",
+          "label": "Máquina ligada com o cartão mestre, de Josué"
+        },
+        {
+          "key": "e-msg",
+          "label": "Mensagem de Josué às 04:50 chamando Augusto ao talhão 14"
+        },
+        {
+          "key": "e-digital",
+          "label": "Celular de Josué desbloqueado com a digital dele às 04:49"
+        },
+        {
+          "key": "e-galpao",
+          "label": "Câmera do galpão: máquina sai às 05:07 e é lavada às 05:24"
+        },
+        {
+          "key": "e-sacas",
+          "label": "Sacas sem lacre na picape de Josué"
+        },
+        {
+          "key": "e-inventario",
+          "label": "Contagem: faltam 600 sacas, vendidas sem nota por Josué"
+        },
+        {
+          "key": "e-ligacao",
+          "label": "\"Desconfio do Josué\": mensagem de Augusto à filha"
+        },
+        {
+          "key": "e-hotel",
+          "label": "Cartão do hotel de Camila às 23:40 e 06:50"
+        },
+        {
+          "key": "e-onibus",
+          "label": "Zeca no ônibus às 05:25, a 8 km"
+        },
+        {
+          "key": "e-operador",
+          "label": "Zeca é o operador da colhedora"
+        },
+        {
+          "key": "e-venda",
+          "label": "Camila queria vender parte da fazenda"
+        }
+      ]
+    }
+  }
+}

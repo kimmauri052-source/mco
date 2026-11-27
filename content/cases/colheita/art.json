@@ -1,0 +1,28 @@
+{
+  "palette": { "top": "#5a3a3a", "bottom": "#1a1418", "floor": "#4a3a24", "light": "#ffc890" },
+  "cover": [
+    { "type": "machine", "x": 50, "y": 66, "s": 1 },
+    { "type": "tree", "x": 18, "y": 60, "s": 0.7 },
+    { "type": "tree", "x": 82, "y": 60, "s": 0.7 }
+  ],
+  "scene": [
+    { "type": "tree", "x": 12, "y": 54, "s": 0.8, "color": "#2f5a2a", "evidence": "ref-cafe" },
+    { "type": "tree", "x": 28, "y": 56, "s": 0.7, "color": "#2f5a2a" },
+    { "type": "machine", "x": 52, "y": 66, "s": 0.9, "evidence": "colhedora" },
+    { "type": "sacks", "x": 78, "y": 80, "s": 0.7, "evidence": "sacas" },
+    { "type": "phone", "x": 26, "y": 88, "s": 0.5, "evidence": "celular" },
+    { "type": "fence", "x": 88, "y": 64, "s": 0.35, "evidence": "ref-porteira" }
+  ],
+  "portraits": {
+    "vitima": { "skin": "#c99a76", "hair": "#d9d4cc", "shirt": "#6a5a3a", "style": "short", "acc": "cap", "capColor": "#d8c8a0", "bg": ["#5a3a3a", "#1a1418"] },
+    "josue": { "skin": "#a8714d", "hair": "#2a1c12", "shirt": "#3a4a3a", "style": "short", "acc": "cap", "capColor": "#1a2a1a", "bg": ["#2c3a30", "#0f1610"] },
+    "camila": { "skin": "#c99a76", "hair": "#3a2a1a", "shirt": "#7a8a5a", "style": "long", "bg": ["#3a3a2a", "#14140e"] },
+    "zeca": { "skin": "#7a4a30", "hair": "#8a8580", "shirt": "#8a5a2a", "style": "bald", "acc": "beard", "bg": ["#33302a", "#12110e"] }
+  },
+  "evidence": {
+    "colhedora": { "kind": "prop", "prop": "machine", "s": 1.6, "caption": "Lavada antes do turno · sangue no eixo" },
+    "sacas": { "kind": "prop", "prop": "sacks", "s": 1.8, "caption": "20 sacas sem lacre · lotes fora do livro" },
+    "celular": { "kind": "screen", "title": "Josué · 04:50", "lines": ["Seu Augusto, tem gente no", "talhão 14 levando café.", "Vem ver, estou indo.", "(lanterna ligada)"] },
+    "galpao": { "kind": "screen", "title": "GALPÃO · IR · 05:04–05:38", "lines": ["05:04 homem de boné entra", "05:07 colhedora sai", "05:21 colhedora volta", "05:24 lavagem com mangueira"] }
+  }
+}

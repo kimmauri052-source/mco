@@ -1,0 +1,22 @@
+{
+  "who": "josue",
+  "motive": "m-sacas",
+  "time": "t-0510",
+  "evidence": {
+    "key": ["e-telemetria", "e-mestre", "e-msg", "e-digital", "e-galpao", "e-sacas", "e-inventario", "e-ligacao", "e-hotel", "e-onibus"],
+    "minKey": 3,
+    "wrong": ["e-operador", "e-venda"]
+  },
+  "resolution": {
+    "pt-BR": {
+      "title": "A máquina trabalhou antes do turno",
+      "body": "Josué Lima vendia café da fazenda sem nota: 600 sacas, cerca de R$ 840 mil. No domingo, Augusto contou o armazém, achou a falta e avisou a filha que iria à delegacia na segunda cedo.\n\nÀs 04:49, Josué desbloqueou o próprio celular com a digital e, às 04:50, chamou o patrão ao talhão 14 com a história de ladrões de café. Às 05:04 entrou no galpão, e às 05:07 ligou a colhedora com o cartão mestre, que só ele tinha. Às 05:10 a máquina estava no talhão 14, fileira 22, onde Augusto, de costas e com a lanterna do celular acesa, procurava os ladrões.\n\nÀs 05:21 a colhedora voltou ao galpão, e Josué a lavou com a mangueira. Às 6h, Zeca pegou a máquina molhada e foi para os talhões 10 a 12, sem saber de nada. Quando o corpo foi achado, parecia um acidente do turno.\n\nCamila estava num hotel a duas horas dali. Zeca só chegou à fazenda às 05:50, no ônibus dos colhedores.",
+      "perQuestion": {
+        "who": "Josué: a mensagem saiu do celular dele, desbloqueado pela digital, e a máquina foi ligada com o cartão mestre dele.",
+        "motive": "Impedir que Augusto denunciasse o desvio de 600 sacas na delegacia na segunda de manhã.",
+        "time": "Às 05:10, quando a telemetria põe a colhedora no talhão 14, quase uma hora antes do turno oficial.",
+        "evidence": "A telemetria, o cartão mestre e a mensagem das 04:50. O hotel e o ônibus tiram Camila e Zeca."
+      }
+    }
+  }
+}
