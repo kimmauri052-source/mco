@@ -1,0 +1,28 @@
+{
+  "palette": { "top": "#4a3a2a", "bottom": "#1c140d", "floor": "#5a4a3a", "light": "#ffe2b0" },
+  "cover": [
+    { "type": "safe", "x": 50, "y": 62, "s": 1.1 },
+    { "type": "ticket", "x": 62, "y": 36, "s": 1.2 }
+  ],
+  "scene": [
+    { "type": "shelf", "x": 22, "y": 40, "s": 1.1 },
+    { "type": "table", "x": 55, "y": 70, "s": 1.1 },
+    { "type": "safe", "x": 70, "y": 80, "s": 0.8, "evidence": "cofre" },
+    { "type": "paper", "x": 50, "y": 28, "s": 0.7, "evidence": "lista" },
+    { "type": "footprints", "x": 20, "y": 86, "s": 0.9, "evidence": "pegadas" },
+    { "type": "clock", "x": 76, "y": 22, "s": 0.8, "evidence": "ref-ponto" },
+    { "type": "door", "x": 92, "y": 56, "s": 0.85, "evidence": "ref-porta" }
+  ],
+  "portraits": {
+    "vitima": { "skin": "#c99a76", "hair": "#8a8580", "shirt": "#a04a3a", "style": "bun", "bg": ["#4a3a2a", "#1c140d"] },
+    "rose": { "skin": "#d6a684", "hair": "#6b2a1a", "shirt": "#2f5a7a", "style": "long", "bg": ["#2f3a4a", "#10141a"] },
+    "nelson": { "skin": "#7a4a30", "hair": "#1a1410", "shirt": "#e6e2db", "style": "short", "acc": "cap", "capColor": "#f2efe8", "bg": ["#3a3a2a", "#14140e"] },
+    "katia": { "skin": "#c99a76", "hair": "#2a1c12", "shirt": "#4a6a3a", "style": "bob", "acc": "glasses", "bg": ["#2f3a30", "#101410"] }
+  },
+  "evidence": {
+    "cofre": { "kind": "prop", "prop": "safe", "s": 2, "caption": "Sem arrombamento · dinheiro intacto" },
+    "lista": { "kind": "paper", "hand": true, "lines": ["BOLÃO ESTRELA — 8 cotas", "Cida · Rose · Nelson · Bia", "Toninho · Dé · Juca · Marlene", "Rose: conferir na lotérica de fora"] },
+    "pegadas": { "kind": "prop", "prop": "footprints", "s": 2.2, "caption": "Farinha · tamanho 43" },
+    "foto": { "kind": "screen", "title": "Bolão Estrela · sáb 20:12", "lines": ["Cida: [foto do bilhete no cofre]", "Cida: Tá guardadinho!", "Bia: AAAAAA", "Rose: 🙏"] }
+  }
+}

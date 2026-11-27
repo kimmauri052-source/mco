@@ -1,0 +1,22 @@
+{
+  "who": "rose",
+  "motive": "m-premio",
+  "time": "t-2205",
+  "evidence": {
+    "key": ["e-senha3", "e-wifi", "e-msg", "e-passagem", "e-foto", "e-lista", "e-dinheiro", "e-ponto", "e-prova"],
+    "minKey": 3,
+    "wrong": ["e-pegadas", "e-dividas"]
+  },
+  "resolution": {
+    "pt-BR": {
+      "title": "Um bilhete ao portador é de quem estiver com ele",
+      "body": "Rosemeire Lima sabia que o bilhete da quina não tem nome: quem apresentar recebe o prêmio. Às 21:40 ela escreveu à prima: \"se o bilhete é do portador, é de quem estiver com ele\".\n\nÀs 20:12 o bilhete estava no cofre, como mostra a foto enviada ao grupo. Rose saiu às 20:31, mas o celular dela voltou ao Wi-Fi da padaria às 22:03. Às 22:05 o cofre foi aberto com a senha 3, a dela, e fechado dois minutos depois. Ela levou só o bilhete: o dinheiro do caixa ficou lá.\n\nÀs 22:14 escreveu \"Pronto\" e, às 22:20, comprou a passagem para sacar o prêmio em Curitiba, onde ninguém a conhecia.\n\nAs pegadas de farinha são de Nelson, que trabalha ali toda noite, mas ele só chegou às 22:55, depois da abertura, e nem tem senha. Kátia entregou a prova a 40 minutos dali às 22:28.",
+      "perQuestion": {
+        "who": "Rose: a senha usada foi a dela, e o celular dela estava na padaria exatamente nessa hora.",
+        "motive": "O bilhete é ao portador. Com ele, Rose sacaria R$ 2,4 milhões sozinha, em vez de uma cota de R$ 301 mil.",
+        "time": "A única abertura entre a foto das 20:12 e a manhã de domingo foi às 22:05, com a padaria fechada e antes de Nelson chegar.",
+        "evidence": "Registro do cofre, Wi-Fi e as mensagens à prima. A foto das 20:12 fecha a janela de tempo."
+      }
+    }
+  }
+}

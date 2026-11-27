@@ -1,0 +1,542 @@
+{
+  "slug": "bilhete-premiado",
+  "number": 5,
+  "kind": "caso",
+  "status": "publicado",
+  "difficulty": "facil",
+  "duration": [
+    15,
+    25
+  ],
+  "cover": "/cases/bilhete-premiado/capa.svg",
+  "title": "Bilhete Premiado",
+  "tagline": "Oito sócios no bolão, um bilhete no cofre e, de manhã, nenhum dos dois.",
+  "intro": {
+    "whatHappened": "No sábado à noite, o bolão dos funcionários da Padaria Estrela acertou a quina: R$ 2,4 milhões, divididos por oito. O bilhete foi guardado no cofre da padaria. No domingo às 6h, a dona abriu o cofre para fotografar o bilhete de novo e ele não estava mais lá.",
+    "mission": "Descobrir quem tirou o bilhete do cofre, por quê e a que horas."
+  },
+  "briefing": {
+    "agency": "Delegacia de Vila Real do Norte (fictícia)",
+    "caseNumber": "BO 2210/2024",
+    "date": "Domingo, 9 de junho de 2024",
+    "time": "06:05 — sumiço comunicado",
+    "place": "Padaria Estrela · Rua do Comércio, 140, Vila Real do Norte",
+    "unit": "Delegacia de Furtos · Inv. Paulo Teles",
+    "headline": "Bilhete premiado some do cofre",
+    "summary": "Aparecida Moura, dona da Padaria Estrela, comunicou o furto do bilhete do bolão premiado no sorteio de sábado. O cofre não foi arrombado. Três pessoas têm senha própria do cofre."
+  },
+  "victim": {
+    "name": "Aparecida Moura",
+    "age": 61,
+    "photo": "/cases/bilhete-premiado/vitima.svg",
+    "facts": [
+      {
+        "label": "Ocupação",
+        "value": "Dona da Padaria Estrela há 22 anos."
+      },
+      {
+        "label": "O bolão",
+        "value": "Organiza o bolão semanal dos oito funcionários e guarda os bilhetes no cofre."
+      },
+      {
+        "label": "O cofre",
+        "value": "Eletrônico, com senhas individuais e registro de cada abertura."
+      },
+      {
+        "label": "Senhas",
+        "value": "Ela, a filha Kátia e a caixa Rose."
+      }
+    ]
+  },
+  "people": [
+    {
+      "id": "rose",
+      "code": "INT-01",
+      "name": "Rose",
+      "fullName": "Rosemeire Lima",
+      "age": 38,
+      "role": "Caixa da padaria",
+      "photo": "/cases/bilhete-premiado/rose.svg",
+      "statement": "Fechei o caixa, saí às 20h30 e fui para casa. Dormi cedo, estava morta de cansada.",
+      "relation": "Trabalha na padaria há oito anos. Ajuda a dona a organizar o bolão.",
+      "motive": "Com o bilhete na mão, poderia sacar o prêmio inteiro sozinha.",
+      "facts": [
+        "Tem senha própria do cofre.",
+        "Sabia exatamente onde o bilhete estava.",
+        "Diz que foi para casa às 20h30."
+      ],
+      "docIds": [
+        "int-rose",
+        "registro-cofre",
+        "wifi",
+        "mensagens"
+      ]
+    },
+    {
+      "id": "nelson",
+      "code": "INT-02",
+      "name": "Nelson",
+      "fullName": "Nelson Prado",
+      "age": 47,
+      "role": "Padeiro do turno da noite",
+      "photo": "/cases/bilhete-premiado/nelson.svg",
+      "statement": "Cheguei às 23h, como sempre, e fiquei sozinho até as 5h. Não mexi no cofre, nem sei a senha.",
+      "relation": "Padeiro há 15 anos. Passa a madrugada sozinho na padaria.",
+      "motive": "Passou a noite sozinho na padaria com o bilhete a poucos metros.",
+      "facts": [
+        "Estava na padaria a noite toda.",
+        "Não tem senha do cofre.",
+        "Deixou pegadas de farinha por toda a cozinha."
+      ],
+      "docIds": [
+        "int-nelson",
+        "alibis"
+      ]
+    },
+    {
+      "id": "katia",
+      "code": "INT-03",
+      "name": "Kátia",
+      "fullName": "Kátia Moura",
+      "age": 26,
+      "role": "Filha da dona, cuida das contas",
+      "photo": "/cases/bilhete-premiado/katia.svg",
+      "statement": "Eu estava fazendo prova na faculdade. Saí às 22h30 e fui para casa da minha namorada.",
+      "relation": "Filha de Aparecida. Cuida das contas da padaria.",
+      "motive": "A padaria tem dívidas, e ela é quem paga as contas.",
+      "facts": [
+        "Tem senha própria do cofre.",
+        "Não participa do bolão.",
+        "Diz que estava em prova até as 22h30."
+      ],
+      "docIds": [
+        "int-katia",
+        "alibis"
+      ]
+    }
+  ],
+  "scene": {
+    "image": "/cases/bilhete-premiado/cena.svg",
+    "caption": "Padaria Estrela · 06:30 de domingo · Foto da perícia.",
+    "alt": "Ilustração do fundo da padaria: um cofre baixo, uma prateleira, um balcão, um relógio de ponto na parede, a lista do bolão pregada e pegadas de farinha no chão."
+  },
+  "evidence": [
+    {
+      "id": "cofre",
+      "code": "EV-01",
+      "marker": "1",
+      "kind": "indicio",
+      "title": "O cofre",
+      "location": "Fundo da loja, sob o balcão",
+      "image": "/cases/bilhete-premiado/ev-cofre.svg",
+      "body": "Cofre eletrônico **sem nenhum sinal de arrombamento**. O envelope do bolão está lá, vazio. Os outros papéis e o dinheiro do caixa continuam no lugar.",
+      "x": 70,
+      "y": 80
+    },
+    {
+      "id": "lista",
+      "code": "EV-02",
+      "marker": "2",
+      "kind": "indicio",
+      "title": "Lista do bolão",
+      "location": "Parede ao lado do caixa",
+      "image": "/cases/bilhete-premiado/ev-lista.svg",
+      "body": "A lista com os oito participantes e as cotas. Ao lado do nome de Rose, alguém escreveu a lápis: **\"conferir na lotérica de fora\"**. A letra é igual à das anotações de Rose no caderno do caixa.",
+      "x": 50,
+      "y": 28
+    },
+    {
+      "id": "pegadas",
+      "code": "EV-03",
+      "marker": "3",
+      "kind": "indicio",
+      "title": "Pegadas de farinha",
+      "location": "Chão da cozinha até o balcão",
+      "image": "/cases/bilhete-premiado/ev-pegadas.svg",
+      "body": "Pegadas de farinha do **tamanho 43**, o do padeiro Nelson, entre o forno, o depósito e o balcão. O balcão fica a dois metros do cofre.",
+      "x": 20,
+      "y": 86
+    },
+    {
+      "id": "ref-ponto",
+      "code": "EV-04",
+      "marker": "A",
+      "kind": "referencia",
+      "title": "Relógio de ponto",
+      "location": "Parede da cozinha",
+      "body": "Registra a entrada e a saída de cada funcionário com o crachá.",
+      "x": 76,
+      "y": 22
+    },
+    {
+      "id": "ref-porta",
+      "code": "EV-05",
+      "marker": "B",
+      "kind": "referencia",
+      "title": "Porta dos fundos",
+      "location": "Saída da cozinha",
+      "body": "Fechadura comum. Todos os funcionários têm a chave.",
+      "x": 92,
+      "y": 56
+    },
+    {
+      "id": "foto",
+      "code": "C1",
+      "marker": "C1",
+      "kind": "midia",
+      "title": "Foto no grupo do bolão",
+      "location": "Grupo \"Bolão Estrela\" · sábado 20:12",
+      "image": "/cases/bilhete-premiado/ev-foto.svg",
+      "body": "Aparecida mandou ao grupo uma foto do bilhete dentro do cofre às 20:12, com a legenda \"Tá guardadinho!\". **O bilhete estava no cofre nessa hora.**"
+    }
+  ],
+  "documents": [
+    {
+      "id": "relatorio",
+      "code": "DOC-01",
+      "group": "oficial",
+      "icon": "report",
+      "title": "Boletim de ocorrência",
+      "subtitle": "Delegacia de Furtos · 09/06/2024",
+      "body": "### Comunicação\nÀs **06:05**, Aparecida Moura comunicou o sumiço do bilhete do bolão, premiado na quina de sábado.\n\n### Local\nCofre fechado, sem dano. O dinheiro do caixa (R$ 3.140) continua no cofre. Só o bilhete sumiu.\n\n### Senhas\nTrês senhas individuais: **senha 1, Aparecida**; **senha 2, Kátia**; **senha 3, Rose**."
+    },
+    {
+      "id": "sorteio",
+      "code": "DOC-02",
+      "group": "oficial",
+      "icon": "papers",
+      "title": "Resultado do sorteio",
+      "subtitle": "Concurso da quina · sábado 08/06/2024",
+      "body": "Sorteio realizado às **20:00**. O bilhete do bolão acertou os cinco números.\n\nPrêmio: **R$ 2.412.000**.\n\n> Bilhete ao portador: quem apresentar o bilhete na lotérica ou no banco recebe o prêmio. O prazo para sacar é de 90 dias."
+    },
+    {
+      "id": "int-rose",
+      "code": "INT-01",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Rosemeire Lima",
+      "subtitle": "Caixa · 09/06/2024 · 09:00",
+      "body": "> \"Vi o resultado pela TV, como todo mundo. A Cida guardou o bilhete e mandou a foto no grupo.\"\n\n> \"Fechei o caixa, saí às 20h30 e fui para casa. Não voltei.\"\n\n> \"A minha senha? Eu nunca passei para ninguém.\""
+    },
+    {
+      "id": "int-nelson",
+      "code": "INT-02",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Nelson Prado",
+      "subtitle": "Padeiro · 09/06/2024 · 10:00",
+      "body": "> \"Soube do prêmio pelo grupo, no ônibus. Cheguei às 23h, bati o ponto e fui para o forno.\"\n\n> \"Fiquei sozinho até as 5h. Ninguém entrou.\"\n\n> \"Senha do cofre eu não tenho. Nunca tive.\""
+    },
+    {
+      "id": "int-katia",
+      "code": "INT-03",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Kátia Moura",
+      "subtitle": "Filha da dona · 09/06/2024 · 11:00",
+      "body": "> \"Eu nem estou no bolão. Fiquei feliz pelo pessoal.\"\n\n> \"Tive prova de estatística das 19h às 22h30. Depois fui direto para a casa da minha namorada, do outro lado da cidade.\""
+    },
+    {
+      "id": "registro-cofre",
+      "code": "DOC-03",
+      "group": "registro",
+      "icon": "alarm",
+      "title": "Registro do cofre",
+      "subtitle": "Memória interna do cofre · 08 e 09/06",
+      "body": "| Dia | Hora | Evento | Senha |\n| --- | --- | --- | --- |\n| Sáb 08/06 | 07:00 | Aberto | 1 (Aparecida) |\n| Sáb 08/06 | 20:10 | Aberto | 1 (Aparecida) |\n| Sáb 08/06 | 20:13 | Fechado | 1 (Aparecida) |\n| **Sáb 08/06** | **22:05** | **Aberto** | **3 (Rose)** |\n| **Sáb 08/06** | **22:07** | **Fechado** | **3 (Rose)** |\n| Dom 09/06 | 06:00 | Aberto | 1 (Aparecida) |"
+    },
+    {
+      "id": "wifi",
+      "code": "DOC-04",
+      "group": "registro",
+      "icon": "phone",
+      "title": "Wi-Fi da padaria",
+      "subtitle": "Aparelhos conectados · roteador da loja",
+      "body": "| Aparelho | Conectou | Desconectou |\n| --- | --- | --- |\n| Celular de Rose | 06:50 | 20:31 |\n| **Celular de Rose** | **22:03** | **22:11** |\n| Celular de Nelson | 22:56 | 05:04 |\n\nO celular de Kátia não aparece no registro do sábado."
+    },
+    {
+      "id": "mensagens",
+      "code": "DOC-05",
+      "group": "registro",
+      "icon": "message",
+      "title": "Mensagens de Rose",
+      "subtitle": "Celular de Rosemeire Lima, apreendido",
+      "body": "### Para a prima, 21:40\n> \"Tô pensando numa coisa. Se o bilhete é do portador, é de quem estiver com ele.\"\n\n### Para a prima, 22:14\n> \"Pronto. Segunda cedo pego o ônibus para Curitiba e saco lá, ninguém me conhece.\"\n\n### Passagem comprada às 22:20\nÔnibus para Curitiba, segunda, 05:40."
+    },
+    {
+      "id": "alibis",
+      "code": "DOC-06",
+      "group": "registro",
+      "icon": "receipt",
+      "title": "Álibis conferidos",
+      "subtitle": "Ponto · bilhete de ônibus · faculdade",
+      "body": "### Nelson Prado\nCartão de transporte usado no **Terminal Norte às 22:31**, a 25 minutos da padaria. Ponto batido às **22:55**.\n\n### Kátia Moura\nLista de presença da prova assinada às **19:02** e na entrega às **22:28**. A faculdade fica a 40 minutos da padaria. Câmera do prédio da namorada mostra Kátia chegando às **23:10**."
+    }
+  ],
+  "timeline": [
+    {
+      "at": "2024-06-08T20:00",
+      "type": "documento",
+      "text": "Sorteio da quina: o bolão acerta.",
+      "sources": [
+        "DOC-02"
+      ],
+      "people": []
+    },
+    {
+      "at": "2024-06-08T20:10",
+      "type": "registro",
+      "text": "Aparecida abre o cofre e guarda o bilhete.",
+      "sources": [
+        "DOC-03"
+      ],
+      "people": [
+        "vitima"
+      ]
+    },
+    {
+      "at": "2024-06-08T20:12",
+      "type": "documento",
+      "text": "Foto do bilhete no cofre enviada ao grupo.",
+      "sources": [
+        "C1"
+      ],
+      "people": [
+        "vitima"
+      ]
+    },
+    {
+      "at": "2024-06-08T20:31",
+      "type": "registro",
+      "text": "O celular de Rose sai do Wi-Fi da padaria.",
+      "sources": [
+        "DOC-04"
+      ],
+      "people": [
+        "rose"
+      ]
+    },
+    {
+      "at": "2024-06-08T21:40",
+      "type": "documento",
+      "text": "Rose escreve à prima sobre o bilhete \"do portador\".",
+      "sources": [
+        "DOC-05"
+      ],
+      "people": [
+        "rose"
+      ]
+    },
+    {
+      "at": "2024-06-08T22:03",
+      "type": "registro",
+      "text": "O celular de Rose volta ao Wi-Fi da padaria.",
+      "sources": [
+        "DOC-04"
+      ],
+      "people": [
+        "rose"
+      ]
+    },
+    {
+      "at": "2024-06-08T22:05",
+      "type": "registro",
+      "text": "Cofre aberto com a senha 3.",
+      "sources": [
+        "DOC-03"
+      ],
+      "people": [
+        "rose"
+      ]
+    },
+    {
+      "at": "2024-06-08T22:14",
+      "type": "documento",
+      "text": "Rose: \"Pronto. Segunda cedo pego o ônibus para Curitiba.\"",
+      "sources": [
+        "DOC-05"
+      ],
+      "people": [
+        "rose"
+      ]
+    },
+    {
+      "at": "2024-06-08T22:28",
+      "type": "registro",
+      "text": "Kátia entrega a prova na faculdade.",
+      "sources": [
+        "DOC-06"
+      ],
+      "people": [
+        "katia"
+      ]
+    },
+    {
+      "at": "2024-06-08T22:31",
+      "type": "registro",
+      "text": "Nelson passa o cartão no Terminal Norte.",
+      "sources": [
+        "DOC-06"
+      ],
+      "people": [
+        "nelson"
+      ]
+    },
+    {
+      "at": "2024-06-08T22:55",
+      "type": "registro",
+      "text": "Nelson bate o ponto.",
+      "sources": [
+        "DOC-06"
+      ],
+      "people": [
+        "nelson"
+      ]
+    },
+    {
+      "at": "2024-06-09T06:00",
+      "type": "registro",
+      "text": "Aparecida abre o cofre: o bilhete sumiu.",
+      "sources": [
+        "DOC-03",
+        "DOC-01"
+      ],
+      "people": [
+        "vitima"
+      ]
+    }
+  ],
+  "timelineFilters": [
+    {
+      "id": "sabado",
+      "label": "Sábado à noite",
+      "from": "2024-06-08T20:00",
+      "to": "2024-06-09T00:00"
+    },
+    {
+      "id": "janela",
+      "label": "21:30 – 23:00",
+      "from": "2024-06-08T21:30",
+      "to": "2024-06-08T23:00"
+    }
+  ],
+  "reflection": [
+    "Quem passou a noite na padaria precisa ter aberto o cofre?",
+    "Qual foi a última vez que alguém viu o bilhete, e qual foi a abertura seguinte?",
+    "Uma senha pode ser usada por outra pessoa? O que mais confirma quem estava lá?",
+    "O que torna esse bilhete diferente de dinheiro comum?"
+  ],
+  "accusation": {
+    "whoPrompt": "Quem tirou o bilhete do cofre?",
+    "who": [
+      {
+        "key": "rose",
+        "label": "Rosemeire Lima",
+        "personId": "rose"
+      },
+      {
+        "key": "nelson",
+        "label": "Nelson Prado",
+        "personId": "nelson"
+      },
+      {
+        "key": "katia",
+        "label": "Kátia Moura",
+        "personId": "katia"
+      },
+      {
+        "key": "fora",
+        "label": "Alguém de fora que descobriu a senha"
+      }
+    ],
+    "motivePrompt": "Por quê?",
+    "motive": [
+      {
+        "key": "m-premio",
+        "label": "Sacar sozinha o prêmio inteiro, que é de quem tem o bilhete"
+      },
+      {
+        "key": "m-dividas",
+        "label": "Pagar as dívidas da padaria"
+      },
+      {
+        "key": "m-guardar",
+        "label": "Guardar o bilhete em lugar mais seguro"
+      },
+      {
+        "key": "m-vinganca",
+        "label": "Vingar-se da dona"
+      }
+    ],
+    "timePrompt": "Quando o bilhete foi tirado do cofre?",
+    "time": [
+      {
+        "key": "t-2010",
+        "label": "Às 20:10, quando o bilhete foi guardado"
+      },
+      {
+        "key": "t-2205",
+        "label": "Às 22:05, com a padaria fechada"
+      },
+      {
+        "key": "t-madrugada",
+        "label": "De madrugada, durante o turno do padeiro"
+      },
+      {
+        "key": "t-0600",
+        "label": "Às 06:00 de domingo"
+      }
+    ],
+    "evidencePrompt": "Que provas sustentam a sua acusação?",
+    "evidence": {
+      "min": 2,
+      "max": 6,
+      "options": [
+        {
+          "key": "e-senha3",
+          "label": "Cofre aberto às 22:05 com a senha 3, de Rose"
+        },
+        {
+          "key": "e-wifi",
+          "label": "Celular de Rose no Wi-Fi da padaria das 22:03 às 22:11"
+        },
+        {
+          "key": "e-msg",
+          "label": "Mensagem: \"Pronto. Segunda cedo pego o ônibus para Curitiba\""
+        },
+        {
+          "key": "e-passagem",
+          "label": "Passagem para Curitiba comprada às 22:20"
+        },
+        {
+          "key": "e-foto",
+          "label": "Foto do bilhete no cofre às 20:12"
+        },
+        {
+          "key": "e-lista",
+          "label": "\"Conferir na lotérica de fora\", na letra de Rose"
+        },
+        {
+          "key": "e-pegadas",
+          "label": "Pegadas de farinha do padeiro perto do balcão"
+        },
+        {
+          "key": "e-ponto",
+          "label": "Nelson bateu o ponto às 22:55"
+        },
+        {
+          "key": "e-prova",
+          "label": "Kátia entregou a prova às 22:28"
+        },
+        {
+          "key": "e-dinheiro",
+          "label": "O dinheiro do caixa ficou no cofre"
+        },
+        {
+          "key": "e-dividas",
+          "label": "A padaria tem dívidas"
+        }
+      ]
+    }
+  }
+}
