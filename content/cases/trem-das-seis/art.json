@@ -1,0 +1,29 @@
+{
+  "palette": { "top": "#1e2a3e", "bottom": "#0a0f18", "floor": "#2a2630", "light": "#e0e8ff" },
+  "cover": [
+    { "type": "window", "x": 50, "y": 38, "s": 1.2 },
+    { "type": "clock", "x": 50, "y": 70, "s": 0.8 }
+  ],
+  "scene": [
+    { "type": "window", "x": 22, "y": 34, "s": 1.1, "evidence": "ref-janela" },
+    { "type": "seat", "x": 30, "y": 70, "s": 1.1 },
+    { "type": "table", "x": 58, "y": 70, "s": 0.8 },
+    { "type": "paper", "x": 62, "y": 65, "s": 0.5, "evidence": "guardanapo" },
+    { "type": "clock", "x": 50, "y": 65, "s": 0.5, "evidence": "relogio" },
+    { "type": "bag", "x": 74, "y": 84, "s": 0.8, "evidence": "pasta" },
+    { "type": "door", "x": 90, "y": 56, "s": 0.85, "evidence": "ref-porta" },
+    { "type": "lamp", "x": 58, "y": 8, "s": 0.5 }
+  ],
+  "portraits": {
+    "vitima": { "skin": "#e0bfa0", "hair": "#5a5550", "shirt": "#2a3a5a", "style": "short", "bg": ["#1e2a3e", "#0a0f18"] },
+    "beatriz": { "skin": "#e6c3a6", "hair": "#1a120c", "shirt": "#8a2a3a", "style": "bob", "bg": ["#3a1e28", "#140a0e"] },
+    "gustavo": { "skin": "#e0bfa0", "hair": "#6b4a2c", "shirt": "#3a5a3a", "style": "curly", "bg": ["#24343d", "#0d1418"] },
+    "wagner": { "skin": "#b07a54", "hair": "#d9d4cc", "shirt": "#4a4a4a", "style": "bald", "acc": "glasses", "bg": ["#33302a", "#12110e"] }
+  },
+  "evidence": {
+    "relogio": { "kind": "prop", "prop": "clock", "s": 2, "caption": "18:40 · coroa puxada" },
+    "guardanapo": { "kind": "paper", "hand": true, "lines": ["SERRA-MAR · VAGÃO-BAR", "comanda 0412", "(marca de batom vermelho)"] },
+    "pasta": { "kind": "prop", "prop": "bag", "s": 2.2, "caption": "Carteira intacta · contrato sumiu" },
+    "video": { "kind": "screen", "title": "VÍDEO · VAGÃO 5 · 18:19–18:31", "lines": ["Túnel da serra, luzes fracas", "Ao fundo: Gustavo na janela", "Visível nos 12 minutos", "Sem cortes"] }
+  }
+}

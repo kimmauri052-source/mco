@@ -1,0 +1,549 @@
+{
+  "slug": "trem-das-seis",
+  "number": 7,
+  "kind": "caso",
+  "status": "publicado",
+  "difficulty": "media",
+  "duration": [
+    25,
+    35
+  ],
+  "cover": "/cases/trem-das-seis/capa.svg",
+  "title": "Trem das Seis",
+  "tagline": "Oito minutos de túnel. Um relógio parado. Uma hora que não bate.",
+  "intro": {
+    "whatHappened": "O trem turístico das seis da tarde descia a serra quando o condutor encontrou um passageiro morto na cabine 2 do vagão 3. Ele tinha levado uma pancada na cabeça. O relógio de pulso, quebrado, marcava 18:40.",
+    "mission": "Descobrir quem matou o passageiro, por quê e em que momento da viagem."
+  },
+  "briefing": {
+    "agency": "Delegacia de Vila Real do Norte (fictícia)",
+    "caseNumber": "IP 1102/2024",
+    "date": "Sexta-feira, 5 de julho de 2024",
+    "time": "18:52 — corpo encontrado",
+    "place": "Trem turístico Serra-Mar · vagão 3, cabine 2",
+    "unit": "Delegacia de Homicídios · Del. Rosana Pires",
+    "headline": "Empresário morto em cabine de trem",
+    "summary": "Vítor Sampaio, 55 anos, foi encontrado pelo condutor ao conferir as passagens. O trem saiu às 18:00 e passou pelo túnel da serra, onde as luzes ficam fracas, das 18:20 às 18:28. Nenhum passageiro desceu antes da estação final."
+  },
+  "victim": {
+    "name": "Vítor Sampaio",
+    "age": 55,
+    "photo": "/cases/trem-das-seis/vitima.svg",
+    "facts": [
+      {
+        "label": "Ocupação",
+        "value": "Sócio de uma rede de hotéis de serra."
+      },
+      {
+        "label": "A viagem",
+        "value": "Viajava com o filho e a sócia, numa cabine reservada."
+      },
+      {
+        "label": "Negócios",
+        "value": "Ia vender a sua parte da sociedade a um grupo de fora."
+      },
+      {
+        "label": "Causa da morte",
+        "value": "Pancada na cabeça."
+      }
+    ]
+  },
+  "people": [
+    {
+      "id": "beatriz",
+      "code": "INT-01",
+      "name": "Beatriz",
+      "fullName": "Beatriz Lemos",
+      "age": 41,
+      "role": "Sócia da vítima",
+      "photo": "/cases/trem-das-seis/beatriz.svg",
+      "statement": "Fiquei no vagão-bar das 18h15 até quase as 18h50. Tenho o comprovante das 18h40, pode olhar.",
+      "relation": "Sócia de Vítor há dez anos. Os dois tinham um seguro de vida cruzado.",
+      "motive": "Se Vítor vendesse a parte dele, o seguro cruzado de R$ 3 milhões seria cancelado.",
+      "facts": [
+        "Diz que estava no vagão-bar.",
+        "Mostra um comprovante das 18:40.",
+        "Seria a beneficiária do seguro."
+      ],
+      "docIds": [
+        "int-beatriz",
+        "comandas",
+        "seguro",
+        "porta"
+      ]
+    },
+    {
+      "id": "gustavo",
+      "code": "INT-02",
+      "name": "Gustavo",
+      "fullName": "Gustavo Sampaio",
+      "age": 24,
+      "role": "Filho da vítima",
+      "photo": "/cases/trem-das-seis/gustavo.svg",
+      "statement": "Brigamos logo na saída, eu admito. Depois fui para o vagão panorâmico e fiquei lá até ouvir a confusão.",
+      "relation": "Filho único. Discutiu com o pai às 18:05, na frente de outros passageiros.",
+      "motive": "O pai tinha cortado a mesada e ameaçava tirá-lo do testamento.",
+      "facts": [
+        "Brigou com o pai no início da viagem.",
+        "Diz que estava no vagão panorâmico.",
+        "É herdeiro."
+      ],
+      "docIds": [
+        "int-gustavo",
+        "alibis"
+      ]
+    },
+    {
+      "id": "wagner",
+      "code": "INT-03",
+      "name": "Wagner",
+      "fullName": "Wagner Pires",
+      "age": 60,
+      "role": "Ex-sócio, viajava no mesmo trem",
+      "photo": "/cases/trem-das-seis/wagner.svg",
+      "statement": "Foi coincidência eu estar no trem. No túnel eu estava brigando com o condutor por causa da minha poltrona.",
+      "relation": "Foi sócio de Vítor e perdeu um processo contra ele em 2021.",
+      "motive": "Guardava rancor desde o processo que perdeu.",
+      "facts": [
+        "Perdeu um processo contra a vítima.",
+        "Viajava no vagão 1.",
+        "Diz que estava com o condutor."
+      ],
+      "docIds": [
+        "int-wagner",
+        "alibis"
+      ]
+    }
+  ],
+  "scene": {
+    "image": "/cases/trem-das-seis/cena.svg",
+    "caption": "Vagão 3, cabine 2 · 19:30 · Foto da perícia.",
+    "alt": "Ilustração da cabine do trem: janela escura, poltrona, mesinha com um guardanapo, uma pasta aberta, um relógio e a porta da cabine."
+  },
+  "evidence": [
+    {
+      "id": "relogio",
+      "code": "EV-01",
+      "marker": "1",
+      "kind": "indicio",
+      "title": "Relógio da vítima",
+      "location": "Pulso da vítima",
+      "image": "/cases/trem-das-seis/ev-relogio.svg",
+      "body": "Vidro quebrado, ponteiros parados em **18:40**. A perícia notou que **a coroa estava puxada**: alguém parou o relógio de propósito, depois de acertar a hora.",
+      "x": 50,
+      "y": 65
+    },
+    {
+      "id": "guardanapo",
+      "code": "EV-02",
+      "marker": "2",
+      "kind": "indicio",
+      "title": "Guardanapo do bar",
+      "location": "Mesinha da cabine",
+      "image": "/cases/trem-das-seis/ev-guardanapo.svg",
+      "body": "Guardanapo do vagão-bar com o número da comanda **0412** escrito à caneta e marca de batom vermelho. A vítima não foi ao bar.",
+      "x": 62,
+      "y": 65
+    },
+    {
+      "id": "pasta",
+      "code": "EV-03",
+      "marker": "3",
+      "kind": "indicio",
+      "title": "Pasta aberta",
+      "location": "Ao lado da poltrona",
+      "image": "/cases/trem-das-seis/ev-pasta.svg",
+      "body": "A pasta da vítima está aberta. A carteira e o dinheiro continuam lá. **Falta o contrato de venda das cotas**, que ele ia assinar no dia seguinte.",
+      "x": 74,
+      "y": 84
+    },
+    {
+      "id": "ref-janela",
+      "code": "EV-04",
+      "marker": "A",
+      "kind": "referencia",
+      "title": "Janela",
+      "location": "Lado esquerdo da cabine",
+      "body": "Travada. Não abre com o trem em movimento.",
+      "x": 22,
+      "y": 34
+    },
+    {
+      "id": "ref-porta",
+      "code": "EV-05",
+      "marker": "B",
+      "kind": "referencia",
+      "title": "Porta da cabine",
+      "location": "Corredor do vagão 3",
+      "body": "Porta de correr com sensor, que registra cada abertura no painel do condutor.",
+      "x": 90,
+      "y": 56
+    },
+    {
+      "id": "video",
+      "code": "C1",
+      "marker": "C1",
+      "kind": "midia",
+      "title": "Vídeo de uma turista",
+      "location": "Vagão panorâmico · 18:19 a 18:31",
+      "image": "/cases/trem-das-seis/ev-video.svg",
+      "body": "Uma turista filmou a passagem pelo túnel no vagão panorâmico. **Gustavo aparece no fundo do vídeo do início ao fim**, encostado na janela."
+    }
+  ],
+  "documents": [
+    {
+      "id": "relatorio",
+      "code": "DOC-01",
+      "group": "oficial",
+      "icon": "report",
+      "title": "Relatório de ocorrência",
+      "subtitle": "Delegacia de Homicídios · 05/07/2024",
+      "body": "### Comunicação\nO condutor encontrou a vítima às **18:52** e acionou a polícia, que embarcou na estação final às 19:20.\n\n### Local\nCabine sem sinal de luta. Pasta aberta, sem o contrato. Carteira intacta. Nenhum objeto que sirva de arma ficou na cabine.\n\n### Viagem\nSaída às 18:00. Túnel da serra das **18:20 às 18:28**, com luzes de emergência fracas. Nenhuma parada antes do fim."
+    },
+    {
+      "id": "laudo",
+      "code": "DOC-02",
+      "group": "oficial",
+      "icon": "lab",
+      "title": "Laudo do IML",
+      "subtitle": "Instituto Médico Legal · 06/07/2024",
+      "body": "### Causa da morte\nTraumatismo craniano por objeto pesado e liso, compatível com uma garrafa.\n\n### Hora provável\nEntre **18:15 e 18:45**.\n\n### Relógio\nO relógio foi parado manualmente: coroa puxada, ponteiros ajustados. A pancada no vidro não parou o mecanismo."
+    },
+    {
+      "id": "int-beatriz",
+      "code": "INT-01",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Beatriz Lemos",
+      "subtitle": "Sócia · 05/07/2024 · 20:00",
+      "body": "> \"Fui para o bar umas 18h15 e fiquei lá. Pedi uma taça de vinho, depois uma água.\"\n\n> \"Tenho o comprovante das 18h40. Ele morreu às 18h40, não morreu? O relógio dele diz isso.\"\n\n> \"A venda? Era direito dele. Eu não ia impedir.\""
+    },
+    {
+      "id": "int-gustavo",
+      "code": "INT-02",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Gustavo Sampaio",
+      "subtitle": "Filho · 05/07/2024 · 20:40",
+      "body": "> \"Ele cortou a minha mesada e brigamos, todo mundo viu.\"\n\n> \"Fui para o vagão panorâmico às 18h10 e fiquei vendo o túnel. Só saí quando ouvi a confusão.\""
+    },
+    {
+      "id": "int-wagner",
+      "code": "INT-03",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Wagner Pires",
+      "subtitle": "Ex-sócio · 05/07/2024 · 21:10",
+      "body": "> \"Comprei a passagem há um mês. Não sabia que ele estaria aqui.\"\n\n> \"Venderam a minha poltrona duas vezes. Passei o túnel inteiro discutindo com o condutor no vagão 1, até ele me trocar de lugar.\""
+    },
+    {
+      "id": "porta",
+      "code": "DOC-03",
+      "group": "registro",
+      "icon": "alarm",
+      "title": "Sensor da porta da cabine 2",
+      "subtitle": "Painel do condutor · vagão 3",
+      "body": "| Hora | Evento |\n| --- | --- |\n| 18:02 | Aberta (embarque) |\n| 18:03 | Fechada |\n| 18:06 | Aberta |\n| 18:07 | Fechada |\n| **18:23** | **Aberta** |\n| **18:26** | **Fechada** |\n| 18:51 | Aberta (condutor) |\n\nEntre 18:26 e 18:51, a porta não foi aberta."
+    },
+    {
+      "id": "comandas",
+      "code": "DOC-04",
+      "group": "registro",
+      "icon": "receipt",
+      "title": "Comandas do vagão-bar",
+      "subtitle": "Caixa do bar · 05/07/2024",
+      "body": "| Hora | Comanda | Pedido | Cliente |\n| --- | --- | --- | --- |\n| **18:19** | **0412** | **Vinho tinto, garrafa pequena** | **Beatriz Lemos** |\n| 18:22 | 0413 | Café | Passageiro do vagão 2 |\n| 18:40 | 0419 | Água com gás | Beatriz Lemos |\n\n> O atendente: \"Quando entrou o túnel ficou tudo escuro. Não reparei quem saiu. Ela pediu a água depois, mas a garrafinha de vinho eu não vi mais.\""
+    },
+    {
+      "id": "seguro",
+      "code": "DOC-05",
+      "group": "oficial",
+      "icon": "papers",
+      "title": "Seguro de vida cruzado",
+      "subtitle": "Apólice dos sócios",
+      "body": "Cada sócio é beneficiário do seguro de vida do outro: **R$ 3 milhões**.\n\n> Cláusula 9: se um dos sócios vender a sua participação, a apólice é cancelada na data da assinatura.\n\nA assinatura da venda estava marcada para sábado, 06/07, às 10h."
+    },
+    {
+      "id": "mensagens",
+      "code": "DOC-06",
+      "group": "registro",
+      "icon": "message",
+      "title": "Mensagens de Vítor",
+      "subtitle": "Celular da vítima",
+      "body": "### Para Beatriz, 17:48\n> \"Assino amanhã às 10h. Já avisei o grupo comprador. Sem ressentimentos, Bia.\"\n\n### De Beatriz, 17:52\n> \"Vamos conversar no trem. Por favor.\""
+    },
+    {
+      "id": "alibis",
+      "code": "DOC-07",
+      "group": "registro",
+      "icon": "receipt",
+      "title": "Álibis conferidos",
+      "subtitle": "Vídeo · máquina do condutor",
+      "body": "### Gustavo Sampaio\nVídeo de uma turista no vagão panorâmico (vagão 5), de **18:19 a 18:31**, com Gustavo visível o tempo todo.\n\n### Wagner Pires\nA máquina do condutor registra a troca de poltrona de Wagner às **18:24**, no vagão 1. O condutor confirma que ficou com ele das 18:18 às 18:30."
+    }
+  ],
+  "timeline": [
+    {
+      "at": "2024-07-05T17:48",
+      "type": "documento",
+      "text": "Vítor avisa Beatriz que assina a venda no dia seguinte.",
+      "sources": [
+        "DOC-06"
+      ],
+      "people": [
+        "vitima",
+        "beatriz"
+      ]
+    },
+    {
+      "at": "2024-07-05T18:00",
+      "type": "registro",
+      "text": "O trem sai da estação.",
+      "sources": [
+        "DOC-01"
+      ],
+      "people": []
+    },
+    {
+      "at": "2024-07-05T18:06",
+      "type": "depoimento",
+      "text": "Gustavo discute com o pai na cabine.",
+      "sources": [
+        "DOC-03",
+        "INT-02"
+      ],
+      "people": [
+        "gustavo",
+        "vitima"
+      ]
+    },
+    {
+      "at": "2024-07-05T18:19",
+      "type": "registro",
+      "text": "Beatriz compra uma garrafa pequena de vinho no bar (comanda 0412).",
+      "sources": [
+        "DOC-04"
+      ],
+      "people": [
+        "beatriz"
+      ]
+    },
+    {
+      "at": "2024-07-05T18:20",
+      "type": "registro",
+      "text": "O trem entra no túnel.",
+      "sources": [
+        "DOC-01"
+      ],
+      "people": []
+    },
+    {
+      "at": "2024-07-05T18:23",
+      "type": "registro",
+      "text": "A porta da cabine 2 é aberta.",
+      "sources": [
+        "DOC-03"
+      ],
+      "people": []
+    },
+    {
+      "at": "2024-07-05T18:24",
+      "type": "registro",
+      "text": "Wagner troca de poltrona com o condutor no vagão 1.",
+      "sources": [
+        "DOC-07"
+      ],
+      "people": [
+        "wagner"
+      ]
+    },
+    {
+      "at": "2024-07-05T18:26",
+      "type": "registro",
+      "text": "A porta da cabine 2 é fechada.",
+      "sources": [
+        "DOC-03"
+      ],
+      "people": []
+    },
+    {
+      "at": "2024-07-05T18:28",
+      "type": "registro",
+      "text": "O trem sai do túnel.",
+      "sources": [
+        "DOC-01"
+      ],
+      "people": []
+    },
+    {
+      "at": "2024-07-05T18:31",
+      "type": "documento",
+      "text": "Fim do vídeo com Gustavo no vagão panorâmico.",
+      "sources": [
+        "C1"
+      ],
+      "people": [
+        "gustavo"
+      ]
+    },
+    {
+      "at": "2024-07-05T18:40",
+      "type": "registro",
+      "text": "Beatriz pede uma água no bar (comanda 0419).",
+      "sources": [
+        "DOC-04"
+      ],
+      "people": [
+        "beatriz"
+      ]
+    },
+    {
+      "at": "2024-07-05T18:52",
+      "type": "registro",
+      "text": "O condutor encontra o corpo.",
+      "sources": [
+        "DOC-01"
+      ],
+      "people": [
+        "vitima"
+      ]
+    }
+  ],
+  "timelineFilters": [
+    {
+      "id": "viagem",
+      "label": "Viagem toda",
+      "from": "2024-07-05T17:45",
+      "to": "2024-07-05T19:00"
+    },
+    {
+      "id": "tunel",
+      "label": "Túnel 18:20 – 18:28",
+      "from": "2024-07-05T18:20",
+      "to": "2024-07-05T18:28"
+    }
+  ],
+  "reflection": [
+    "Se o relógio foi parado de propósito, a quem interessava a hora 18:40?",
+    "Depois de 18:26, alguém voltou a abrir a porta da cabine?",
+    "Como um guardanapo do bar chegou à mesa de quem não foi ao bar?",
+    "Quem perderia dinheiro se a venda fosse assinada no sábado?"
+  ],
+  "accusation": {
+    "whoPrompt": "Quem matou Vítor Sampaio?",
+    "who": [
+      {
+        "key": "beatriz",
+        "label": "Beatriz Lemos",
+        "personId": "beatriz"
+      },
+      {
+        "key": "gustavo",
+        "label": "Gustavo Sampaio",
+        "personId": "gustavo"
+      },
+      {
+        "key": "wagner",
+        "label": "Wagner Pires",
+        "personId": "wagner"
+      },
+      {
+        "key": "outro",
+        "label": "Um passageiro desconhecido"
+      }
+    ],
+    "motivePrompt": "Por quê?",
+    "motive": [
+      {
+        "key": "m-seguro",
+        "label": "Receber o seguro de R$ 3 milhões antes que a venda o cancelasse"
+      },
+      {
+        "key": "m-mesada",
+        "label": "Vingar o corte da mesada e garantir a herança"
+      },
+      {
+        "key": "m-processo",
+        "label": "Vingar o processo perdido"
+      },
+      {
+        "key": "m-roubo",
+        "label": "Roubar a carteira"
+      }
+    ],
+    "timePrompt": "Quando Vítor foi morto?",
+    "time": [
+      {
+        "key": "t-1806",
+        "label": "Às 18:06, durante a discussão"
+      },
+      {
+        "key": "t-tunel",
+        "label": "No túnel, entre 18:23 e 18:26"
+      },
+      {
+        "key": "t-1840",
+        "label": "Às 18:40, a hora do relógio"
+      },
+      {
+        "key": "t-1850",
+        "label": "Pouco antes das 18:52"
+      }
+    ],
+    "evidencePrompt": "Que provas sustentam a sua acusação?",
+    "evidence": {
+      "min": 2,
+      "max": 6,
+      "options": [
+        {
+          "key": "e-coroa",
+          "label": "Relógio parado de propósito, com a coroa puxada"
+        },
+        {
+          "key": "e-porta",
+          "label": "Porta da cabine aberta às 18:23 e fechada às 18:26, sem outra abertura até 18:51"
+        },
+        {
+          "key": "e-guardanapo",
+          "label": "Guardanapo da comanda 0412, de Beatriz, na mesa da vítima"
+        },
+        {
+          "key": "e-garrafa",
+          "label": "A garrafa de vinho comprada às 18:19 sumiu"
+        },
+        {
+          "key": "e-seguro",
+          "label": "Seguro cruzado cancelado se a venda fosse assinada"
+        },
+        {
+          "key": "e-msg",
+          "label": "\"Assino amanhã às 10h\": mensagem a Beatriz"
+        },
+        {
+          "key": "e-contrato",
+          "label": "O contrato de venda sumiu da pasta"
+        },
+        {
+          "key": "e-video",
+          "label": "Vídeo com Gustavo no vagão panorâmico durante o túnel"
+        },
+        {
+          "key": "e-poltrona",
+          "label": "Troca de poltrona de Wagner às 18:24 no vagão 1"
+        },
+        {
+          "key": "e-1840",
+          "label": "O relógio da vítima marcava 18:40"
+        },
+        {
+          "key": "e-briga",
+          "label": "A briga de Gustavo com o pai às 18:06"
+        },
+        {
+          "key": "e-carteira",
+          "label": "A carteira ficou na pasta"
+        }
+      ]
+    }
+  }
+}

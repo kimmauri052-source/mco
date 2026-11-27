@@ -1,0 +1,22 @@
+{
+  "who": "beatriz",
+  "motive": "m-seguro",
+  "time": "t-tunel",
+  "evidence": {
+    "key": ["e-coroa", "e-porta", "e-guardanapo", "e-garrafa", "e-seguro", "e-msg", "e-contrato", "e-video", "e-poltrona", "e-carteira"],
+    "minKey": 3,
+    "wrong": ["e-1840", "e-briga"]
+  },
+  "resolution": {
+    "pt-BR": {
+      "title": "Um álibi para a hora errada",
+      "body": "Às 17:48, Vítor avisou Beatriz que assinaria a venda da sua parte no sábado às 10h. A venda cancelaria o seguro de vida cruzado: se ele morresse antes da assinatura, ela receberia R$ 3 milhões.\n\nÀs 18:19, Beatriz comprou uma garrafa pequena de vinho no bar. Quando o trem entrou no túnel e as luzes caíram, ela foi até a cabine 2. A porta abriu às 18:23. Ela golpeou Vítor com a garrafa, levou o contrato, adiantou os ponteiros do relógio dele para 18:40, puxou a coroa e quebrou o vidro. Saiu às 18:26, mas esqueceu o guardanapo com o número da sua comanda.\n\nDe volta ao bar, pediu uma água às 18:40 para ter um comprovante na hora marcada no relógio. Só que a porta da cabine não foi aberta de novo até o condutor chegar, às 18:51.\n\nGustavo brigou com o pai às 18:06, mas aparece no vídeo do vagão panorâmico durante todo o túnel. Wagner estava com o condutor no vagão 1.",
+      "perQuestion": {
+        "who": "Beatriz: o guardanapo da comanda dela estava na cabine, e o álibi dela só cobre a hora falsa do relógio.",
+        "motive": "O seguro cruzado de R$ 3 milhões, que seria cancelado com a assinatura da venda no sábado. Ela levou o contrato e deixou a carteira.",
+        "time": "A porta só foi aberta entre 18:23 e 18:26, durante o túnel. O relógio em 18:40 foi montado para coincidir com o comprovante da água.",
+        "evidence": "O relógio com a coroa puxada, o sensor da porta e o guardanapo da comanda 0412. O vídeo e a máquina do condutor tiram Gustavo e Wagner."
+      }
+    }
+  }
+}
