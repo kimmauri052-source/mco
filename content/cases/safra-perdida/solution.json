@@ -1,0 +1,22 @@
+{
+  "who": "rafael",
+  "motive": "m-fraude",
+  "time": "t-1940",
+  "evidence": {
+    "key": ["e-cracha", "e-sirene", "e-chave", "e-portao", "e-email", "e-rotulos", "e-auditoria", "e-restaurante", "e-coral"],
+    "minKey": 3,
+    "wrong": ["e-tanque", "e-demissao", "e-heranca"]
+  },
+  "resolution": {
+    "pt-BR": {
+      "title": "Uma armadilha armada meia hora antes",
+      "body": "Rafael Duarte vendia o vinho comum da casa com rótulo de \"Reserva 2019\" por meio de uma empresa da companheira. Às 18:05, Henrique escreveu: tinha descoberto 2.800 garrafas a mais e marcou reunião com o advogado para as 9h do dia seguinte.\n\nRafael conhecia a rotina do patrão: toda noite de safra, por volta das 20h, ele entrava sozinho na sala de fermentação. Às 19:40, o crachá de Rafael abriu a casa de máquinas, e ele desligou a chave do exaustor. Às 19:43, silenciou a sirene do sensor pelo aplicativo do próprio celular, por seis horas. Às 19:51 saiu pelo portão, quase uma hora depois do que disse.\n\nSem o exaustor, o gás da fermentação encheu a sala. Às 20:15, Henrique entrou e perdeu a consciência em poucos minutos, sem sentir nada.\n\nO tanque aberto não é pista: era o trabalho normal da remontagem. Clara jantava com clientes a 20 minutos dali, e Sebastião aparece no vídeo do coral até as 20:58.",
+      "perQuestion": {
+        "who": "Rafael: o crachá dele abriu a casa de máquinas, o celular dele silenciou a sirene e a câmera mostra que ele mentiu sobre a hora de saída.",
+        "motive": "Impedir a reunião das 9h, em que a fraude de R$ 480 mil com os rótulos \"Reserva\" viria à tona.",
+        "time": "O crime foi armado entre 19:40 e 19:43. Quando Henrique entrou, às 20:15, Rafael já tinha ido embora: a armadilha fez o resto.",
+        "evidence": "Crachá, sirene silenciada e a câmera do portão provam o ato. O e-mail e a auditoria provam o motivo."
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "palette": { "top": "#3a1e28", "bottom": "#140a0e", "floor": "#3a2a24", "light": "#ffd8c0" },
+  "cover": [
+    { "type": "tank", "x": 40, "y": 58, "s": 1.1 },
+    { "type": "barrel", "x": 68, "y": 72, "s": 0.9 },
+    { "type": "lamp", "x": 50, "y": 10, "s": 0.6 }
+  ],
+  "scene": [
+    { "type": "tank", "x": 38, "y": 56, "s": 1.2, "evidence": "ref-tanque" },
+    { "type": "tank", "x": 14, "y": 56, "s": 1.0 },
+    { "type": "barrel", "x": 62, "y": 80, "s": 0.8, "evidence": "barril" },
+    { "type": "barrel", "x": 76, "y": 80, "s": 0.8 },
+    { "type": "panel", "x": 62, "y": 30, "s": 0.8, "text": "EXAUSTOR", "evidence": "painel" },
+    { "type": "screen", "x": 78, "y": 28, "s": 0.6, "evidence": "sensor" },
+    { "type": "door", "x": 92, "y": 56, "s": 0.85, "evidence": "ref-porta" },
+    { "type": "lamp", "x": 38, "y": 8, "s": 0.6 }
+  ],
+  "portraits": {
+    "vitima": { "skin": "#d2a27f", "hair": "#8a8580", "shirt": "#5a2a34", "style": "short", "acc": "beard", "bg": ["#3a1e28", "#140a0e"] },
+    "rafael": { "skin": "#c99a76", "hair": "#2a1c12", "shirt": "#2f4a5a", "style": "short", "acc": "glasses", "bg": ["#24343d", "#0d1418"] },
+    "clara": { "skin": "#d6a684", "hair": "#4a2a1a", "shirt": "#7a5a2a", "style": "long", "bg": ["#3a2f2a", "#14100e"] },
+    "tiao": { "skin": "#8a5a3a", "hair": "#d9d4cc", "shirt": "#4a5a3a", "style": "bald", "acc": "cap", "capColor": "#3a3a3a", "bg": ["#2c3a30", "#0f1610"] }
+  },
+  "evidence": {
+    "painel": { "kind": "prop", "prop": "panel", "s": 2, "caption": "Alavanca em DESLIGADO · motor ok" },
+    "sensor": { "kind": "screen", "title": "SENSOR CO₂ · SALA 1", "lines": ["Nível: 9,1%  PERIGO", "Sirene: SILENCIADA", "Por: aplicativo (19:43)", "Duração: 6 horas"] },
+    "barril": { "kind": "paper", "lines": ["VINÍCOLA SERRA ALTA", "RESERVA 2019", "Rótulos novos · caixa com 600", "(ao lado do vinho comum)"] },
+    "portao": { "kind": "screen", "title": "PORTÃO PRINCIPAL · 19:51:07", "lines": ["Veículo saindo", "Picape prata · placa final 37", "Motorista: Rafael Duarte", "Sentido: cidade"] }
+  }
+}
