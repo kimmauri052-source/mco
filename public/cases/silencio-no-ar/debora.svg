@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" role="img" aria-label="Retrato ilustrado de Débora">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2f3f"/><stop offset="1" stop-color="#141016"/></linearGradient>
+<radialGradient id="l" cx=".7" cy=".2" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<rect width="400" height="520" fill="url(#g)"/>
+<path d="M60 520c6-110 64-170 140-170s134 60 140 170z" fill="#6b3a52"/>
+<rect x="178" y="270" width="44" height="60" rx="18" fill="#d7a98b" opacity=".9"/>
+<path d="M122 200c0-60 34-98 78-98s78 38 78 98v120h-28v-90h-100v90h-28z" fill="#5a2e22"/>
+<ellipse cx="200" cy="215" rx="62" ry="76" fill="#d7a98b"/>
+<ellipse cx="178" cy="214" rx="5" ry="4" fill="#1a1410" opacity=".7"/><ellipse cx="222" cy="214" rx="5" ry="4" fill="#1a1410" opacity=".7"/>
+<path d="M186 255q14 6 28 0" stroke="#1a1410" stroke-opacity=".45" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+<rect width="400" height="520" fill="url(#l)"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Capa: microfone de rádio em um estúdio escuro, com a placa NO AR apagada">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a2233"/><stop offset="1" stop-color="#07090f"/></linearGradient>
+<radialGradient id="s" cx=".55" cy=".45" r=".45"><stop offset="0" stop-color="#9fe8f2" stop-opacity=".25"/><stop offset="1" stop-color="#9fe8f2" stop-opacity="0"/></radialGradient></defs>
+<rect width="800" height="500" fill="url(#b)"/><rect width="800" height="500" fill="url(#s)"/>
+<rect x="300" y="40" width="200" height="44" rx="8" fill="#2a0c10"/><text x="400" y="71" text-anchor="middle" font-family="Arial" font-size="26" font-weight="bold" fill="#4a1e24">NO AR</text>
+<rect x="408" y="180" width="14" height="260" fill="#3a4357"/><rect x="372" y="120" width="86" height="110" rx="43" fill="#566079"/>
+<g stroke="#3d465c" stroke-width="3"><path d="M378 140 H452"/><path d="M378 152 H452"/><path d="M378 164 H452"/><path d="M378 176 H452"/><path d="M378 188 H452"/><path d="M378 200 H452"/><path d="M378 212 H452"/></g>
+<path d="M120 440 Q260 300 400 440 T680 440" fill="none" stroke="#3cc8dc" stroke-width="3" opacity=".25"/>
+<path d="M120 460 L680 460" stroke="#3cc8dc" stroke-width="2" opacity=".35" stroke-dasharray="6 10"/>
+</svg>

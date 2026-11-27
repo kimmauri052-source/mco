@@ -1,0 +1,22 @@
+{
+  "who": "debora",
+  "motive": "m-desvio",
+  "time": "t-2312",
+  "evidence": {
+    "key": ["e-automatico", "e-catraca", "e-blocos", "e-voz", "e-cha", "e-pix", "e-mensagem", "e-bilhete"],
+    "minKey": 3,
+    "wrong": ["e-relogio", "e-advertencia"]
+  },
+  "resolution": {
+    "pt-BR": {
+      "title": "A voz no ar era uma gravação",
+      "body": "Débora desviava o dinheiro do \"Natal Solidário\": a chave Pix divulgada no ar estava no nome dela, e de R$ 18.420 doados só R$ 6.000 chegaram ao abrigo. Na véspera, Rui escreveu a Marta que ia contar tudo no ar, à meia-noite.\n\nNa sexta, Débora preparou a garrafa de chá do Rui, como fazia toda noite, desta vez com um sedativo em dose alta. Às 22:52 tentou convencê-lo a esperar até segunda; quando ele respondeu \"Meia-noite\", ela mandou: \"Então toma o seu chá e pensa melhor.\"\n\nÀs 23:10 o sedativo já fazia efeito: uma ouvinte notou a voz arrastada, e Rui falou em \"um sono estranho\". Débora não tinha ido embora às 22:45, como disse. Às 23:14, com o próprio login, ligou o modo automático e montou uma lista de músicas até 00:30, intercalada com os blocos de \"Hora certa\" que Rui tinha gravado às 21h. Para quem ouvia em casa, ele continuava no ar. Ela levou a pasta azul com o extrato e saiu pela catraca às 23:41.\n\nO coração de Rui não resistiu. Quando a lista acabou, às 00:30, o silêncio disparou o alarme, e o vigia o encontrou.\n\nCaio estava no Bar do Cais desde 23:16, com comanda e garçom como testemunha. Marta só subiu ao segundo andar entre 23:53 e 00:04, quando Rui já estava inconsciente havia quase uma hora, e o modo automático já tinha sido ligado por outra pessoa.",
+      "perQuestion": {
+        "who": "Débora: a única com motivo, acesso ao chá e ao login que ligou o modo automático, e ainda dentro do prédio às 23:14.",
+        "motive": "Rui ia revelar, à meia-noite e no ar, que as doações da campanha caíam numa conta no nome dela e não chegavam ao abrigo.",
+        "time": "A última fala ao vivo é às 23:10, já arrastada. Às 23:14 o modo automático foi ligado. Tudo o que tocou depois, \"hora certa\" incluída, era gravação das 21h.",
+        "evidence": "O que fecha o caso: o login no modo automático, a saída pela catraca às 23:41, os blocos gravados às 21h e o sedativo no chá que ela prepara. A conta da campanha, as mensagens e o bilhete mostram o motivo."
+      }
+    }
+  }
+}

@@ -1,0 +1,337 @@
+{
+  "slug": "silencio-no-ar",
+  "number": 2,
+  "kind": "caso",
+  "status": "publicado",
+  "difficulty": "media",
+  "duration": [25, 35],
+  "cover": "/cases/silencio-no-ar/capa.svg",
+  "title": "Silêncio no Ar",
+  "tagline": "Os ouvintes escutaram a voz dele até meia-noite. Mas a voz não estava ao vivo.",
+  "intro": {
+    "whatHappened": "Rui Castanho apresentava o programa da madrugada de uma rádio comunitária havia vinte anos. Às 00:40 de sábado, o vigia o encontrou morto no estúdio, com a programação ainda tocando. Para quem ouvia em casa, ele estava vivo e no ar até quase meia-noite.",
+    "mission": "Descobrir se a morte foi natural. Se não foi: quem foi, por quê e quando Rui realmente morreu."
+  },
+  "briefing": {
+    "agency": "Delegacia de Polícia de Porto Brando (fictícia)",
+    "caseNumber": "IP 1188/2024",
+    "date": "Sábado, 9 de novembro de 2024",
+    "time": "00:40 — corpo encontrado",
+    "place": "Rádio Maré FM 98,7 · Estúdio A · Av. Beira-Mar, 400, Porto Brando",
+    "unit": "2º Distrito · Del. Ícaro Mendes",
+    "headline": "Morte no estúdio durante o programa",
+    "summary": "O vigia Sérgio Tavares encontrou o apresentador Rui Castanho, 58 anos, caído sobre a mesa de som do Estúdio A, às 00:40. A rádio estava tocando música, mas o alarme de silêncio tinha disparado às 00:31. Não havia sinais de briga nem de arrombamento."
+  },
+  "victim": {
+    "name": "Rui Castanho",
+    "age": 58,
+    "photo": "/cases/silencio-no-ar/rui.svg",
+    "facts": [
+      { "label": "Ocupação", "value": "Apresentador do \"Madrugada Maré\", ao vivo das 22h à 01h, de segunda a sexta." },
+      { "label": "Saúde", "value": "Cardíaco. Tomava remédio para pressão e evitava café." },
+      { "label": "Costume", "value": "Bebia chá de camomila a noite toda, numa garrafa térmica que a produtora preparava antes do programa." },
+      { "label": "Campanha", "value": "Conduzia no ar a campanha \"Natal Solidário\", que arrecadava doações por Pix para um abrigo da cidade." }
+    ]
+  },
+  "people": [
+    {
+      "id": "debora",
+      "code": "INT-01",
+      "name": "Débora",
+      "fullName": "Débora Lins",
+      "age": 41,
+      "role": "Produtora do programa",
+      "photo": "/cases/silencio-no-ar/debora.svg",
+      "statement": "Deixei o chá pronto, como toda noite, e saí às 22h45. O Rui estava ótimo. Fui direto para casa.",
+      "relation": "Produtora do \"Madrugada Maré\" há oito anos. Cuida da pauta, das ligações dos ouvintes e da programação automática.",
+      "motive": "Administrava as contas da campanha \"Natal Solidário\". Rui tinha marcado um anúncio \"sério\" sobre a campanha para a meia-noite.",
+      "facts": [
+        "Tem login no sistema que toca a programação.",
+        "Prepara a garrafa térmica de chá do Rui todas as noites.",
+        "Trocou mensagens com o Rui durante o programa."
+      ],
+      "docIds": ["int-debora", "catraca", "automacao", "extratos", "mensagens"]
+    },
+    {
+      "id": "caio",
+      "code": "INT-02",
+      "name": "Caio",
+      "fullName": "Caio Nogueira",
+      "age": 33,
+      "role": "Técnico de som",
+      "photo": "/cases/silencio-no-ar/caio.svg",
+      "statement": "Fiquei na técnica até umas onze. O Rui reclamou de sono, mas falou que aguentava. Saí e fui para o Bar do Cais.",
+      "relation": "Técnico da emissora. Opera a mesa no início do programa e depois deixa o Rui sozinho no estúdio.",
+      "motive": "Foi advertido por escrito pelo Rui, na semana anterior, por atrasos. Disse a colegas que \"um dia o Rui ia ver\".",
+      "facts": [
+        "Também tem login no sistema da programação.",
+        "Foi o último colega a falar com o Rui pessoalmente, segundo ele mesmo.",
+        "Saiu do prédio antes da meia-noite."
+      ],
+      "docIds": ["int-caio", "catraca", "automacao", "comprovantes"]
+    },
+    {
+      "id": "marta",
+      "code": "INT-03",
+      "name": "Marta",
+      "fullName": "Marta Vieira",
+      "age": 64,
+      "role": "Dona da emissora",
+      "photo": "/cases/silencio-no-ar/marta.svg",
+      "statement": "Passei na rádio perto da meia-noite para pegar uns contratos na minha sala. Não desci até o estúdio. Não vi o Rui.",
+      "relation": "Dona da Rádio Maré. Negocia a venda da frequência para uma rede de outra cidade.",
+      "motive": "Rui era contra a venda e criticou a negociação no ar, duas vezes, no mês anterior.",
+      "facts": [
+        "Esteve no prédio entre 23:52 e 00:06.",
+        "Recebeu do Rui um e-mail sobre a campanha na véspera.",
+        "Diz que só foi ao segundo andar."
+      ],
+      "docIds": ["int-marta", "catraca", "extratos", "comprovantes"]
+    }
+  ],
+  "scene": {
+    "image": "/cases/silencio-no-ar/cena.svg",
+    "caption": "Estúdio A · 01:10 · Foto da perícia, com a programação já tirada do ar.",
+    "alt": "Ilustração do estúdio de rádio: mesa de som no centro com microfone, garrafa térmica à esquerda, bilhete sobre a mesa, monitor da programação à direita e relógio de parede ao fundo."
+  },
+  "evidence": [
+    {
+      "id": "garrafa",
+      "code": "EV-01",
+      "marker": "1",
+      "kind": "indicio",
+      "title": "Garrafa térmica de chá",
+      "location": "Mesa de som, à esquerda do microfone",
+      "image": "/cases/silencio-no-ar/ev-garrafa.svg",
+      "body": "Garrafa térmica com cerca de meio litro de chá de camomila. A perícia encontrou no chá um **sedativo em dose alta**, de uso controlado. A tampa tem uma etiqueta à mão: \"RUI — sem açúcar\".",
+      "x": 24, "y": 58
+    },
+    {
+      "id": "bilhete",
+      "code": "EV-02",
+      "marker": "2",
+      "kind": "indicio",
+      "title": "Bilhete do Rui",
+      "location": "Sobre a mesa, preso sob o roteiro",
+      "image": "/cases/silencio-no-ar/ev-bilhete.svg",
+      "body": "Papel com a letra do Rui: **\"00h — Natal Solidário. Contar tudo. Extrato na pasta azul.\"** A pasta azul não estava no estúdio.",
+      "x": 47, "y": 77
+    },
+    {
+      "id": "monitor",
+      "code": "EV-03",
+      "marker": "3",
+      "kind": "indicio",
+      "title": "Monitor da programação",
+      "location": "Tela à direita da mesa de som",
+      "image": "/cases/silencio-no-ar/ev-monitor.svg",
+      "body": "A tela do sistema que toca a programação mostrava **\"MODO AUTOMÁTICO\"** e a lista de músicas até 00:30, intercalada com blocos \"Hora certa\". O fim da lista explica o silêncio às 00:31.",
+      "x": 74, "y": 50
+    },
+    {
+      "id": "ref-relogio",
+      "code": "EV-04",
+      "marker": "A",
+      "kind": "referencia",
+      "title": "Relógio de parede",
+      "location": "Parede ao fundo do estúdio",
+      "body": "Relógio analógico funcionando, com a hora certa. Nenhuma marca de pancada.",
+      "x": 50, "y": 18
+    },
+    {
+      "id": "ref-porta",
+      "code": "EV-05",
+      "marker": "B",
+      "kind": "referencia",
+      "title": "Porta do estúdio",
+      "location": "Porta acústica, lado direito",
+      "body": "Porta acústica fechada, mas não trancada. Abre por dentro e por fora sem chave.",
+      "x": 92, "y": 44
+    },
+    {
+      "id": "gravacao",
+      "code": "C1",
+      "marker": "C1",
+      "kind": "midia",
+      "title": "Gravação do ar (22:00 às 00:31)",
+      "location": "Arquivo de gravação obrigatória da emissora",
+      "image": "/cases/silencio-no-ar/ev-gravacao.svg",
+      "body": "A rádio grava tudo o que vai ao ar. Até 23:10, a voz de Rui aparece com ruído de fundo do estúdio, risadas e respostas aos ouvintes. Depois de 23:14, só há música e blocos de \"Hora certa\", **todos com o mesmo som limpo, sem ruído de fundo**. A transcrição está no DOC-05."
+    }
+  ],
+  "documents": [
+    {
+      "id": "relatorio",
+      "code": "DOC-01",
+      "group": "oficial",
+      "icon": "report",
+      "title": "Relatório de ocorrência",
+      "subtitle": "2º Distrito · 09/11/2024",
+      "body": "### Atendimento\nChamado às **00:44**. O vigia Sérgio Tavares relatou ter encontrado o apresentador desacordado no Estúdio A.\n\n### O que o vigia disse\n\"Às 00:31 o alarme de silêncio tocou na portaria: a rádio ficou muda. Esperei um pouco, achei que fosse falha. Às 00:38 desci e encontrei o seu Rui caído na mesa. A música tinha voltado sozinha.\"\n\n### Local\nPorta do estúdio fechada, sem tranca. Nenhum sinal de luta. Garrafa térmica, bilhete e monitor da programação recolhidos pela perícia.\n\n### Observação\nO prédio tem catraca com crachá na entrada principal e câmera no estacionamento."
+    },
+    {
+      "id": "laudo",
+      "code": "DOC-02",
+      "group": "oficial",
+      "icon": "lab",
+      "title": "Laudo preliminar",
+      "subtitle": "Instituto Médico Legal · 09/11/2024",
+      "body": "### Causa da morte\nParada cardíaca associada a **intoxicação por sedativo** em dose muito acima da terapêutica.\n\n### Hora estimada\nEntre **23:00 e 00:15** de sexta, 08/11.\n\n### Outros achados\n- O mesmo sedativo foi encontrado no chá da garrafa térmica (EV-01).\n- A vítima não tinha receita desse remédio, segundo o prontuário.\n- Nenhuma lesão.\n\n> O sedativo, nessa dose, causa sono profundo em 20 a 40 minutos e pode levar à parada cardíaca em pessoas cardíacas."
+    },
+    {
+      "id": "int-debora",
+      "code": "INT-01",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Débora Lins",
+      "subtitle": "Produtora · 09/11/2024 · 09:00",
+      "body": "> \"Cheguei às seis da tarde, fechei a pauta, preparei a garrafa de chá do Rui como sempre e saí às 22h45. Ele estava ótimo.\"\n\n> \"O anúncio da meia-noite? Ele não me falou o que era. Devia ser sobre a entrega das doações.\"\n\n> \"Os blocos de hora certa? O Rui grava antes do programa, umas oito ou nove da noite, para o caso de precisar sair do estúdio. Isso é normal.\"\n\nQuestionada sobre o modo automático, disse que \"qualquer um da técnica pode ligar\"."
+    },
+    {
+      "id": "int-caio",
+      "code": "INT-02",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Caio Nogueira",
+      "subtitle": "Técnico · 09/11/2024 · 10:30",
+      "body": "> \"Fiquei na técnica até umas onze. Lá pelas dez e meia o Rui reclamou de sono, achei estranho porque ele nunca dorme no ar.\"\n\n> \"Saí às onze e pouco e fui para o Bar do Cais. Fiquei lá até quase uma.\"\n\n> \"A advertência? Foi justa, eu estava chegando atrasado. Falei besteira com raiva, mas passou.\"\n\nInformou que o modo automático pode ser ligado por quem tem login: ele, Débora e o Rui."
+    },
+    {
+      "id": "int-marta",
+      "code": "INT-03",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Marta Vieira",
+      "subtitle": "Dona da emissora · 09/11/2024 · 14:00",
+      "body": "> \"Passei na rádio perto da meia-noite porque esqueci os contratos da venda na minha sala, no segundo andar. Subi e desci pelo elevador. Não fui ao estúdio.\"\n\n> \"O Rui me mandou um e-mail na quinta sobre a campanha. Respondi que conversaríamos na segunda.\"\n\n> \"Eu e o Rui discordávamos sobre a venda, mas eu jamais faria mal a ele.\""
+    },
+    {
+      "id": "catraca",
+      "code": "DOC-03",
+      "group": "registro",
+      "icon": "alarm",
+      "title": "Registro da catraca e do elevador",
+      "subtitle": "Portaria · 08 e 09/11/2024",
+      "body": "Cada passagem de crachá fica registrada com o nome do dono.\n\n| Data | Hora | Local | Crachá |\n| --- | --- | --- | --- |\n| 08/11 | 18:02 | Catraca · entrada | Débora Lins |\n| 08/11 | 19:40 | Catraca · entrada | Caio Nogueira |\n| 08/11 | 20:55 | Catraca · entrada | Rui Castanho |\n| 08/11 | 23:04 | Catraca · saída | Caio Nogueira |\n| 08/11 | **23:41** | Catraca · saída | **Débora Lins** |\n| 08/11 | 23:52 | Catraca · entrada | Marta Vieira |\n| 08/11 | 23:53 | Elevador · 2º andar | Marta Vieira |\n| 09/11 | 00:04 | Elevador · térreo | Marta Vieira |\n| 09/11 | 00:06 | Catraca · saída | Marta Vieira |\n\nNão há outra saída com crachá. A porta dos fundos só abre por dentro e tem alarme, que não tocou."
+    },
+    {
+      "id": "automacao",
+      "code": "DOC-04",
+      "group": "registro",
+      "icon": "papers",
+      "title": "Registro do sistema de programação",
+      "subtitle": "Estúdio A · eventos de 08 e 09/11",
+      "body": "O sistema registra o que tocou, quando, e quem fez cada alteração.\n\n| Hora | Evento | Usuário |\n| --- | --- | --- |\n| 21:02 | Arquivo gravado: \"Hora certa 23h15\" | rui.castanho |\n| 21:04 | Arquivo gravado: \"Hora certa 23h50\" | rui.castanho |\n| 21:05 | Arquivo gravado: \"Hora certa 00h15\" | rui.castanho |\n| 22:00 | Programa ao vivo · microfone aberto | rui.castanho |\n| 23:10 | Ligação de ouvinte no ar (2 min) | — |\n| **23:14** | **Modo automático ligado** · lista até 00:30 | **deb.lins** |\n| 23:15 | Tocou: \"Hora certa 23h15\" | automático |\n| 23:50 | Tocou: \"Hora certa 23h50\" | automático |\n| 00:15 | Tocou: \"Hora certa 00h15\" | automático |\n| 00:30 | Fim da lista | automático |\n| 00:31 | Alarme: silêncio no ar por mais de 60 s | — |\n\nO login de cada usuário é pessoal, com senha."
+    },
+    {
+      "id": "transcricao",
+      "code": "DOC-05",
+      "group": "registro",
+      "icon": "phone",
+      "title": "Transcrição da gravação do ar",
+      "subtitle": "Trechos de 08/11/2024, 22:30 às 23:50",
+      "body": "### 22:30 · ao vivo\n> RUI: \"Gente, fiquem comigo até a meia-noite. Tenho um anúncio sério sobre o Natal Solidário. Coisa que vocês precisam saber.\"\n\n### 23:10 · ao vivo, ligação de ouvinte\n> OUVINTE (Dona Zuleide): \"Rui, você tá bem? Tá com a voz arrastada.\"\n> RUI: \"Tô... um sono estranho hoje, Zuleide. Já, já passa. Vou soltar uma música.\"\n\n### 23:15 · bloco gravado\n> RUI: \"Hora certa, vinte e três e quinze. Madrugada Maré.\"\n\n### 23:50 · bloco gravado\n> RUI: \"Hora certa, vinte e três e cinquenta. Madrugada Maré.\"\n\nNota da perícia de áudio: os blocos das 23:15, 23:50 e 00:15 têm o mesmo som limpo e a mesma entonação das gravações feitas às 21h. Depois de 23:12 não há nenhuma fala ao vivo."
+    },
+    {
+      "id": "extratos",
+      "code": "DOC-06",
+      "group": "registro",
+      "icon": "receipt",
+      "title": "Contas da campanha e e-mail do Rui",
+      "subtitle": "Extrato do Pix da campanha · e-mail de 07/11",
+      "body": "### Chave Pix divulgada no ar para o \"Natal Solidário\"\nTitular da conta: **Débora Lins** (pessoa física).\n\n| Período | Doações recebidas | Repassado ao abrigo |\n| --- | --- | --- |\n| 01/10 a 07/11 | R$ 18.420,00 | R$ 6.000,00 |\n\n### E-mail de Rui para Marta, 07/11, 23:58\n> \"Marta, o abrigo me disse que recebeu só seis mil. A conta está no nome da Débora e ela não me deu explicação. Amanhã, à meia-noite, vou falar no ar. Os ouvintes doaram confiando em mim.\""
+    },
+    {
+      "id": "mensagens",
+      "code": "DOC-07",
+      "group": "registro",
+      "icon": "message",
+      "title": "Mensagens do celular de Rui",
+      "subtitle": "Conversa com Débora · 08/11/2024",
+      "body": "| Hora | De | Mensagem |\n| --- | --- | --- |\n| 22:52 | Débora | \"Vai mesmo falar hoje? Me dá até segunda, eu explico tudo.\" |\n| 22:55 | Rui | \"Meia-noite. Os ouvintes merecem saber.\" |\n| 22:57 | Débora | \"Então toma o seu chá e pensa melhor.\" |\n\nNão há mensagens do Rui depois de 22:55."
+    },
+    {
+      "id": "comprovantes",
+      "code": "DOC-08",
+      "group": "registro",
+      "icon": "receipt",
+      "title": "Comprovantes e câmeras",
+      "subtitle": "Bar do Cais · estacionamento da rádio",
+      "body": "### Caio Nogueira\nComanda do Bar do Cais aberta às **23:16** e fechada às **00:52**, paga no cartão dele. O garçom confirma que Caio ficou no balcão o tempo todo. O bar fica a 8 minutos a pé da rádio.\n\n### Marta Vieira\nA câmera do estacionamento mostra o carro de Marta chegando às **23:50** e saindo às **00:07**. Ela aparece entrando e saindo pela porta principal, com uma pasta na mão.\n\n### Débora Lins\nA mesma câmera mostra Débora saindo pela porta principal às **23:41**, sem a pasta azul visível, e indo embora a pé."
+    }
+  ],
+  "timeline": [
+    { "at": "2024-11-08T18:02", "type": "registro", "text": "Débora entra no prédio.", "sources": ["DOC-03"], "people": ["debora"] },
+    { "at": "2024-11-08T19:40", "type": "registro", "text": "Caio entra no prédio.", "sources": ["DOC-03"], "people": ["caio"] },
+    { "at": "2024-11-08T20:55", "type": "registro", "text": "Rui entra no prédio.", "sources": ["DOC-03"], "people": ["vitima"] },
+    { "at": "2024-11-08T21:02", "type": "registro", "text": "Rui grava os blocos de \"Hora certa\" das 23h15, 23h50 e 00h15.", "sources": ["DOC-04"], "people": ["vitima"] },
+    { "at": "2024-11-08T22:00", "type": "registro", "text": "Começa o programa, ao vivo.", "sources": ["DOC-04"], "people": ["vitima"] },
+    { "at": "2024-11-08T22:30", "type": "documento", "text": "Rui anuncia no ar \"um anúncio sério\" sobre a campanha à meia-noite.", "sources": ["DOC-05", "C1"], "people": ["vitima"] },
+    { "at": "2024-11-08T22:45", "type": "depoimento", "text": "Débora diz que saiu da rádio neste horário.", "sources": ["INT-01"], "people": ["debora"] },
+    { "at": "2024-11-08T22:52", "type": "registro", "text": "Débora pede ao Rui que não fale até segunda.", "sources": ["DOC-07"], "people": ["debora", "vitima"] },
+    { "at": "2024-11-08T22:55", "type": "registro", "text": "Rui responde: \"Meia-noite.\" É a última mensagem dele.", "sources": ["DOC-07"], "people": ["vitima"] },
+    { "at": "2024-11-08T23:04", "type": "registro", "text": "Caio sai pela catraca.", "sources": ["DOC-03"], "people": ["caio"] },
+    { "at": "2024-11-08T23:10", "type": "documento", "text": "Ouvinte no ar comenta a voz arrastada de Rui; ele fala em \"um sono estranho\".", "sources": ["DOC-05", "C1"], "people": ["vitima"] },
+    { "at": "2024-11-08T23:14", "type": "registro", "text": "Modo automático ligado com o login de Débora.", "sources": ["DOC-04"], "people": ["debora"] },
+    { "at": "2024-11-08T23:16", "type": "registro", "text": "Caio abre a comanda no Bar do Cais.", "sources": ["DOC-08"], "people": ["caio"] },
+    { "at": "2024-11-08T23:41", "type": "registro", "text": "Débora sai pela catraca; a câmera a mostra indo embora a pé.", "sources": ["DOC-03", "DOC-08"], "people": ["debora"] },
+    { "at": "2024-11-08T23:50", "type": "registro", "text": "Toca o bloco gravado \"Hora certa 23h50\".", "sources": ["DOC-04", "DOC-05"], "people": [] },
+    { "at": "2024-11-08T23:52", "type": "registro", "text": "Marta entra e sobe ao 2º andar.", "sources": ["DOC-03", "DOC-08"], "people": ["marta"] },
+    { "at": "2024-11-09T00:06", "type": "registro", "text": "Marta sai pela catraca.", "sources": ["DOC-03", "DOC-08"], "people": ["marta"] },
+    { "at": "2024-11-09T00:30", "type": "registro", "text": "A lista automática acaba.", "sources": ["DOC-04"], "people": [] },
+    { "at": "2024-11-09T00:31", "type": "registro", "text": "Alarme de silêncio no ar.", "sources": ["DOC-04", "DOC-01"], "people": [] },
+    { "at": "2024-11-09T00:40", "type": "depoimento", "text": "O vigia encontra Rui no estúdio.", "sources": ["DOC-01"], "people": ["vitima"] }
+  ],
+  "timelineFilters": [
+    { "id": "programa", "label": "Durante o programa", "from": "2024-11-08T22:00", "to": "2024-11-09T01:00" },
+    { "id": "janela", "label": "23:00 – 00:00", "from": "2024-11-08T23:00", "to": "2024-11-09T00:00" }
+  ],
+  "reflection": [
+    "Tudo o que os ouvintes escutaram depois das 23:14 foi realmente ao vivo?",
+    "Quem tinha como ligar o modo automático, e quem estava no prédio quando ele foi ligado?",
+    "Quem prepara o chá do Rui, e por que alguém o incentivaria a bebê-lo às 22:57?",
+    "O que Rui ia contar à meia-noite, e quem perderia com isso?"
+  ],
+  "accusation": {
+    "whoPrompt": "Quem é responsável pela morte de Rui?",
+    "who": [
+      { "key": "debora", "label": "Débora Lins", "personId": "debora" },
+      { "key": "caio", "label": "Caio Nogueira", "personId": "caio" },
+      { "key": "marta", "label": "Marta Vieira", "personId": "marta" },
+      { "key": "natural", "label": "Ninguém: foi um problema do coração" }
+    ],
+    "motivePrompt": "Qual foi o motivo?",
+    "motive": [
+      { "key": "m-desvio", "label": "Impedir que ele revelasse o desvio das doações da campanha" },
+      { "key": "m-advertencia", "label": "Vingança pela advertência por atrasos" },
+      { "key": "m-venda", "label": "Tirá-lo do caminho da venda da emissora" },
+      { "key": "m-programa", "label": "Ficar com o horário do programa" }
+    ],
+    "timePrompt": "Quando Rui perdeu a consciência e deixou de estar no ar de verdade?",
+    "time": [
+      { "key": "t-2245", "label": "Por volta das 22:45" },
+      { "key": "t-2312", "label": "Entre 23:10 e 23:15" },
+      { "key": "t-2350", "label": "Depois das 23:50" },
+      { "key": "t-0031", "label": "Às 00:31, quando o alarme tocou" }
+    ],
+    "evidencePrompt": "Que provas sustentam a sua acusação?",
+    "evidence": {
+      "min": 2,
+      "max": 6,
+      "options": [
+        { "key": "e-automatico", "label": "Modo automático ligado às 23:14 com o login de Débora" },
+        { "key": "e-catraca", "label": "Débora saiu pela catraca às 23:41, não às 22:45" },
+        { "key": "e-blocos", "label": "Os blocos de \"Hora certa\" foram gravados às 21h" },
+        { "key": "e-voz", "label": "Às 23:10, a voz arrastada e o \"sono estranho\" no ar" },
+        { "key": "e-cha", "label": "Sedativo no chá que Débora prepara toda noite" },
+        { "key": "e-pix", "label": "Chave Pix da campanha no nome de Débora e só R$ 6 mil repassados" },
+        { "key": "e-mensagem", "label": "\"Então toma o seu chá e pensa melhor\", às 22:57" },
+        { "key": "e-bilhete", "label": "Bilhete do Rui: \"Contar tudo\", e a pasta azul sumida" },
+        { "key": "e-bar", "label": "Comanda de Caio no Bar do Cais desde 23:16" },
+        { "key": "e-elevador", "label": "Marta só foi ao 2º andar entre 23:53 e 00:04" },
+        { "key": "e-relogio", "label": "O relógio do estúdio estava certo" },
+        { "key": "e-advertencia", "label": "A advertência por escrito ao Caio" }
+      ]
+    }
+  }
+}
