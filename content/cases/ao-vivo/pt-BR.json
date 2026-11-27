@@ -1,0 +1,573 @@
+{
+  "slug": "ao-vivo",
+  "number": 13,
+  "kind": "caso",
+  "status": "publicado",
+  "difficulty": "media",
+  "duration": [
+    20,
+    30
+  ],
+  "cover": "/cases/ao-vivo/capa.svg",
+  "title": "Ao Vivo",
+  "tagline": "Três mil pessoas assistiam. Ninguém viu nada. Todo mundo ouviu.",
+  "intro": {
+    "whatHappened": "Numa transmissão ao vivo, uma criadora de conteúdo disse \"já volto, tem alguém na porta\" e saiu do quadro. A câmera continuou mostrando o sofá vazio. Dois minutos depois, quem assistia ouviu um baque. A transmissão foi encerrada às 22:19. Ela foi encontrada ao pé da escada do apartamento.",
+    "mission": "Descobrir quem matou a criadora, por quê e em que momento."
+  },
+  "briefing": {
+    "agency": "Delegacia de Vila Real do Norte (fictícia)",
+    "caseNumber": "IP 1555/2024",
+    "date": "Terça-feira, 3 de dezembro de 2024",
+    "time": "22:40 — corpo encontrado",
+    "place": "Edifício Mirante · apartamento 1201 (duplex) · Rua Alta, 90",
+    "unit": "Delegacia de Homicídios · Del. Rosana Pires",
+    "headline": "Criadora de conteúdo morre durante transmissão",
+    "summary": "Lara Prado, 27 anos, 1,2 milhão de seguidores, foi encontrada pelo vizinho ao pé da escada interna do duplex, depois que seguidores chamaram a polícia. O laudo indica queda com empurrão."
+  },
+  "victim": {
+    "name": "Lara Prado",
+    "age": 27,
+    "photo": "/cases/ao-vivo/vitima.svg",
+    "facts": [
+      {
+        "label": "Ocupação",
+        "value": "Criadora de conteúdo de estilo de vida."
+      },
+      {
+        "label": "Contrato",
+        "value": "Agenciada pela Sá Talentos há quatro anos."
+      },
+      {
+        "label": "Na live",
+        "value": "Às 22:10 prometeu \"uma novidade amanhã sobre a minha agência\"."
+      },
+      {
+        "label": "O apartamento",
+        "value": "Duplex: estúdio em cima, sala e porta de entrada embaixo."
+      }
+    ]
+  },
+  "people": [
+    {
+      "id": "murilo",
+      "code": "INT-01",
+      "name": "Murilo",
+      "fullName": "Murilo Sá",
+      "age": 38,
+      "role": "Empresário da vítima, dono da agência",
+      "photo": "/cases/ao-vivo/murilo.svg",
+      "statement": "Eu estava em casa, vendo a live pelo meu tablet. Ela sumiu e não voltou, então encerrei a transmissão como moderador. Achei que fosse uma brincadeira.",
+      "relation": "Empresário de Lara desde o início. Tem acesso de moderador à conta dela.",
+      "motive": "Lara ia romper com a agência e denunciar um desvio de R$ 900 mil.",
+      "facts": [
+        "É moderador da conta de Lara.",
+        "Encerrou a live às 22:19.",
+        "Diz que estava em casa."
+      ],
+      "docIds": [
+        "int-murilo",
+        "plataforma",
+        "portaria",
+        "mensagens"
+      ]
+    },
+    {
+      "id": "julia",
+      "code": "INT-02",
+      "name": "Júlia",
+      "fullName": "Júlia Freitas",
+      "age": 25,
+      "role": "Criadora de conteúdo, ex-amiga da vítima",
+      "photo": "/cases/ao-vivo/julia.svg",
+      "statement": "Brigamos feio na internet, todo mundo sabe. Mas naquela hora eu estava fazendo a minha própria live, em casa.",
+      "relation": "Foi amiga de Lara. Romperam publicamente em outubro.",
+      "motive": "As duas trocavam ofensas em público desde outubro.",
+      "facts": [
+        "Rompeu com a vítima em público.",
+        "Diz que estava ao vivo também.",
+        "Mora a 20 km."
+      ],
+      "docIds": [
+        "int-julia",
+        "alibis"
+      ]
+    },
+    {
+      "id": "renan",
+      "code": "INT-03",
+      "name": "Renan",
+      "fullName": "Renan Costa",
+      "age": 31,
+      "role": "Editor de vídeo, mora no 4º andar",
+      "photo": "/cases/ao-vivo/renan.svg",
+      "statement": "Tenho a chave do estúdio, edito os vídeos dela lá. Mas na terça à noite eu estava na academia do prédio.",
+      "relation": "Edita os vídeos de Lara. Mora no mesmo prédio e tem uma cópia da chave.",
+      "motive": "Lara tinha reclamado do trabalho dele e falado em trocá-lo.",
+      "facts": [
+        "Tem a chave do 1201.",
+        "Mora no prédio.",
+        "Diz que estava na academia."
+      ],
+      "docIds": [
+        "int-renan",
+        "alibis"
+      ]
+    }
+  ],
+  "scene": {
+    "image": "/cases/ao-vivo/cena.svg",
+    "caption": "Estúdio do 1201 · 23:30 · Foto da perícia.",
+    "alt": "Ilustração do estúdio: uma luz de anel, uma câmera num tripé, um sofá, um celular no chão, um microfone de lapela e a porta."
+  },
+  "evidence": [
+    {
+      "id": "celular",
+      "code": "EV-01",
+      "marker": "1",
+      "kind": "indicio",
+      "title": "Celular de Lara",
+      "location": "Degrau de cima da escada",
+      "image": "/cases/ao-vivo/ev-celular.svg",
+      "body": "Tela trincada. Última mensagem recebida, às 22:12, de Murilo: **\"Subindo. Precisamos conversar antes de você falar besteira.\"**",
+      "x": 30,
+      "y": 86
+    },
+    {
+      "id": "lapela",
+      "code": "EV-02",
+      "marker": "2",
+      "kind": "indicio",
+      "title": "Microfone de lapela",
+      "location": "Pé da escada, desconectado",
+      "image": "/cases/ao-vivo/ev-lapela.svg",
+      "body": "O microfone grava uma cópia no próprio aparelho. A gravação continua depois que Lara sai do quadro: **uma voz de homem** e, às 22:16, o barulho da queda.",
+      "x": 50,
+      "y": 84
+    },
+    {
+      "id": "chaveiro",
+      "code": "EV-03",
+      "marker": "3",
+      "kind": "indicio",
+      "title": "Chaveiro da agência",
+      "location": "Tapete da entrada",
+      "image": "/cases/ao-vivo/ev-chaveiro.svg",
+      "body": "Chaveiro de couro com a marca **\"Sá Talentos\"** e a tag de garagem do Edifício Mirante. A tag está cadastrada no nome de Murilo Sá.",
+      "x": 78,
+      "y": 88
+    },
+    {
+      "id": "ref-camera",
+      "code": "EV-04",
+      "marker": "A",
+      "kind": "referencia",
+      "title": "Câmera da live",
+      "location": "Tripé, de frente para o sofá",
+      "body": "Mostra só o sofá. A escada fica fora do quadro.",
+      "x": 40,
+      "y": 54.5
+    },
+    {
+      "id": "ref-porta",
+      "code": "EV-05",
+      "marker": "B",
+      "kind": "referencia",
+      "title": "Porta do estúdio",
+      "location": "Alto da escada interna",
+      "body": "Sem marcas. Lara desceu para abrir a porta de entrada, no andar de baixo.",
+      "x": 92,
+      "y": 56
+    },
+    {
+      "id": "live",
+      "code": "C1",
+      "marker": "C1",
+      "kind": "midia",
+      "title": "Trecho da live",
+      "location": "Gravação pública · 22:14 a 22:19",
+      "image": "/cases/ao-vivo/ev-live.svg",
+      "body": "22:14 Lara: \"Já volto, tem alguém na porta.\" Sofá vazio. 22:16 **um baque** fora do quadro; o chat enche de \"ouviram isso?\". 22:19 a transmissão é encerrada."
+    }
+  ],
+  "documents": [
+    {
+      "id": "relatorio",
+      "code": "DOC-01",
+      "group": "oficial",
+      "icon": "report",
+      "title": "Relatório de ocorrência",
+      "subtitle": "Delegacia de Homicídios · 03/12/2024",
+      "body": "### Comunicação\nDezenas de seguidores ligaram para a emergência a partir das 22:20. A polícia chegou às **22:40**, com o vizinho do 1202.\n\n### Local\nCorpo ao pé da escada interna. Porta de entrada fechada, sem trinco. Celular no degrau de cima. Microfone de lapela no chão. Chaveiro da agência no tapete."
+    },
+    {
+      "id": "laudo",
+      "code": "DOC-02",
+      "group": "oficial",
+      "icon": "lab",
+      "title": "Laudo do IML",
+      "subtitle": "Instituto Médico Legal · 04/12/2024",
+      "body": "### Causa da morte\nTraumatismo craniano por queda de escada.\n\n### Observações\nMarcas recentes de dedos nos dois braços, compatíveis com **um empurrão de frente**. Hora da morte compatível com o baque das 22:16."
+    },
+    {
+      "id": "int-murilo",
+      "code": "INT-01",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Murilo Sá",
+      "subtitle": "Empresário · 04/12/2024 · 09:00",
+      "body": "> \"Vi a live do sofá de casa, no tablet. Quando ela sumiu, esperei uns minutos e encerrei.\"\n\n> \"A mensagem? Eu ia subir... amanhã. Escrevi errado.\"\n\n> \"Esse chaveiro eu perdi há semanas.\""
+    },
+    {
+      "id": "int-julia",
+      "code": "INT-02",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Júlia Freitas",
+      "subtitle": "Criadora · 04/12/2024 · 11:00",
+      "body": "> \"A gente brigou, eu falei coisas horríveis. Me arrependo.\"\n\n> \"Às 22h eu estava ao vivo, no meu quarto, com 800 pessoas assistindo.\""
+    },
+    {
+      "id": "int-renan",
+      "code": "INT-03",
+      "group": "depoimento",
+      "icon": "statement",
+      "title": "Depoimento de Renan Costa",
+      "subtitle": "Editor · 04/12/2024 · 14:00",
+      "body": "> \"A Lara reclamou dos cortes, normal. Ninguém mata por isso.\"\n\n> \"Desci para a academia antes das 22h e fiquei até umas 22h40.\""
+    },
+    {
+      "id": "plataforma",
+      "code": "DOC-03",
+      "group": "registro",
+      "icon": "phone",
+      "title": "Registro da plataforma",
+      "subtitle": "Resposta ao ofício · conta de Lara Prado",
+      "body": "| Hora | Evento | Dispositivo | Rede |\n| --- | --- | --- | --- |\n| 22:00 | Live iniciada | Celular de Lara | Wi-Fi \"Lara_Estudio\" |\n| **22:19** | **Live encerrada (moderador)** | **Tablet de Murilo Sá** | **Wi-Fi \"Lara_Estudio\"** |\n\n> O tablet de Murilo só se conectou à rede \"Lara_Estudio\" duas vezes na vida: em março, numa gravação, e às **22:17 de 03/12**."
+    },
+    {
+      "id": "portaria",
+      "code": "DOC-04",
+      "group": "registro",
+      "icon": "alarm",
+      "title": "Portaria e garagem",
+      "subtitle": "Edifício Mirante · 03/12/2024",
+      "body": "| Hora | Local | Registro |\n| --- | --- | --- |\n| 21:48 | Academia | Cartão de Renan Costa |\n| **22:09** | **Portão da garagem (entrada)** | **Tag \"Sá Talentos\", carro de Murilo Sá** |\n| **22:12** | **Teclado do hall** | **Código 7788 (visitante: Murilo, agência)** |\n| **22:24** | **Portão da garagem (saída)** | **Carro de Murilo Sá** |"
+    },
+    {
+      "id": "lapela-audio",
+      "code": "DOC-05",
+      "group": "oficial",
+      "icon": "lab",
+      "title": "Gravação do microfone de lapela",
+      "subtitle": "Perícia de áudio · 05/12/2024",
+      "body": "| Hora | O que se ouve |\n| --- | --- |\n| 22:14 | Lara: \"Já volto.\" Passos na escada. |\n| 22:15 | Porta abre. Voz de homem: \"Você não vai falar nada amanhã.\" |\n| 22:15 | Lara: \"Vou. Já mandei tudo para o advogado, Murilo.\" |\n| **22:16** | **Discussão, um grito, a queda.** |\n\n> A comparação de voz com o áudio de Murilo em vídeos da agência é compatível."
+    },
+    {
+      "id": "mensagens",
+      "code": "DOC-06",
+      "group": "registro",
+      "icon": "message",
+      "title": "E-mail e mensagens",
+      "subtitle": "Celular de Lara Prado",
+      "body": "### De Lara ao advogado, 21:30\n> \"Confirmei: a agência desviou R$ 900 mil dos meus contratos. Amanhã anuncio o rompimento ao vivo. Pode preparar a ação.\"\n\n### De Murilo a Lara, 22:12\n> \"Subindo. Precisamos conversar antes de você falar besteira.\""
+    },
+    {
+      "id": "alibis",
+      "code": "DOC-07",
+      "group": "registro",
+      "icon": "receipt",
+      "title": "Álibis conferidos",
+      "subtitle": "Live de Júlia · academia",
+      "body": "### Júlia Freitas\nLive pública das **22:00 às 23:05**, no quarto dela, a 20 km, sem nenhuma pausa.\n\n### Renan Costa\nCartão da academia às 21:48. A câmera da academia mostra Renan na esteira e no supino de **21:50 às 22:41**."
+    }
+  ],
+  "timeline": [
+    {
+      "at": "2024-12-03T21:30",
+      "type": "documento",
+      "text": "Lara escreve ao advogado sobre o desvio de R$ 900 mil.",
+      "sources": [
+        "DOC-06"
+      ],
+      "people": [
+        "vitima"
+      ]
+    },
+    {
+      "at": "2024-12-03T21:48",
+      "type": "registro",
+      "text": "Renan entra na academia do prédio.",
+      "sources": [
+        "DOC-04",
+        "DOC-07"
+      ],
+      "people": [
+        "renan"
+      ]
+    },
+    {
+      "at": "2024-12-03T22:00",
+      "type": "registro",
+      "text": "Lara e Júlia começam, cada uma, uma live.",
+      "sources": [
+        "DOC-03",
+        "DOC-07"
+      ],
+      "people": [
+        "vitima",
+        "julia"
+      ]
+    },
+    {
+      "at": "2024-12-03T22:09",
+      "type": "registro",
+      "text": "Carro de Murilo entra na garagem.",
+      "sources": [
+        "DOC-04"
+      ],
+      "people": [
+        "murilo"
+      ]
+    },
+    {
+      "at": "2024-12-03T22:10",
+      "type": "documento",
+      "text": "Na live, Lara promete \"uma novidade sobre a minha agência\".",
+      "sources": [
+        "C1"
+      ],
+      "people": [
+        "vitima"
+      ]
+    },
+    {
+      "at": "2024-12-03T22:12",
+      "type": "registro",
+      "text": "Código 7788 de Murilo no hall. Mensagem: \"Subindo.\"",
+      "sources": [
+        "DOC-04",
+        "DOC-06"
+      ],
+      "people": [
+        "murilo"
+      ]
+    },
+    {
+      "at": "2024-12-03T22:14",
+      "type": "documento",
+      "text": "Lara sai do quadro: \"tem alguém na porta\".",
+      "sources": [
+        "C1"
+      ],
+      "people": [
+        "vitima"
+      ]
+    },
+    {
+      "at": "2024-12-03T22:15",
+      "type": "registro",
+      "text": "Lapela grava voz de homem e o nome \"Murilo\".",
+      "sources": [
+        "DOC-05"
+      ],
+      "people": [
+        "murilo",
+        "vitima"
+      ]
+    },
+    {
+      "at": "2024-12-03T22:16",
+      "type": "registro",
+      "text": "O baque da queda.",
+      "sources": [
+        "DOC-05",
+        "C1"
+      ],
+      "people": [
+        "vitima"
+      ]
+    },
+    {
+      "at": "2024-12-03T22:17",
+      "type": "registro",
+      "text": "Tablet de Murilo conecta no Wi-Fi do estúdio.",
+      "sources": [
+        "DOC-03"
+      ],
+      "people": [
+        "murilo"
+      ]
+    },
+    {
+      "at": "2024-12-03T22:19",
+      "type": "registro",
+      "text": "Live encerrada pelo tablet de Murilo.",
+      "sources": [
+        "DOC-03"
+      ],
+      "people": [
+        "murilo"
+      ]
+    },
+    {
+      "at": "2024-12-03T22:24",
+      "type": "registro",
+      "text": "Carro de Murilo sai da garagem.",
+      "sources": [
+        "DOC-04"
+      ],
+      "people": [
+        "murilo"
+      ]
+    },
+    {
+      "at": "2024-12-03T22:40",
+      "type": "registro",
+      "text": "Polícia encontra o corpo.",
+      "sources": [
+        "DOC-01"
+      ],
+      "people": [
+        "vitima"
+      ]
+    }
+  ],
+  "timelineFilters": [
+    {
+      "id": "noite",
+      "label": "Noite toda",
+      "from": "2024-12-03T21:30",
+      "to": "2024-12-03T22:45"
+    },
+    {
+      "id": "live",
+      "label": "22:10 – 22:20",
+      "from": "2024-12-03T22:10",
+      "to": "2024-12-03T22:20"
+    }
+  ],
+  "reflection": [
+    "Encerrar a live de longe é possível. Mas de qual rede o tablet se conectou?",
+    "Quem chegou ao prédio pouco antes de Lara dizer \"tem alguém na porta\"?",
+    "O que o microfone de lapela gravou quando a câmera já não mostrava nada?",
+    "Qual era a \"novidade sobre a agência\" que Lara contaria no dia seguinte?"
+  ],
+  "accusation": {
+    "whoPrompt": "Quem matou Lara Prado?",
+    "who": [
+      {
+        "key": "murilo",
+        "label": "Murilo Sá",
+        "personId": "murilo"
+      },
+      {
+        "key": "julia",
+        "label": "Júlia Freitas",
+        "personId": "julia"
+      },
+      {
+        "key": "renan",
+        "label": "Renan Costa",
+        "personId": "renan"
+      },
+      {
+        "key": "acidente",
+        "label": "Ninguém: ela caiu sozinha"
+      }
+    ],
+    "motivePrompt": "Por quê?",
+    "motive": [
+      {
+        "key": "m-desvio",
+        "label": "Impedir que ela revelasse o desvio de R$ 900 mil"
+      },
+      {
+        "key": "m-briga",
+        "label": "A briga pública entre as duas"
+      },
+      {
+        "key": "m-emprego",
+        "label": "Não perder o trabalho de editor"
+      },
+      {
+        "key": "m-fama",
+        "label": "Ganhar seguidores com a tragédia"
+      }
+    ],
+    "timePrompt": "Quando Lara foi empurrada?",
+    "time": [
+      {
+        "key": "t-2210",
+        "label": "Às 22:10, logo depois do anúncio"
+      },
+      {
+        "key": "t-2216",
+        "label": "Às 22:16, no baque ouvido na live"
+      },
+      {
+        "key": "t-2219",
+        "label": "Às 22:19, quando a live foi encerrada"
+      },
+      {
+        "key": "t-2240",
+        "label": "Perto das 22:40, antes de a polícia chegar"
+      }
+    ],
+    "evidencePrompt": "Que provas sustentam a sua acusação?",
+    "evidence": {
+      "min": 2,
+      "max": 6,
+      "options": [
+        {
+          "key": "e-rede",
+          "label": "Tablet de Murilo encerrou a live conectado ao Wi-Fi do estúdio"
+        },
+        {
+          "key": "e-garagem",
+          "label": "Carro de Murilo na garagem das 22:09 às 22:24"
+        },
+        {
+          "key": "e-codigo",
+          "label": "Código 7788 de Murilo no hall às 22:12"
+        },
+        {
+          "key": "e-subindo",
+          "label": "Mensagem: \"Subindo. Precisamos conversar\""
+        },
+        {
+          "key": "e-lapela",
+          "label": "Lapela grava a voz de um homem chamado Murilo e a queda às 22:16"
+        },
+        {
+          "key": "e-chaveiro",
+          "label": "Chaveiro da agência com a tag de garagem de Murilo"
+        },
+        {
+          "key": "e-desvio",
+          "label": "E-mail ao advogado sobre o desvio de R$ 900 mil"
+        },
+        {
+          "key": "e-empurrao",
+          "label": "Marcas de empurrão de frente nos braços"
+        },
+        {
+          "key": "e-live-julia",
+          "label": "Live de Júlia sem pausa das 22:00 às 23:05"
+        },
+        {
+          "key": "e-academia",
+          "label": "Câmera da academia com Renan até 22:41"
+        },
+        {
+          "key": "e-briga",
+          "label": "A briga pública com Júlia"
+        },
+        {
+          "key": "e-chave-renan",
+          "label": "Renan tem a chave do apartamento"
+        }
+      ]
+    }
+  }
+}

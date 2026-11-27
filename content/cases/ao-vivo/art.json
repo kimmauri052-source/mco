@@ -1,0 +1,29 @@
+{
+  "palette": { "top": "#2a1e3a", "bottom": "#0c0814", "floor": "#2e2636", "light": "#ffd8f0" },
+  "cover": [
+    { "type": "ringlight", "x": 50, "y": 46, "s": 1.1 },
+    { "type": "camera", "x": 50, "y": 46, "s": 0.6 }
+  ],
+  "scene": [
+    { "type": "ringlight", "x": 22, "y": 40, "s": 0.9 },
+    { "type": "stand", "x": 40, "y": 60, "s": 0.9 },
+    { "type": "camera", "x": 40, "y": 54.5, "s": 0.7, "evidence": "ref-camera" },
+    { "type": "seat", "x": 64, "y": 72, "s": 1.1 },
+    { "type": "phone", "x": 30, "y": 86, "s": 0.6, "evidence": "celular" },
+    { "type": "mic", "x": 50, "y": 84, "s": 0.4, "evidence": "lapela" },
+    { "type": "key", "x": 78, "y": 88, "s": 0.6, "color": "#8a5a3a", "evidence": "chaveiro" },
+    { "type": "door", "x": 92, "y": 56, "s": 0.85, "evidence": "ref-porta" }
+  ],
+  "portraits": {
+    "vitima": { "skin": "#e6c3a6", "hair": "#d8a860", "shirt": "#c86a9a", "style": "long", "bg": ["#2a1e3a", "#0c0814"] },
+    "murilo": { "skin": "#d6a684", "hair": "#2a1c12", "shirt": "#1a1a1a", "style": "short", "acc": "beard", "bg": ["#2e2a33", "#111014"] },
+    "julia": { "skin": "#8e5c3e", "hair": "#1a120c", "shirt": "#3a8a7a", "style": "curly", "bg": ["#24343d", "#0d1418"] },
+    "renan": { "skin": "#e0bfa0", "hair": "#6b4a2c", "shirt": "#4a4a6a", "style": "short", "acc": "glasses", "bg": ["#33302a", "#12110e"] }
+  },
+  "evidence": {
+    "celular": { "kind": "screen", "title": "Murilo · 22:12", "lines": ["Subindo.", "Precisamos conversar antes", "de você falar besteira.", "(tela trincada)"] },
+    "lapela": { "kind": "prop", "prop": "mic", "s": 1.6, "caption": "Gravação local · voz de homem · 22:16" },
+    "chaveiro": { "kind": "prop", "prop": "key", "s": 2.4, "color": "#8a5a3a", "caption": "\"Sá Talentos\" · tag da garagem" },
+    "live": { "kind": "screen", "title": "AO VIVO · @laraprado · 22:16", "lines": ["Sofá vazio", "chat: ouviram isso???", "chat: que barulho foi esse", "22:19 transmissão encerrada"] }
+  }
+}

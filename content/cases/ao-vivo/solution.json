@@ -1,0 +1,22 @@
+{
+  "who": "murilo",
+  "motive": "m-desvio",
+  "time": "t-2216",
+  "evidence": {
+    "key": ["e-rede", "e-garagem", "e-codigo", "e-subindo", "e-lapela", "e-chaveiro", "e-desvio", "e-empurrao", "e-live-julia", "e-academia"],
+    "minKey": 3,
+    "wrong": ["e-briga", "e-chave-renan"]
+  },
+  "resolution": {
+    "pt-BR": {
+      "title": "O moderador estava na sala",
+      "body": "Às 21:30, Lara escreveu ao advogado: a agência de Murilo Sá tinha desviado R$ 900 mil dos contratos dela, e no dia seguinte ela anunciaria o rompimento ao vivo. Murilo soube e foi até lá.\n\nÀs 22:09 o carro dele entrou na garagem com a tag da agência. Às 22:12 digitou o código 7788 no hall e mandou: \"Subindo. Precisamos conversar antes de você falar besteira.\" Às 22:14 Lara saiu do quadro para abrir a porta. O microfone de lapela continuou gravando: a voz dele, o nome \"Murilo\" e, às 22:16, a briga e a queda. As marcas nos braços mostram um empurrão de frente.\n\nÀs 22:17 o tablet de Murilo se conectou ao Wi-Fi do estúdio e, às 22:19, encerrou a live. Ele disse que fez isso de casa, mas a rede prova que estava no apartamento. Na saída, deixou cair o chaveiro com a tag da garagem, e às 22:24 o carro saiu.\n\nJúlia estava ao vivo, em casa, a 20 km. Renan estava na academia do prédio, filmado.",
+      "perQuestion": {
+        "who": "Murilo: a garagem, o código do hall, a rede do tablet e a voz no microfone de lapela colocam ele no apartamento.",
+        "motive": "Impedir o anúncio do rompimento e a ação pelo desvio de R$ 900 mil.",
+        "time": "Às 22:16, o baque ouvido na live e gravado pelo microfone de lapela. O encerramento às 22:19 foi depois.",
+        "evidence": "A rede do tablet, a portaria e a gravação do microfone de lapela. As câmeras tiram Júlia e Renan."
+      }
+    }
+  }
+}
